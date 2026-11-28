@@ -69,6 +69,7 @@
   "key:401860927:2026-11-23T02:53Z",
   "key:401860927:2026-11-28T18:13Z",
   "key:401860929:2026-11-28T02:45Z",
+  "key:401860929:2026-11-28T21:46Z",
   "key:401861967:2026-11-08T22:13Z",
   "key:401862827:2026-11-15T01:58Z",
   "key:401862828:2026-11-09T01:46Z",
@@ -323,6 +324,14 @@
   "total:401871098"
  ],
  "items": [
+  {
+   "key": "key:401860929:2026-11-28T21:46Z",
+   "at": "2026-11-28T21:47:31Z",
+   "kind": "key",
+   "game_id": "401860929",
+   "title": "Line off 3: San Diego State @ Washington State",
+   "text": "The line moved from Washington State -3 to Washington State -3.5, off 3, toward the model's pick (Washington State). Sat Nov 28, 6:30 PM ET."
+  },
   {
    "key": "key:401858316:2026-11-28T18:13Z",
    "at": "2026-11-28T18:13:57Z",
@@ -1914,14 +1923,6 @@
    "game_id": "401860912",
    "title": "Lean: Under 67.5",
    "text": "Texas State @ Oregon State, Sat Nov 7, 10:30 PM ET. Market-anchored takes the under 67.5 (projects 65.8), a 1.7-point edge, logged when the total first appeared."
-  },
-  {
-   "key": "total:401866457",
-   "at": "2026-11-01T06:17:55Z",
-   "kind": "total",
-   "game_id": "401866457",
-   "title": "Lean: Over 51.5",
-   "text": "Toledo @ Sacramento State, Wed Nov 4, 7:00 PM ET. Market-anchored takes the over 51.5 (projects 53.2), a 1.7-point edge, logged when the total first appeared."
   }
  ]
 }

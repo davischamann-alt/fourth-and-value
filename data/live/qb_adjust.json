@@ -7,14 +7,6 @@
   "team": "Michigan State",
   "why": "change"
  },
- "153": {
-  "game_id": "401858313",
-  "note": "Travis Burgess led North Carolina's passing in its last game in place of Billy Edwards Jr..",
-  "player": "Billy Edwards Jr.",
-  "points": 2.0,
-  "team": "North Carolina",
-  "why": "change"
- },
  "2": {
   "game_id": "401856757",
   "note": "Tristan Ti'a led Auburn's passing in its last game in place of Byrum Brown.",
@@ -37,14 +29,6 @@
   "player": "Tait Reynolds",
   "points": 2.0,
   "team": "Clemson",
-  "why": "change"
- },
- "2433": {
-  "game_id": "401871102",
-  "note": "Austin Carlisle led UL Monroe's passing in its last game in place of Aidan Armenta.",
-  "player": "Aidan Armenta",
-  "points": 2.0,
-  "team": "UL Monroe",
   "why": "change"
  },
  "248": {
