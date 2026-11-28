@@ -401,7 +401,9 @@ Every two hours, the GitHub job runs `record.py`, which:
 
 `health.py` writes `site/data/health.json` each run (and prints a summary): how often games were logged at ESPN's opener, the four-point grading for every projection, picks made at the opener and graded there, by side, model version and week, how the shown cover chances compare with results, and how much better the best number was. **Picks made at the opener** pick each game's side against the opening line and grade it there, as the backtest does. Grading the logged pick at the opener isn't the same thing: its side is chosen after the line has moved, which leaves out the games where the line moved past the projection.
 
-**What the measurement found (November 28, 2026, 311 games with a real opener):** 51% of games were first seen at ESPN's opener. For Blend's picks made at the opener, the line moved **+0.53 points** toward them by the close, and **+0.41** of that before the job first saw the line, so catching the opener would keep most of the line value the logged picks lose. But those opener picks still went **150–160 (48.4%)**, and **89–114 (43.8%)** on 1.5+ edges, against 55.9% in the backtest. Earlier capture alone wouldn't have made 2026 a winning season.
+**What the measurement found (November 28, 2026, 311 games with a real opener):** 51% of games were first seen at ESPN's opener. For Blend's picks made at the opener, the line moved **+0.53 points** toward them by the close, and **+0.41** of that before the job first saw the line, so catching the opener would keep most of the line value the logged picks lose. But those opener picks still went **150–160 (48.4%)**, and **89–114 (43.8%)** on 1.5+ edges. The backtest did about the same on those games (47.9%, and 49.1% on 1.5+ edges): weeks 8–13 of 2026 were a poor stretch for the model, not for the pipeline. Earlier capture alone wouldn't have made 2026 a winning season.
+
+The full **2026 review** is in [`docs/review-2026.md`](docs/review-2026.md): on the same games, the forward test matched the backtest (48.4% against 47.9% for picks made at the opener); 2026 was strong in weeks 3–7 and poor from week 11 on, while the line kept moving toward the picks. `research/review_2026.py` reproduces its numbers.
 
 The website's **Track record** tab shows the results by projection and edge size, with a link to that history. It leads with the **expected hit rate from line movement**, not the win-loss record, because the record needs hundreds of picks before it means much (after 50 picks its margin of error is about ±14 points). Line moves settle much faster: in the 2023–2026 backtest, every point the line moved toward a pick was worth about 3 points of hit rate (2.5 for totals). So the estimate is 50% plus that much for the average move, with its own margin of error. It assumes the closing line is about a coin flip, as it was in the backtest. To beat the 52.4% break-even, the line has to move about +0.8 points toward the picks on average.
 
@@ -593,6 +595,8 @@ fourth-and-value/
 ├── weather.py                # kickoff forecasts for this week's games (Open-Meteo), for wind flags on totals
 ├── odds.py                   # line shopping: the best spread and total across sportsbooks (The Odds API)
 ├── nfl_lines.py              # records NFL lines and results for a possible NFL version (not on the site yet)
+├── research/review_2026.py   # reproduces the numbers in docs/review-2026.md (the 2026 review)
+├── docs/review-2026.md       # the 2026 review
 ├── health.py                 # forward-test health: checks the pick logs before each commit, and reports capture and four-point grading
 ├── check_parity.py           # checks that the site's projection math matches model.py (run before every publish)
 ├── build_props.py            # player prop projections for the Props tab, the QB watch (ESPN box scores), QB availability and the QB adjustments

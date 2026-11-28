@@ -5,7 +5,7 @@
   "title": "The forward test now grades picks at the opener and the best number",
   "summary": "Every logged pick now also records which version of the model made it, the price at the logged line, its edge at the opening line, and the best number and price on offer when it was logged. After the game it's graded at four points: the opening line, the logged line, the best number and the close. Picks logged earlier got what the log already had. A new check stops the job before committing if a logged pick ever disappears or changes. Nothing on the site's pages changes yet.",
   "why": "The model tested best at the opening line, but the job often first sees a line after it has moved. Grading at all four points separates how good the picks are from when the line was caught.",
-  "effect": "First result: for Blend's picks made at the opener, the line moved about half a point toward them by kickoff, most of it before the job saw the line. But those picks went 48% this season (44% on edges of 1.5+), well short of the backtest, so catching the opener sooner wouldn't on its own have made 2026 a winning season."
+  "effect": "First result: for Blend's picks made at the opener, the line moved about half a point toward them by kickoff, most of it before the job saw the line. But those picks went 48% this season (44% on edges of 1.5+), about what the backtest did on the same games: weeks 8–13 were a poor stretch for the model. Catching the opener sooner wouldn't on its own have made 2026 a winning season."
  },
  {
   "date": "2026-11-20",
