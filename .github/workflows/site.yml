@@ -12,7 +12,7 @@ on:
     - cron: "17 */2 * * *"
   push:
     branches: [main]
-    paths: ["site/**", "build_site.py", "build_props.py", "record.py", "alerts.py", "weather.py", "odds.py", "sources.py", "model.py", "check_parity.py", "nfl_lines.py", "data/qb_status.csv", ".github/workflows/site.yml"]
+    paths: ["site/**", "build_site.py", "build_props.py", "record.py", "alerts.py", "weather.py", "odds.py", "sources.py", "model.py", "check_parity.py", "health.py", "nfl_lines.py", "data/qb_status.csv", ".github/workflows/site.yml"]
   workflow_dispatch:
 
 permissions:
@@ -84,6 +84,10 @@ jobs:
       - name: Record NFL lines
         continue-on-error: true
         run: python nfl_lines.py
+      # The pick logs only ever grow: stop before committing if a pick disappeared, a logged value
+      # changed, or a log is malformed (health.py --check), so a damaged log is never committed
+      - name: Check the pick log
+        run: python health.py --check
       - name: Commit the pick log
         run: |
           git config user.name "github-actions[bot]"
@@ -109,6 +113,10 @@ jobs:
       # already committed.
       - name: Check the site's math against the model
         run: python check_parity.py
+      # Capture, grading at the opener / logged line / best number / close, calibration (site/data/health.json)
+      - name: Forward-test health report
+        continue-on-error: true
+        run: python health.py
       - name: Kickoff weather
         # stadium locations from CollegeFootballData, forecasts from Open-Meteo; optional
         continue-on-error: true

@@ -365,6 +365,27 @@ def success_rows(season, current=False):
     return pd.DataFrame(rows, columns=["week", "team", "opp", "off", "loc"]), fbs
 
 
+def price(x):
+    """An American price ("-110", "+105", "EVEN") as a number, or None."""
+    if x is None:
+        return None
+    t = str(x).strip().upper()
+    if t == "EVEN":
+        return 100
+    try:
+        return int(float(t))
+    except ValueError:
+        return None
+
+
+def prices(odds):
+    """(home spread price, away spread price, over price, under price) from ESPN's odds entry, each the
+    price at the current number, or None."""
+    o = (odds or [{}])[0]
+    get = lambda m, side: price(((o.get(m) or {}).get(side) or {}).get("close", {}).get("odds"))
+    return get("pointSpread", "home"), get("pointSpread", "away"), get("total", "over"), get("total", "under")
+
+
 def parse_events(events):
     """One row per game from ESPN scoreboard events."""
     rows = []
@@ -373,6 +394,7 @@ def parse_events(events):
         t = {x["homeAway"]: x for x in c["competitors"]}
         h, a = t["home"], t["away"]
         line, open_line, total, open_tot = parse_odds(c.get("odds") or [], h["team"].get("abbreviation"))
+        home_price, away_price, over_price, under_price = prices(c.get("odds"))
         rows.append(dict(
             id=e["id"], kickoff=e["date"], home=h["team"]["location"], away=a["team"]["location"],
             home_id=h["team"]["id"], away_id=a["team"]["id"],
@@ -380,10 +402,12 @@ def parse_events(events):
             status=c["status"]["type"]["shortDetail"], state=c["status"]["type"]["state"],
             neutral=c.get("neutralSite", False), line=line, open_line=open_line, total=total, open_total=open_tot,
             note=(c.get("notes") or [{}])[0].get("headline"),
-            period=c["status"].get("period", 0), clock=float(c["status"].get("clock") or 0)))
+            period=c["status"].get("period", 0), clock=float(c["status"].get("clock") or 0),
+            home_price=home_price, away_price=away_price, over_price=over_price, under_price=under_price))
     return pd.DataFrame(rows, columns=["id", "kickoff", "home", "away", "home_id", "away_id", "home_score",
                                        "away_score", "status", "state", "neutral", "line", "open_line", "total",
-                                       "open_total", "note", "period", "clock"])
+                                       "open_total", "note", "period", "clock", "home_price", "away_price",
+                                       "over_price", "under_price"])
 
 
 def scoreboard(date_str):

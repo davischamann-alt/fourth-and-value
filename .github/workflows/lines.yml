@@ -63,6 +63,10 @@ jobs:
       - name: Record NFL lines
         continue-on-error: true
         run: python nfl_lines.py
+      # The pick logs only ever grow: stop before committing if a pick disappeared, a logged value
+      # changed, or a log is malformed (health.py --check), so a damaged log is never committed
+      - name: Check the pick log
+        run: python health.py --check
       - name: Commit the pick log
         run: |
           git config user.name "github-actions[bot]"

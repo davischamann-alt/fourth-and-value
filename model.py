@@ -14,6 +14,31 @@ HFA = 3.0
 # see "Model changes" in the README).
 MAX_OPEN_MOVE = 7.0
 
+# Model versions: which version of the projections made each logged pick. Add an entry, with the time
+# it goes live (UTC), for every change to how projections are made; label and display changes don't
+# count. record.py logs MODEL_VERSION with each pick. Picks logged before versions were recorded
+# (November 28, 2026) were matched to these times; the 6 games logged in the first hour after the
+# October 25 change could carry either that version or the one before.
+MODEL_VERSIONS = [
+    ("2026-10-01T00:00Z", "2026-10-21", "forward test starts: adjusted points, FPI, Market-anchored; Blend = FPI + adjusted points; home field 2.5"),
+    ("2026-10-25T01:35Z", "2026-10-25a", "home field 2.5 -> 3.0"),
+    ("2026-10-25T12:55Z", "2026-10-25b", "Market-anchored retrained without look-ahead openers"),
+    ("2026-10-29T23:15Z", "2026-10-29a", "over/under totals added"),
+    ("2026-10-29T23:44Z", "2026-10-29b", "Efficiency added; Blend = FPI + Efficiency"),
+    ("2026-11-01T23:20Z", "2026-11-01", "Market-anchored totals = total + 0.2 x (adjusted points total - total)"),
+    ("2026-11-10T21:15Z", "2026-11-10", "Success rate added; Blend = FPI + Efficiency + Success rate"),
+    ("2026-11-14T19:23Z", "2026-11-14", "QB adjustment: 2 points off a team whose established starter is out"),
+]
+MODEL_VERSION = MODEL_VERSIONS[-1][1]
+
+
+def model_version_at(ts):
+    """The model version live at a logged time ("2026-11-14T19:23Z"), or None before the first."""
+    t = pd.Timestamp(ts)
+    live = [v for start, v, _ in MODEL_VERSIONS if pd.Timestamp(start) <= t]
+    return live[-1] if live else None
+
+
 # Quarterback placeholder, in points (added November 14, 2026). The ratings are built from games the
 # usual starter played, so they overrate a team the week he's out. When an established starter is
 # out (listed out or doubtful on an availability report, or a backup led the team's last game: see

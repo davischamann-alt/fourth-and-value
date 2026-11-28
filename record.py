@@ -23,7 +23,7 @@ import pandas as pd
 
 import sources
 from build_site import clean
-from model import HFA, anchored_total, project, projections
+from model import HFA, MODEL_VERSION, anchored_total, model_version_at, project, projections
 
 LIVE = sources.DATA / "live"
 LINES, PICKS, TOTALS = LIVE / "line_history.csv", LIVE / "picks.csv", LIVE / "total_picks.csv"
@@ -41,18 +41,141 @@ SOURCES = {"blend": "Blend", "fpi": "ESPN FPI", "efficiency": "Efficiency", "suc
 DEFAULT = "blend"
 TOTAL_SOURCES = {"anchored": "Market-anchored", "points": "Adjusted points"}  # FPI doesn't project scoring
 LINE_COLS = ["seen_at", "id", "season", "week", "kickoff", "home", "away", "line", "open_line", "total"]
+# Measurement columns (added November 28, 2026), after the original ones, so the forward test can tell
+# the model's quality apart from when the line was caught. model_version to best_age_min are written
+# when a pick is logged and never changed, like the columns up to "tier":
+#   model_version  which version of the projections made the pick (model.MODEL_VERSIONS)
+#   price_logged   ESPN's price for the pick side at the logged number (-110)
+#   edge_at_open   the pick side's edge at ESPN's opening number (negative: the opener was on the other side)
+#   best_line, best_price, best_books, best_age_min
+#                  the best number for the pick side across sportsbooks (as the picked team's line, or
+#                  the total), its price, how many books were quoted, and how old those numbers were, from
+#                  the last line-shopping check (odds.py runs after this script). No book is named.
+# result_at_open, clv_from_open and result_best are filled in after the game, like result_logged: the
+# pick graded at the opener and at the best number, and the line's move from the opener to the close.
+# Picks logged before November 28, 2026 got these from what the log already had (see backfill).
+MEASURE_COLS = ["model_version", "price_logged", "edge_at_open", "best_line", "best_price", "best_books", "best_age_min",
+                "result_at_open", "clv_from_open", "result_best"]
 # columns up to "tier" are written once when a pick is logged and never edited
 PICK_COLS = ["logged_at", "id", "season", "seasontype", "week", "kickoff", "home", "away", "neutral", "source",
              "margin", "line_logged", "open_line", "edge", "side", "tier",
-             "close_line", "final_margin", "result_logged", "result_close", "clv"]
+             "close_line", "final_margin", "result_logged", "result_close", "clv"] + MEASURE_COLS
 # the same for over/unders: proj is the projected total, side is "over" or "under"
 TOTAL_COLS = ["logged_at", "id", "season", "seasontype", "week", "kickoff", "home", "away", "neutral", "source",
               "proj", "total_logged", "open_total", "edge", "side", "tier",
-              "close_total", "final_total", "result_logged", "result_close", "clv"]
+              "close_total", "final_total", "result_logged", "result_close", "clv"] + MEASURE_COLS
+# never changed once written (health.py --check holds every run to this)
+PICK_LOGGED = PICK_COLS[:PICK_COLS.index("tier") + 1] + MEASURE_COLS[:7]
+TOTAL_LOGGED = TOTAL_COLS[:TOTAL_COLS.index("tier") + 1] + MEASURE_COLS[:7]
+TEXT_COLS = ("result_logged", "result_close", "result_at_open", "result_best", "model_version")
+# line shopping (odds.py): its latest numbers, and a timestamped record of every change
+BEST_LINES, ODDS_HISTORY = LIVE / "best_lines.json", LIVE / "odds_history.csv"
+SHOP_MAX_AGE_MIN = 12 * 60   # older numbers aren't the market at pick time (the site ignores them too)
+SHOP_MAX_OFF = 1.5           # odds.MAX_OFF: a best number this far from the middle of the books is a feed error
 
 
 def load(path, cols):
     return pd.read_csv(path, dtype={"id": str}) if path.exists() else pd.DataFrame(columns=cols)
+
+
+def load_log(path, cols):
+    """A pick log with every column in order (a log from before the measurement columns gets them blank)."""
+    return load(path, cols).reindex(columns=cols).astype({c: object for c in TEXT_COLS})
+
+
+def shop_snapshot(now):
+    """({game id: line-shopping numbers}, their age in minutes) from odds.py's best_lines.json, or ({}, None)
+    when there are none or they're older than SHOP_MAX_AGE_MIN. odds.py runs after this script, so they're
+    from an earlier run: within 30 minutes on Sunday afternoons, up to 8 hours otherwise."""
+    try:
+        st = json.loads(BEST_LINES.read_text())
+        age = (pd.Timestamp(now) - pd.Timestamp(st["fetched_at"])).total_seconds() / 60
+    except (OSError, ValueError, KeyError, TypeError):
+        return {}, None
+    return (st.get("games") or {}, round(age)) if 0 <= age <= SHOP_MAX_AGE_MIN else ({}, None)
+
+
+def best_for(o, market, side):
+    """(best number, its price) for the pick side from one game's line-shopping numbers: a spread as the
+    picked team's own line, a total as the total. (None, None) if there isn't one, or if it's more than
+    SHOP_MAX_OFF from the middle of the books, as on the site."""
+    if not o:
+        return None, None
+    if market == "spread":
+        raw, price, mid = ((o.get("home_best"), o.get("home_price")) if side == "home" else (o.get("away_best"), o.get("away_price"))) + (o.get("spread_mid"),)
+    else:
+        raw, price, mid = ((o.get("over_best"), o.get("over_price")) if side == "over" else (o.get("under_best"), o.get("under_price"))) + (o.get("total_mid"),)
+    if raw is None or pd.isna(raw) or (mid is not None and not pd.isna(mid) and abs(raw - mid) > SHOP_MAX_OFF):
+        return None, None
+    line = -raw if market == "spread" and side == "away" else raw   # odds.py keeps every spread as the home line
+    return float(line), (None if price is None or pd.isna(price) else int(price))
+
+
+def measure(g, market, side, value, shop):
+    """The logged-time measurement columns for a new pick. value: the projected home margin (spread) or
+    total; shop: shop_snapshot()."""
+    s = 1 if side in ("home", "over") else -1
+    if market == "spread":
+        price, opener = (g.home_price if side == "home" else g.away_price), g.open_line
+        edge_open = None if pd.isna(opener) else round((value + opener) * s, 2)
+    else:
+        price, opener = (g.over_price if side == "over" else g.under_price), g.open_total
+        edge_open = None if pd.isna(opener) else round((value - opener) * s, 2)
+    games, age = shop
+    o = games.get(str(g.id)) if games else None
+    best, best_price = best_for(o, market, side)
+    return dict(model_version=MODEL_VERSION, price_logged=None if price is None or pd.isna(price) else int(price),
+                edge_at_open=edge_open, best_line=best, best_price=best_price,
+                best_books=o.get("books") if best is not None else None, best_age_min=age if best is not None else None)
+
+
+def backfill(df, market):
+    """Fills the logged-time measurement columns of picks logged before they existed (the rows with no
+    model_version): the model version live at the logged time, the edge at ESPN's opener, and the best
+    number as of the last line-shopping change before the pick, from odds_history.csv (which keeps
+    numbers, not prices or fetch times, so best_price and best_age_min stay blank). No price at the
+    logged number was kept, so price_logged stays blank. Runs once: afterward every row has a version."""
+    old = df.model_version.isna()
+    if not old.any():
+        return df
+    hist = pd.read_csv(ODDS_HISTORY, dtype={"id": str}) if ODDS_HISTORY.exists() else pd.DataFrame(columns=["seen_at", "id"])
+    hist["t"] = pd.to_datetime(hist.seen_at, utc=True)
+    by_game = {gid: d.sort_values("t") for gid, d in hist.groupby("id")}
+    for i in df.index[old]:
+        p = df.loc[i]
+        s = 1 if p.side in ("home", "over") else -1
+        df.at[i, "model_version"] = model_version_at(p.logged_at)
+        if market == "spread" and pd.notna(p.open_line):
+            df.at[i, "edge_at_open"] = round((p.margin + p.open_line) * s, 2)
+        elif market == "total" and pd.notna(p.open_total):
+            df.at[i, "edge_at_open"] = round((p.proj - p.open_total) * s, 2)
+        h = by_game.get(p.id)
+        seen = None if h is None else h[h.t <= pd.Timestamp(p.logged_at)]
+        if seen is not None and len(seen):
+            o = seen.iloc[-1].to_dict()
+            best, _ = best_for(o, market, p.side)
+            if best is not None:
+                df.at[i, "best_line"], df.at[i, "best_books"] = best, o.get("books")
+    return df
+
+
+def grade_extra(df, market):
+    """Fills result_at_open, clv_from_open and result_best for finished games, including games graded
+    before those columns existed. Only blanks are filled."""
+    opener, close, final = ("open_line", "close_line", "final_margin") if market == "spread" else ("open_total", "close_total", "final_total")
+    grade = (lambda f, line, side: ats(f, line, side)) if market == "spread" else (lambda f, line, side: over_under(f, line, side))
+    for i, p in df[df[final].notna()].iterrows():
+        s = 1 if p.side in ("home", "over") else -1
+        if pd.isna(p.result_at_open) and pd.notna(p[opener]):
+            df.at[i, "result_at_open"] = grade(p[final], p[opener], p.side)
+        if pd.isna(p.clv_from_open) and pd.notna(p[opener]) and pd.notna(p[close]):
+            # a spread gains when the picked side's line falls; a total when it moves the pick's way
+            df.at[i, "clv_from_open"] = round(((p[opener] - p[close]) if market == "spread" else (p[close] - p[opener])) * s, 2)
+        if pd.isna(p.result_best) and pd.notna(p.best_line):
+            # best_line is the picked team's own line; ats() takes the home line
+            line = p.best_line * s if market == "spread" else p.best_line
+            df.at[i, "result_best"] = grade(p[final], line, p.side)
+    return df
 
 
 def weeks_to_check():
@@ -108,7 +231,7 @@ def qb_shift(applied):
     return sum(a["points"] * (-1 if side == "home" else 1) for side, a in applied)
 
 
-def log_picks(weeks, picks, ratings, weights, now, eff_scale=None, sr_scale=None, adjust=None):
+def log_picks(weeks, picks, ratings, weights, now, eff_scale=None, sr_scale=None, adjust=None, shop=({}, None)):
     """Logs every source's pick for games seen with a line for the first time. adjust: the quarterback
     placeholders in force (qb_adjustments), which are part of the projection being logged. Returns
     (picks, games logged, the placeholders used as QB_LOG rows)."""
@@ -126,11 +249,12 @@ def log_picks(weeks, picks, ratings, weights, now, eff_scale=None, sr_scale=None
                 if m is None:
                     continue
                 edge = m + g.line
+                side = "home" if edge >= 0 else "away"
                 new.append(dict(logged_at=now, id=g.id, season=info["season"], seasontype=info["seasontype"],
                                 week=info["week"], kickoff=g.kickoff, home=g.home, away=g.away, neutral=g.neutral,
                                 source=src, margin=round(m, 2), line_logged=g.line, open_line=g.open_line,
-                                edge=round(abs(edge), 2), side="home" if edge >= 0 else "away",
-                                tier=tier_of(abs(edge))))
+                                edge=round(abs(edge), 2), side=side, tier=tier_of(abs(edge)),
+                                **measure(g, "spread", side, m, shop)))
     return pd.concat([picks, pd.DataFrame(new, columns=PICK_COLS)], ignore_index=True), len({p["id"] for p in new}), used
 
 
@@ -138,7 +262,7 @@ def tier_of(edge):
     return "strong" if edge >= STRONG else "lean" if edge >= LEAN else "small"
 
 
-def log_totals(weeks, totals, ratings, weights, now):
+def log_totals(weeks, totals, ratings, weights, now, shop=({}, None)):
     """Logs every totals source's over/under pick for games seen with a total for the first time."""
     have = set(totals["id"])
     new = []
@@ -152,10 +276,12 @@ def log_totals(weeks, totals, ratings, weights, now):
                 if t is None:
                     continue
                 edge = t - g.total
+                side = "over" if edge >= 0 else "under"
                 new.append(dict(logged_at=now, id=g.id, season=info["season"], seasontype=info["seasontype"],
                                 week=info["week"], kickoff=g.kickoff, home=g.home, away=g.away, neutral=g.neutral,
                                 source=src, proj=round(t, 2), total_logged=g.total, open_total=g.open_total,
-                                edge=round(abs(edge), 2), side="over" if edge >= 0 else "under", tier=tier_of(abs(edge))))
+                                edge=round(abs(edge), 2), side=side, tier=tier_of(abs(edge)),
+                                **measure(g, "total", side, t, shop)))
     return pd.concat([totals, pd.DataFrame(new, columns=TOTAL_COLS)], ignore_index=True), len({p["id"] for p in new})
 
 
@@ -304,17 +430,18 @@ def main():
     weeks = weeks_to_check()
     n_lines = record_lines(weeks, now)
 
-    picks = load(PICKS, PICK_COLS).astype({c: object for c in ("result_logged", "result_close")})
+    picks = backfill(load_log(PICKS, PICK_COLS), "spread")
+    shop = shop_snapshot(now)
     ratings, _, _ = sources.season_ratings(weeks[0][0]["season"])
     ratings = ratings.set_index("team")
     anchor = json.loads(sources.ANCHOR.read_text()) if sources.ANCHOR.exists() else {}
     picks, n_new, used = log_picks(weeks, picks, ratings, anchor.get("weights"), now, anchor.get("eff_scale"),
-                                   anchor.get("sr_scale"), qb_adjustments())
-    totals = load(TOTALS, TOTAL_COLS).astype({c: object for c in ("result_logged", "result_close")})
-    totals, n_tot = log_totals(weeks, totals, ratings, anchor.get("total_weights"), now)
+                                   anchor.get("sr_scale"), qb_adjustments(), shop)
+    totals = backfill(load_log(TOTALS, TOTAL_COLS), "total")
+    totals, n_tot = log_totals(weeks, totals, ratings, anchor.get("total_weights"), now, shop)
     scores = final_scores(weeks, picks, totals)
-    picks = update_picks(picks, scores)
-    totals = update_totals(totals, scores)
+    picks = grade_extra(update_picks(picks, scores), "spread")
+    totals = grade_extra(update_totals(totals, scores), "total")
     picks.to_csv(PICKS, index=False)
     totals.to_csv(TOTALS, index=False)
     if used:  # saved right after the picks they're part of; a rerun after a crash can't add them twice
