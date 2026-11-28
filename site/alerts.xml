@@ -5,7 +5,35 @@
   <id>https://davischamann-alt.github.io/fourth-and-value/alerts.xml</id>
   <link rel="self" href="https://davischamann-alt.github.io/fourth-and-value/alerts.xml"/>
   <link href="https://davischamann-alt.github.io/fourth-and-value/"/>
-  <updated>2026-11-28T13:11:51Z</updated>
+  <updated>2026-11-28T18:13:57Z</updated>
+  <entry>
+    <id>tag:fourth-and-value,2026-11-28:key:401858316:2026-11-28T18:13Z</id>
+    <title>Line onto 7: SMU @ Stanford</title>
+    <updated>2026-11-28T18:13:57Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401858316"/>
+    <summary>The line moved from Stanford +7.5 to Stanford +7, onto 7, away from the model's pick (SMU). Sat Nov 28, 3:30 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-11-28:key:401860927:2026-11-28T18:13Z</id>
+    <title>Line off 3: Oregon State @ Fresno State</title>
+    <updated>2026-11-28T18:13:57Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401860927"/>
+    <summary>The line moved from Fresno State -3 to Fresno State -2.5, off 3, toward the model's pick (Oregon State). Sat Nov 28, 10:00 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-11-28:key:401866475:2026-11-28T18:13Z</id>
+    <title>Line off 3: Massachusetts @ Bowling Green</title>
+    <updated>2026-11-28T18:13:57Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401866475"/>
+    <summary>The line moved from Bowling Green -3 to Bowling Green -3.5, off 3, away from the model's pick (Massachusetts). Sat Nov 28, 3:30 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-11-28:key:401871062:2026-11-28T18:13Z</id>
+    <title>Line onto 3: Jacksonville State @ Delaware</title>
+    <updated>2026-11-28T18:13:57Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401871062"/>
+    <summary>The line moved from Delaware -2.5 to Delaware -3, onto 3, away from the model's pick (Jacksonville State). Sat Nov 28, 3:30 PM ET.</summary>
+  </entry>
   <entry>
     <id>tag:fourth-and-value,2026-11-28:key:401858317:2026-11-28T13:10Z</id>
     <title>Line off 3: Virginia @ Virginia Tech</title>
@@ -327,33 +355,5 @@
     <updated>2026-11-22T20:45:48Z</updated>
     <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401866475"/>
     <summary>Massachusetts @ Bowling Green, Sat Nov 28, 3:30 PM ET. Blend takes Massachusetts +2.5, a 4.0-point edge, logged when the line first appeared. QB change: Austin Novosad led Bowling Green's passing in the last 2 games; Jay Kastantin led it in 9 of 11 games. The ratings mostly reflect Jay Kastantin's games. Worth a bet at Massachusetts +3 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-11-22:pick:401871062</id>
-    <title>New pick: Jacksonville State +2.5</title>
-    <updated>2026-11-22T20:45:48Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401871062"/>
-    <summary>Jacksonville State @ Delaware, Sat Nov 28, 3:30 PM ET. Blend takes Jacksonville State +2.5, a 1.6-point edge, logged when the line first appeared. Worth a bet at Jacksonville State +3.5 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-11-22:pick:401862843</id>
-    <title>Check the news: North Texas -4</title>
-    <updated>2026-11-22T20:45:48Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401862843"/>
-    <summary>UAB @ North Texas, Sat Nov 28, 4:00 PM ET. Blend takes North Texas -4, a 6.8-point edge, logged when the line first appeared. QB change: Chris Jimerson Jr. led North Texas's passing in the last game; Tayven Jackson led it in 10 of 11 games. The ratings mostly reflect Tayven Jackson's games. The pick includes the QB adjustment: 2 points off North Texas. Worth a bet at this number at -110.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-11-22:pick:401860929</id>
-    <title>Check the news: Washington State +2.5</title>
-    <updated>2026-11-22T20:45:48Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401860929"/>
-    <summary>San Diego State @ Washington State, Sat Nov 28, 6:30 PM ET. Blend takes Washington State +2.5, a 8.9-point edge, logged when the line first appeared. Worth a bet at this number at -110.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-11-22:pick:401858315</id>
-    <title>New pick: Pittsburgh -8.5</title>
-    <updated>2026-11-22T20:45:48Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401858315"/>
-    <summary>Pittsburgh @ California, Sat Nov 28, 7:30 PM ET. Blend takes Pittsburgh -8.5, a 1.9-point edge, logged when the line first appeared. QB change: Holden Geriner led Pittsburgh's passing in the last game; Mason Heintschel led it in 5 of 11 games. The ratings mostly reflect Mason Heintschel's games. The pick includes the QB adjustment: 2 points off Pittsburgh. Worth a bet at Pittsburgh -7.5 or better at -110; the site shows the best number on offer.</summary>
   </entry>
 </feed>

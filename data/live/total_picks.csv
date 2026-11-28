@@ -1,641 +1,641 @@
-logged_at,id,season,seasontype,week,kickoff,home,away,neutral,source,proj,total_logged,open_total,edge,side,tier,close_total,final_total,result_logged,result_close,clv
-2026-10-29T23:15Z,401862812,2026,2,9,2026-10-29T23:30Z,North Texas,Florida Atlantic,False,points,82.81,77.5,69.5,5.31,over,strong,77.5,89.0,W,W,0.0
-2026-10-29T23:15Z,401862812,2026,2,9,2026-10-29T23:30Z,North Texas,Florida Atlantic,False,anchored,74.09,77.5,69.5,3.41,under,strong,77.5,89.0,L,L,-0.0
-2026-10-29T23:15Z,401869963,2026,2,9,2026-10-29T23:30Z,James Madison,Troy,False,points,56.9,52.5,52.5,4.4,over,strong,52.5,45.0,L,L,0.0
-2026-10-29T23:15Z,401869963,2026,2,9,2026-10-29T23:30Z,James Madison,Troy,False,anchored,53.71,52.5,52.5,1.21,over,small,52.5,45.0,L,L,0.0
-2026-10-29T23:15Z,401862813,2026,2,9,2026-10-30T23:00Z,Charlotte,Tulane,False,points,45.79,47.5,45.5,1.71,under,lean,47.5,69.0,L,L,-0.0
-2026-10-29T23:15Z,401862813,2026,2,9,2026-10-30T23:00Z,Charlotte,Tulane,False,anchored,49.1,47.5,45.5,1.6,over,lean,47.5,69.0,W,W,0.0
-2026-10-29T23:15Z,401856844,2026,2,9,2026-10-30T23:30Z,UCF,Baylor,False,points,49.69,48.5,49.5,1.19,over,small,49.5,50.0,W,W,1.0
-2026-10-29T23:15Z,401856844,2026,2,9,2026-10-30T23:30Z,UCF,Baylor,False,anchored,50.17,48.5,49.5,1.67,over,lean,49.5,50.0,W,W,1.0
-2026-10-29T23:15Z,401866451,2026,2,9,2026-10-31T02:30Z,Sacramento State,Kent State,False,points,44.06,46.5,45.5,2.44,under,lean,46.5,41.0,W,W,-0.0
-2026-10-29T23:15Z,401866451,2026,2,9,2026-10-31T02:30Z,Sacramento State,Kent State,False,anchored,48.23,46.5,45.5,1.73,over,lean,46.5,41.0,L,L,0.0
-2026-10-29T23:15Z,401859185,2026,2,9,2026-10-31T16:00Z,Navy,Notre Dame,True,points,56.78,56.5,53.5,0.28,over,small,56.5,48.0,L,L,0.0
-2026-10-29T23:15Z,401859185,2026,2,9,2026-10-31T16:00Z,Navy,Notre Dame,True,anchored,56.59,56.5,53.5,0.09,over,small,56.5,48.0,L,L,0.0
-2026-10-29T23:15Z,401856842,2026,2,9,2026-10-31T16:00Z,Texas Tech,Arizona,False,points,52.09,54.5,52.5,2.41,under,lean,54.5,60.0,L,L,-0.0
-2026-10-29T23:15Z,401856842,2026,2,9,2026-10-31T16:00Z,Texas Tech,Arizona,False,anchored,54.72,54.5,52.5,0.22,over,small,54.5,60.0,W,W,0.0
-2026-10-29T23:15Z,401858278,2026,2,9,2026-10-31T16:00Z,Syracuse,SMU,False,points,59.09,57.5,55.5,1.59,over,lean,58.5,57.0,L,L,1.0
-2026-10-29T23:15Z,401858278,2026,2,9,2026-10-31T16:00Z,Syracuse,SMU,False,anchored,57.52,57.5,55.5,0.02,over,small,58.5,57.0,L,L,1.0
-2026-10-29T23:15Z,401858502,2026,2,9,2026-10-31T16:00Z,Iowa,Wisconsin,False,points,37.58,36.5,39.5,1.08,over,small,36.5,30.0,L,L,0.0
-2026-10-29T23:15Z,401858502,2026,2,9,2026-10-31T16:00Z,Iowa,Wisconsin,False,anchored,40.42,36.5,39.5,3.92,over,strong,36.5,30.0,L,L,0.0
-2026-10-29T23:15Z,401858277,2026,2,9,2026-10-31T16:00Z,NC State,California,False,points,60.69,56.5,56.5,4.19,over,strong,56.5,41.0,L,L,0.0
-2026-10-29T23:15Z,401858277,2026,2,9,2026-10-31T16:00Z,NC State,California,False,anchored,56.94,56.5,56.5,0.44,over,small,56.5,41.0,L,L,0.0
-2026-10-29T23:15Z,401858279,2026,2,9,2026-10-31T16:00Z,Duke,Boston College,False,points,41.59,48.5,47.5,6.91,under,strong,48.5,49.0,L,L,-0.0
-2026-10-29T23:15Z,401858279,2026,2,9,2026-10-31T16:00Z,Duke,Boston College,False,anchored,49.45,48.5,47.5,0.95,over,small,48.5,49.0,W,W,0.0
-2026-10-29T23:15Z,401858503,2026,2,9,2026-10-31T16:00Z,Maryland,Illinois,False,points,60.05,54.5,52.5,5.55,over,strong,53.5,37.0,L,L,-1.0
-2026-10-29T23:15Z,401858503,2026,2,9,2026-10-31T16:00Z,Maryland,Illinois,False,anchored,55.44,54.5,52.5,0.94,over,small,53.5,37.0,L,L,-1.0
-2026-10-29T23:15Z,401862816,2026,2,9,2026-10-31T16:00Z,South Florida,UAB,False,points,40.27,42.5,46.5,2.23,under,lean,41.5,40.0,W,W,1.0
-2026-10-29T23:15Z,401862816,2026,2,9,2026-10-31T16:00Z,South Florida,UAB,False,anchored,45.0,42.5,46.5,2.5,over,lean,41.5,40.0,L,L,-1.0
-2026-10-29T23:15Z,401866452,2026,2,9,2026-10-31T16:00Z,Western Michigan,Bowling Green,False,points,46.61,44.5,43.5,2.11,over,lean,44.5,33.0,L,L,0.0
-2026-10-29T23:15Z,401866452,2026,2,9,2026-10-31T16:00Z,Western Michigan,Bowling Green,False,anchored,47.01,44.5,43.5,2.51,over,lean,44.5,33.0,L,L,0.0
-2026-10-29T23:15Z,401858507,2026,2,9,2026-10-31T16:30Z,Rutgers,Michigan,False,points,51.33,45.5,47.5,5.83,over,strong,46.5,49.0,W,W,1.0
-2026-10-29T23:15Z,401858507,2026,2,9,2026-10-31T16:30Z,Rutgers,Michigan,False,anchored,48.16,45.5,47.5,2.66,over,lean,46.5,49.0,W,W,1.0
-2026-10-29T23:15Z,401856735,2026,2,9,2026-10-31T16:45Z,Ole Miss,Auburn,False,points,53.95,57.5,53.5,3.55,under,strong,58.5,60.0,L,L,-1.0
-2026-10-29T23:15Z,401856735,2026,2,9,2026-10-31T16:45Z,Ole Miss,Auburn,False,anchored,57.06,57.5,53.5,0.44,under,small,58.5,60.0,L,L,-1.0
-2026-10-29T23:15Z,401871096,2026,2,9,2026-10-31T17:00Z,Old Dominion,Marshall,False,points,39.58,44.5,46.5,4.92,under,strong,46.5,59.0,L,L,-2.0
-2026-10-29T23:15Z,401871096,2026,2,9,2026-10-31T17:00Z,Old Dominion,Marshall,False,anchored,46.38,44.5,46.5,1.88,over,lean,46.5,59.0,W,W,2.0
-2026-10-29T23:15Z,401856846,2026,2,9,2026-10-31T18:00Z,Colorado,Kansas State,False,points,49.82,46.5,48.5,3.32,over,strong,46.5,51.0,W,W,0.0
-2026-10-29T23:15Z,401856846,2026,2,9,2026-10-31T18:00Z,Colorado,Kansas State,False,anchored,48.74,46.5,48.5,2.24,over,lean,46.5,51.0,W,W,0.0
-2026-10-29T23:15Z,401869944,2026,2,9,2026-10-31T18:00Z,Georgia State,Coastal Carolina,False,points,58.03,55.5,57.5,2.53,over,lean,55.5,51.0,L,L,0.0
-2026-10-29T23:15Z,401869944,2026,2,9,2026-10-31T18:00Z,Georgia State,Coastal Carolina,False,anchored,55.98,55.5,57.5,0.48,over,small,55.5,51.0,L,L,0.0
-2026-10-29T23:15Z,401861966,2026,2,9,2026-10-31T19:00Z,Air Force,UConn,False,points,56.04,51.5,56.5,4.54,over,strong,53.5,61.0,W,W,2.0
-2026-10-29T23:15Z,401861966,2026,2,9,2026-10-31T19:00Z,Air Force,UConn,False,anchored,52.91,51.5,56.5,1.41,over,small,53.5,61.0,W,W,2.0
-2026-10-29T23:15Z,401862815,2026,2,9,2026-10-31T19:00Z,East Carolina,Temple,False,points,51.1,49.5,49.5,1.6,over,lean,51.5,26.0,L,L,2.0
-2026-10-29T23:15Z,401862815,2026,2,9,2026-10-31T19:00Z,East Carolina,Temple,False,anchored,51.02,49.5,49.5,1.52,over,lean,51.5,26.0,L,L,2.0
-2026-10-29T23:15Z,401871097,2026,2,9,2026-10-31T19:00Z,South Alabama,Louisiana Tech,False,points,65.81,58.5,56.5,7.31,over,strong,57.5,55.0,L,L,-1.0
-2026-10-29T23:15Z,401871097,2026,2,9,2026-10-31T19:00Z,South Alabama,Louisiana Tech,False,anchored,58.84,58.5,56.5,0.34,over,small,57.5,55.0,L,L,-1.0
-2026-10-29T23:15Z,401858283,2026,2,9,2026-10-31T19:15Z,Louisville,Stanford,False,points,60.84,60.5,61.5,0.34,over,small,59.5,76.0,W,W,-1.0
-2026-10-29T23:15Z,401858283,2026,2,9,2026-10-31T19:15Z,Louisville,Stanford,False,anchored,59.84,60.5,61.5,0.66,under,small,59.5,76.0,L,L,1.0
-2026-10-29T23:15Z,401856734,2026,2,9,2026-10-31T19:30Z,Georgia,Florida,True,points,68.59,56.5,53.5,12.09,over,strong,56.5,35.0,L,L,0.0
-2026-10-29T23:15Z,401856734,2026,2,9,2026-10-31T19:30Z,Georgia,Florida,True,anchored,57.65,56.5,53.5,1.15,over,small,56.5,35.0,L,L,0.0
-2026-10-29T23:15Z,401858501,2026,2,9,2026-10-31T19:30Z,Indiana,Minnesota,False,points,40.2,41.5,45.5,1.3,under,small,40.5,39.0,W,W,1.0
-2026-10-29T23:15Z,401858501,2026,2,9,2026-10-31T19:30Z,Indiana,Minnesota,False,anchored,44.27,41.5,45.5,2.77,over,lean,40.5,39.0,L,L,-1.0
-2026-10-29T23:15Z,401856843,2026,2,9,2026-10-31T19:30Z,BYU,Arizona State,False,points,57.62,48.5,51.5,9.12,over,strong,47.5,47.0,L,L,-1.0
-2026-10-29T23:15Z,401856843,2026,2,9,2026-10-31T19:30Z,BYU,Arizona State,False,anchored,50.89,48.5,51.5,2.39,over,lean,47.5,47.0,L,L,-1.0
-2026-10-29T23:15Z,401858505,2026,2,9,2026-10-31T19:30Z,Oregon,Northwestern,False,points,50.55,47.5,50.5,3.05,over,strong,47.5,60.0,W,W,0.0
-2026-10-29T23:15Z,401858505,2026,2,9,2026-10-31T19:30Z,Oregon,Northwestern,False,anchored,49.53,47.5,50.5,2.03,over,lean,47.5,60.0,W,W,0.0
-2026-10-29T23:15Z,401856845,2026,2,9,2026-10-31T19:30Z,TCU,Kansas,False,points,40.66,45.5,48.5,4.84,under,strong,45.5,38.0,W,W,-0.0
-2026-10-29T23:15Z,401856845,2026,2,9,2026-10-31T19:30Z,TCU,Kansas,False,anchored,47.2,45.5,48.5,1.7,over,lean,45.5,38.0,L,L,0.0
-2026-10-29T23:15Z,401860910,2026,2,9,2026-10-31T19:30Z,Utah State,Colorado State,False,points,61.92,63.5,64.5,1.58,under,lean,60.5,45.0,W,W,3.0
-2026-10-29T23:15Z,401860910,2026,2,9,2026-10-31T19:30Z,Utah State,Colorado State,False,anchored,62.1,63.5,64.5,1.4,under,small,60.5,45.0,W,W,3.0
-2026-10-29T23:15Z,401864531,2026,2,9,2026-10-31T19:30Z,North Dakota State,UTEP,False,points,46.54,42.5,49.5,4.04,over,strong,44.5,38.0,L,L,2.0
-2026-10-29T23:15Z,401864531,2026,2,9,2026-10-31T19:30Z,North Dakota State,UTEP,False,anchored,45.56,42.5,49.5,3.06,over,strong,44.5,38.0,L,L,2.0
-2026-10-29T23:15Z,401871059,2026,2,9,2026-10-31T19:30Z,Liberty,Florida International,False,points,33.27,45.5,44.5,12.23,under,strong,45.5,59.0,L,L,-0.0
-2026-10-29T23:15Z,401871059,2026,2,9,2026-10-31T19:30Z,Liberty,Florida International,False,anchored,46.53,45.5,44.5,1.03,over,small,45.5,59.0,W,W,0.0
-2026-10-29T23:15Z,401871095,2026,2,9,2026-10-31T19:30Z,UL Monroe,Southern Miss,False,points,58.3,55.5,52.5,2.8,over,lean,54.5,56.0,W,W,-1.0
-2026-10-29T23:15Z,401871095,2026,2,9,2026-10-31T19:30Z,UL Monroe,Southern Miss,False,anchored,56.0,55.5,52.5,0.5,over,small,54.5,56.0,W,W,-1.0
-2026-10-29T23:15Z,401856848,2026,2,9,2026-10-31T19:45Z,Cincinnati,Utah,False,points,59.79,56.5,56.5,3.29,over,strong,56.5,74.0,W,W,0.0
-2026-10-29T23:15Z,401856848,2026,2,9,2026-10-31T19:45Z,Cincinnati,Utah,False,anchored,56.86,56.5,56.5,0.36,over,small,56.5,74.0,W,W,0.0
-2026-10-29T23:15Z,401858284,2026,2,9,2026-10-31T19:45Z,Wake Forest,Virginia,False,points,44.84,49.5,49.5,4.66,under,strong,47.5,58.0,L,L,2.0
-2026-10-29T23:15Z,401858284,2026,2,9,2026-10-31T19:45Z,Wake Forest,Virginia,False,anchored,50.46,49.5,49.5,0.96,over,small,47.5,58.0,W,W,-2.0
-2026-10-29T23:15Z,401864529,2026,2,9,2026-10-31T20:00Z,San José State,New Mexico,False,points,45.62,42.5,42.5,3.12,over,strong,42.5,37.0,L,L,0.0
-2026-10-29T23:15Z,401864529,2026,2,9,2026-10-31T20:00Z,San José State,New Mexico,False,anchored,45.48,42.5,42.5,2.98,over,lean,42.5,37.0,L,L,0.0
-2026-10-29T23:15Z,401858508,2026,2,9,2026-10-31T20:15Z,UCLA,Nevada,False,points,47.29,44.5,48.5,2.79,over,lean,42.5,27.0,L,L,-2.0
-2026-10-29T23:15Z,401858508,2026,2,9,2026-10-31T20:15Z,UCLA,Nevada,False,anchored,47.07,44.5,48.5,2.57,over,lean,42.5,27.0,L,L,-2.0
-2026-10-29T23:15Z,401856736,2026,2,9,2026-10-31T20:15Z,Oklahoma,South Carolina,False,points,47.05,44.5,43.5,2.55,over,lean,44.5,67.0,W,W,0.0
-2026-10-29T23:15Z,401856736,2026,2,9,2026-10-31T20:15Z,Oklahoma,South Carolina,False,anchored,47.05,44.5,43.5,2.55,over,lean,44.5,67.0,W,W,0.0
-2026-10-29T23:15Z,401858506,2026,2,9,2026-10-31T20:15Z,Penn State,Purdue,False,points,59.2,54.5,52.5,4.7,over,strong,55.5,48.0,L,L,1.0
-2026-10-29T23:15Z,401858506,2026,2,9,2026-10-31T20:15Z,Penn State,Purdue,False,anchored,55.36,54.5,52.5,0.86,over,small,55.5,48.0,L,L,1.0
-2026-10-29T23:15Z,401869846,2026,2,9,2026-10-31T22:30Z,Georgia Southern,App State,False,points,49.67,56.5,54.5,6.83,under,strong,55.5,22.0,W,W,1.0
-2026-10-29T23:15Z,401869846,2026,2,9,2026-10-31T22:30Z,Georgia Southern,App State,False,anchored,55.95,56.5,54.5,0.55,under,small,55.5,22.0,W,W,1.0
-2026-10-29T23:15Z,401856847,2026,2,9,2026-10-31T23:00Z,Iowa State,Oklahoma State,False,points,56.83,57.5,56.5,0.67,under,small,58.5,100.0,L,L,-1.0
-2026-10-29T23:15Z,401856847,2026,2,9,2026-10-31T23:00Z,Iowa State,Oklahoma State,False,anchored,57.31,57.5,56.5,0.19,under,small,58.5,100.0,L,L,-1.0
-2026-10-29T23:15Z,401858280,2026,2,9,2026-10-31T23:00Z,Florida State,Clemson,False,points,46.08,49.5,51.5,3.42,under,strong,50.5,60.0,L,L,-1.0
-2026-10-29T23:15Z,401858280,2026,2,9,2026-10-31T23:00Z,Florida State,Clemson,False,anchored,50.57,49.5,51.5,1.07,over,small,50.5,60.0,W,W,1.0
-2026-10-29T23:15Z,401860909,2026,2,9,2026-10-31T23:00Z,San Diego State,Washington State,False,points,50.94,48.5,48.5,2.44,over,lean,47.5,46.0,L,L,-1.0
-2026-10-29T23:15Z,401860909,2026,2,9,2026-10-31T23:00Z,San Diego State,Washington State,False,anchored,50.29,48.5,48.5,1.79,over,lean,47.5,46.0,L,L,-1.0
-2026-10-29T23:15Z,401858282,2026,2,9,2026-10-31T23:30Z,North Carolina,Miami,False,points,59.21,52.5,50.5,6.71,over,strong,52.5,73.0,W,W,0.0
-2026-10-29T23:15Z,401858282,2026,2,9,2026-10-31T23:30Z,North Carolina,Miami,False,anchored,53.92,52.5,50.5,1.42,over,small,52.5,73.0,W,W,0.0
-2026-10-29T23:15Z,401858509,2026,2,9,2026-10-31T23:30Z,USC,Ohio State,False,points,59.83,51.5,55.5,8.33,over,strong,50.5,48.0,L,L,-1.0
-2026-10-29T23:15Z,401858509,2026,2,9,2026-10-31T23:30Z,USC,Ohio State,False,anchored,53.25,51.5,55.5,1.75,over,lean,50.5,48.0,L,L,-1.0
-2026-10-29T23:15Z,401856737,2026,2,9,2026-10-31T23:30Z,Texas,Mississippi State,False,points,53.57,50.5,52.5,3.07,over,strong,49.5,34.0,L,L,-1.0
-2026-10-29T23:15Z,401856737,2026,2,9,2026-10-31T23:30Z,Texas,Mississippi State,False,anchored,51.97,50.5,52.5,1.47,over,small,49.5,34.0,L,L,-1.0
-2026-10-29T23:15Z,401858281,2026,2,9,2026-10-31T23:30Z,Pittsburgh,Georgia Tech,False,points,55.66,54.5,52.5,1.16,over,small,54.5,45.0,L,L,0.0
-2026-10-29T23:15Z,401858281,2026,2,9,2026-10-31T23:30Z,Pittsburgh,Georgia Tech,False,anchored,55.04,54.5,52.5,0.54,over,small,54.5,45.0,L,L,0.0
-2026-10-29T23:15Z,401856733,2026,2,9,2026-10-31T23:45Z,Arkansas,Missouri,False,points,45.52,49.5,48.5,3.98,under,strong,48.5,44.0,W,W,1.0
-2026-10-29T23:15Z,401856733,2026,2,9,2026-10-31T23:45Z,Arkansas,Missouri,False,anchored,50.52,49.5,48.5,1.02,over,small,48.5,44.0,L,L,-1.0
-2026-10-29T23:15Z,401858504,2026,2,9,2026-11-01T00:00Z,Nebraska,Washington,False,points,51.83,50.5,49.5,1.33,over,small,49.5,27.0,L,L,-1.0
-2026-10-29T23:15Z,401858504,2026,2,9,2026-11-01T00:00Z,Nebraska,Washington,False,anchored,51.81,50.5,49.5,1.31,over,small,49.5,27.0,L,L,-1.0
-2026-10-29T23:15Z,401862814,2026,2,9,2026-11-01T00:00Z,Memphis,Army,False,points,62.89,60.5,56.5,2.39,over,lean,59.5,71.0,W,W,-1.0
-2026-10-29T23:15Z,401862814,2026,2,9,2026-11-01T00:00Z,Memphis,Army,False,anchored,60.02,60.5,56.5,0.48,under,small,59.5,71.0,L,L,1.0
-2026-10-29T23:15Z,401860908,2026,2,9,2026-11-01T02:00Z,Boise State,Texas State,False,points,63.58,63.5,65.5,0.08,over,small,63.5,91.0,W,W,0.0
-2026-10-29T23:15Z,401860908,2026,2,9,2026-11-01T02:00Z,Boise State,Texas State,False,anchored,62.25,63.5,65.5,1.25,under,small,63.5,91.0,L,L,-0.0
-2026-10-29T23:15Z,401864530,2026,2,9,2026-11-01T02:30Z,UNLV,Northern Illinois,False,points,49.66,54.5,52.5,4.84,under,strong,55.5,55.0,L,W,-1.0
-2026-10-29T23:15Z,401864530,2026,2,9,2026-11-01T02:30Z,UNLV,Northern Illinois,False,anchored,54.5,54.5,52.5,0.0,over,small,55.5,55.0,W,L,1.0
-2026-10-29T23:15Z,401860924,2026,2,9,2026-11-01T03:00Z,Fresno State,Oregon State,False,points,56.81,58.5,56.5,1.69,under,lean,57.5,60.0,L,L,1.0
-2026-10-29T23:15Z,401860924,2026,2,9,2026-11-01T03:00Z,Fresno State,Oregon State,False,anchored,58.03,58.5,56.5,0.47,under,small,57.5,60.0,L,L,1.0
-2026-10-29T23:15Z,401858288,2026,2,10,2026-11-07T00:00Z,SMU,Virginia Tech,False,points,59.2,57.5,57.5,1.7,over,lean,56.5,79.0,W,W,-1.0
-2026-10-29T23:15Z,401858288,2026,2,10,2026-11-07T00:00Z,SMU,Virginia Tech,False,anchored,57.53,57.5,57.5,0.03,over,small,56.5,79.0,W,W,-1.0
-2026-10-29T23:15Z,401858512,2026,2,10,2026-11-07T05:00Z,Minnesota,UCLA,False,points,45.08,42.5,42.5,2.58,over,lean,37.5,54.0,W,W,-5.0
-2026-10-29T23:15Z,401858512,2026,2,10,2026-11-07T05:00Z,Minnesota,UCLA,False,anchored,45.43,42.5,42.5,2.93,over,lean,37.5,54.0,W,W,-5.0
-2026-10-29T23:15Z,401858513,2026,2,10,2026-11-07T05:00Z,Northwestern,Iowa,False,points,44.72,42.5,42.5,2.22,over,lean,42.5,34.0,L,L,0.0
-2026-10-29T23:15Z,401858513,2026,2,10,2026-11-07T05:00Z,Northwestern,Iowa,False,anchored,45.4,42.5,42.5,2.9,over,lean,42.5,34.0,L,L,0.0
-2026-10-29T23:15Z,401858511,2026,2,10,2026-11-07T05:00Z,Michigan,Michigan State,False,points,37.99,39.5,50.5,1.51,under,lean,39.5,21.0,W,W,-0.0
-2026-10-29T23:15Z,401858511,2026,2,10,2026-11-07T05:00Z,Michigan,Michigan State,False,anchored,42.63,39.5,50.5,3.13,over,strong,39.5,21.0,L,L,0.0
-2026-10-29T23:15Z,401856849,2026,2,10,2026-11-07T17:00Z,Utah,BYU,False,points,51.57,48.5,51.5,3.07,over,strong,49.5,48.0,L,L,1.0
-2026-10-29T23:15Z,401856849,2026,2,10,2026-11-07T17:00Z,Utah,BYU,False,anchored,50.34,48.5,51.5,1.84,over,lean,49.5,48.0,L,L,1.0
-2026-10-29T23:15Z,401856743,2026,2,10,2026-11-07T17:00Z,Missouri,Texas,False,points,45.56,49.5,49.5,3.94,under,strong,43.5,54.0,L,L,6.0
-2026-10-29T23:15Z,401856743,2026,2,10,2026-11-07T17:00Z,Missouri,Texas,False,anchored,50.53,49.5,49.5,1.03,over,small,43.5,54.0,W,W,-6.0
-2026-10-29T23:15Z,401858514,2026,2,10,2026-11-07T20:30Z,Ohio State,Oregon,False,points,52.96,45.5,52.5,7.46,over,strong,44.5,69.0,W,W,-1.0
-2026-10-29T23:15Z,401858514,2026,2,10,2026-11-07T20:30Z,Ohio State,Oregon,False,anchored,48.3,45.5,52.5,2.8,over,lean,44.5,69.0,W,W,-1.0
-2026-10-29T23:15Z,401856740,2026,2,10,2026-11-07T20:30Z,LSU,Alabama,False,points,59.98,52.5,54.5,7.48,over,strong,53.5,44.0,L,L,1.0
-2026-10-29T23:15Z,401856740,2026,2,10,2026-11-07T20:30Z,LSU,Alabama,False,anchored,53.99,52.5,54.5,1.49,over,small,53.5,44.0,L,L,1.0
-2026-10-29T23:15Z,401856745,2026,2,10,2026-11-07T23:15Z,Tennessee,Kentucky,False,points,52.01,50.5,50.5,1.51,over,lean,49.5,40.0,L,L,-1.0
-2026-10-29T23:15Z,401856745,2026,2,10,2026-11-07T23:15Z,Tennessee,Kentucky,False,anchored,51.83,50.5,50.5,1.33,over,small,49.5,40.0,L,L,-1.0
-2026-10-29T23:15Z,401858291,2026,2,10,2026-11-08T00:30Z,Notre Dame,Miami,False,points,65.85,55.5,54.5,10.35,over,strong,54.5,55.0,L,W,-1.0
-2026-10-29T23:15Z,401858291,2026,2,10,2026-11-08T00:30Z,Notre Dame,Miami,False,anchored,56.68,55.5,54.5,1.18,over,small,54.5,55.0,L,W,-1.0
-2026-10-29T23:15Z,401856741,2026,2,10,2026-11-08T00:30Z,Ole Miss,Georgia,False,points,63.9,56.5,55.5,7.4,over,strong,56.5,49.0,L,L,0.0
-2026-10-29T23:15Z,401856741,2026,2,10,2026-11-08T00:30Z,Ole Miss,Georgia,False,anchored,57.23,56.5,55.5,0.73,over,small,56.5,49.0,L,L,0.0
-2026-10-29T23:15Z,401862823,2026,2,10,2026-11-08T00:30Z,Army,Air Force,False,points,55.63,51.5,52.5,4.13,over,strong,43.5,45.0,L,W,-8.0
-2026-10-29T23:15Z,401862823,2026,2,10,2026-11-08T00:30Z,Army,Air Force,False,anchored,52.87,51.5,52.5,1.37,over,small,43.5,45.0,L,W,-8.0
-2026-10-29T23:15Z,401856739,2026,2,10,2026-11-08T00:45Z,Florida,Oklahoma,False,points,51.91,48.5,48.5,3.41,over,strong,45.5,30.0,L,L,-3.0
-2026-10-29T23:15Z,401856739,2026,2,10,2026-11-08T00:45Z,Florida,Oklahoma,False,anchored,50.37,48.5,48.5,1.87,over,lean,45.5,30.0,L,L,-3.0
-2026-10-31T23:26Z,401866453,2026,2,10,2026-11-04T00:00Z,Akron,Ohio,False,points,53.86,49.5,49.5,4.36,over,strong,51.5,48.0,L,L,2.0
-2026-10-31T23:26Z,401866453,2026,2,10,2026-11-04T00:00Z,Akron,Ohio,False,anchored,51.27,49.5,49.5,1.77,over,lean,51.5,48.0,L,L,2.0
-2026-10-31T23:26Z,401866454,2026,2,10,2026-11-04T01:00Z,Miami (OH),Buffalo,False,points,49.81,45.5,45.5,4.31,over,strong,44.5,65.0,W,W,-1.0
-2026-10-31T23:26Z,401866454,2026,2,10,2026-11-04T01:00Z,Miami (OH),Buffalo,False,anchored,48.02,45.5,45.5,2.52,over,lean,44.5,65.0,W,W,-1.0
-2026-10-31T23:26Z,401866455,2026,2,10,2026-11-05T00:00Z,Massachusetts,Ball State,False,points,50.98,48.5,48.5,2.48,over,lean,48.5,61.0,W,W,0.0
-2026-10-31T23:26Z,401866455,2026,2,10,2026-11-05T00:00Z,Massachusetts,Ball State,False,anchored,50.29,48.5,48.5,1.79,over,lean,48.5,61.0,W,W,0.0
-2026-10-31T23:26Z,401866456,2026,2,10,2026-11-05T00:30Z,Eastern Michigan,Central Michigan,True,points,42.25,46.5,46.5,4.25,under,strong,44.5,42.0,W,W,2.0
-2026-10-31T23:26Z,401866456,2026,2,10,2026-11-05T00:30Z,Eastern Michigan,Central Michigan,True,anchored,48.06,46.5,46.5,1.56,over,lean,44.5,42.0,L,L,-2.0
-2026-11-01T06:17Z,401866457,2026,2,10,2026-11-05T00:00Z,Sacramento State,Toledo,False,points,59.26,51.5,51.5,7.76,over,strong,52.5,37.0,L,L,1.0
-2026-11-01T06:17Z,401866457,2026,2,10,2026-11-05T00:00Z,Sacramento State,Toledo,False,anchored,53.2,51.5,51.5,1.7,over,lean,52.5,37.0,L,L,1.0
-2026-11-01T06:17Z,401862817,2026,2,10,2026-11-06T00:30Z,Florida Atlantic,UTSA,False,points,71.27,71.5,70.5,0.23,under,small,72.5,89.0,L,L,-1.0
-2026-11-01T06:17Z,401862817,2026,2,10,2026-11-06T00:30Z,Florida Atlantic,UTSA,False,anchored,68.72,71.5,70.5,2.78,under,lean,72.5,89.0,L,L,-1.0
-2026-11-01T06:17Z,401869964,2026,2,10,2026-11-06T01:00Z,Southern Miss,James Madison,False,points,62.43,55.5,56.5,6.93,over,strong,58.5,77.0,W,W,3.0
-2026-11-01T06:17Z,401869964,2026,2,10,2026-11-06T01:00Z,Southern Miss,James Madison,False,anchored,56.37,55.5,56.5,0.87,over,small,58.5,77.0,W,W,3.0
-2026-11-01T06:17Z,401862818,2026,2,10,2026-11-07T00:30Z,East Carolina,South Florida,False,points,42.06,45.5,45.5,3.44,under,strong,39.5,37.0,W,W,6.0
-2026-11-01T06:17Z,401862818,2026,2,10,2026-11-07T00:30Z,East Carolina,South Florida,False,anchored,47.32,45.5,45.5,1.82,over,lean,39.5,37.0,L,L,-6.0
-2026-11-01T06:17Z,401858510,2026,2,10,2026-11-07T01:00Z,Illinois,Nebraska,False,points,50.27,48.5,50.5,1.77,over,lean,52.5,37.0,L,L,4.0
-2026-11-01T06:17Z,401858510,2026,2,10,2026-11-07T01:00Z,Illinois,Nebraska,False,anchored,50.23,48.5,50.5,1.73,over,lean,52.5,37.0,L,L,4.0
-2026-11-01T06:17Z,401864533,2026,2,10,2026-11-07T02:00Z,Nevada,New Mexico,False,points,46.77,43.5,43.5,3.27,over,strong,38.5,34.0,L,L,-5.0
-2026-11-01T06:17Z,401864533,2026,2,10,2026-11-07T02:00Z,Nevada,New Mexico,False,anchored,46.3,43.5,43.5,2.8,over,lean,38.5,34.0,L,L,-5.0
-2026-11-01T06:17Z,401856855,2026,2,10,2026-11-07T03:15Z,Arizona,TCU,False,points,38.12,44.5,44.5,6.38,under,strong,46.5,57.0,L,L,-2.0
-2026-11-01T06:17Z,401856855,2026,2,10,2026-11-07T03:15Z,Arizona,TCU,False,anchored,46.25,44.5,44.5,1.75,over,lean,46.5,57.0,W,W,2.0
-2026-11-01T20:34Z,401856853,2026,2,10,2026-11-07T17:00Z,Baylor,Iowa State,False,points,49.42,51.5,50.5,2.08,under,lean,50.5,73.0,L,L,1.0
-2026-11-01T20:34Z,401856853,2026,2,10,2026-11-07T17:00Z,Baylor,Iowa State,False,anchored,52.32,51.5,50.5,0.82,over,small,50.5,73.0,W,W,-1.0
-2026-11-01T20:34Z,401858285,2026,2,10,2026-11-07T17:00Z,Syracuse,Clemson,False,points,47.5,49.5,49.5,2.0,under,lean,49.5,31.0,W,W,-0.0
-2026-11-01T20:34Z,401858285,2026,2,10,2026-11-07T17:00Z,Syracuse,Clemson,False,anchored,50.7,49.5,49.5,1.2,over,small,49.5,31.0,L,L,0.0
-2026-11-01T20:34Z,401858289,2026,2,10,2026-11-07T17:00Z,Boston College,Florida State,False,points,50.7,51.5,51.5,0.8,under,small,53.5,55.0,L,L,-2.0
-2026-11-01T20:34Z,401858289,2026,2,10,2026-11-07T17:00Z,Boston College,Florida State,False,anchored,52.43,51.5,51.5,0.93,over,small,53.5,55.0,W,W,2.0
-2026-11-01T20:34Z,401858292,2026,2,10,2026-11-07T17:00Z,UConn,North Carolina,False,points,55.19,52.5,51.5,2.69,over,lean,55.5,59.0,W,W,3.0
-2026-11-01T20:34Z,401858292,2026,2,10,2026-11-07T17:00Z,UConn,North Carolina,False,anchored,53.56,52.5,51.5,1.06,over,small,55.5,59.0,W,W,3.0
-2026-11-01T20:34Z,401862822,2026,2,10,2026-11-07T17:00Z,Tulane,Tulsa,False,points,44.47,48.5,48.5,4.03,under,strong,50.5,70.0,L,L,-2.0
-2026-11-01T20:34Z,401862822,2026,2,10,2026-11-07T17:00Z,Tulane,Tulsa,False,anchored,49.71,48.5,48.5,1.21,over,small,50.5,70.0,W,W,2.0
-2026-11-01T20:34Z,401858286,2026,2,10,2026-11-07T17:30Z,NC State,Duke,False,points,52.21,50.5,49.5,1.71,over,lean,52.5,44.0,L,L,2.0
-2026-11-01T20:34Z,401858286,2026,2,10,2026-11-07T17:30Z,NC State,Duke,False,anchored,51.85,50.5,49.5,1.35,over,small,52.5,44.0,L,L,2.0
-2026-11-01T20:34Z,401858515,2026,2,10,2026-11-07T17:30Z,Purdue,Maryland,False,points,63.63,57.5,57.5,6.13,over,strong,56.5,63.0,W,W,-1.0
-2026-11-01T20:34Z,401858515,2026,2,10,2026-11-07T17:30Z,Purdue,Maryland,False,anchored,57.93,57.5,57.5,0.43,over,small,56.5,63.0,W,W,-1.0
-2026-11-01T20:34Z,401856738,2026,2,10,2026-11-07T17:45Z,Auburn,Arkansas,False,points,46.26,50.5,50.5,4.24,under,strong,54.5,49.0,W,W,-4.0
-2026-11-01T20:34Z,401856738,2026,2,10,2026-11-07T17:45Z,Auburn,Arkansas,False,anchored,51.31,50.5,50.5,0.81,over,small,54.5,49.0,L,L,4.0
-2026-11-01T20:34Z,401856854,2026,2,10,2026-11-07T18:00Z,Kansas State,Oklahoma State,False,points,63.9,60.5,60.5,3.4,over,strong,63.5,94.0,W,W,3.0
-2026-11-01T20:34Z,401856854,2026,2,10,2026-11-07T18:00Z,Kansas State,Oklahoma State,False,anchored,60.12,60.5,60.5,0.38,under,small,63.5,94.0,L,L,-3.0
-2026-11-01T20:34Z,401869945,2026,2,10,2026-11-07T18:00Z,Coastal Carolina,Old Dominion,False,points,43.05,45.5,45.5,2.45,under,lean,44.5,29.0,W,W,1.0
-2026-11-01T20:34Z,401869945,2026,2,10,2026-11-07T18:00Z,Coastal Carolina,Old Dominion,False,anchored,47.41,45.5,45.5,1.91,over,lean,44.5,29.0,L,L,-1.0
-2026-11-01T20:34Z,401869927,2026,2,10,2026-11-07T19:30Z,App State,Georgia State,False,points,56.1,57.5,57.5,1.4,under,small,53.5,62.0,L,L,4.0
-2026-11-01T20:34Z,401869927,2026,2,10,2026-11-07T19:30Z,App State,Georgia State,False,anchored,57.25,57.5,57.5,0.25,under,small,53.5,62.0,L,L,4.0
-2026-11-01T20:34Z,401856744,2026,2,10,2026-11-07T20:00Z,South Carolina,Texas A&M,False,points,53.82,51.5,51.5,2.32,over,lean,52.5,26.0,L,L,1.0
-2026-11-01T20:34Z,401856744,2026,2,10,2026-11-07T20:00Z,South Carolina,Texas A&M,False,anchored,52.71,51.5,51.5,1.21,over,small,52.5,26.0,L,L,1.0
-2026-11-01T20:34Z,401869936,2026,2,10,2026-11-07T20:00Z,Arkansas State,UL Monroe,False,points,54.88,51.5,51.5,3.38,over,strong,52.5,36.0,L,L,1.0
-2026-11-01T20:34Z,401869936,2026,2,10,2026-11-07T20:00Z,Arkansas State,UL Monroe,False,anchored,52.81,51.5,51.5,1.31,over,small,52.5,36.0,L,L,1.0
-2026-11-01T20:34Z,401871073,2026,2,10,2026-11-07T20:00Z,Kennesaw State,Delaware,False,points,51.9,52.5,51.5,0.6,under,small,57.5,82.0,L,L,-5.0
-2026-11-01T20:34Z,401871073,2026,2,10,2026-11-07T20:00Z,Kennesaw State,Delaware,False,anchored,53.26,52.5,51.5,0.76,over,small,57.5,82.0,W,W,5.0
-2026-11-01T20:34Z,401856851,2026,2,10,2026-11-07T20:30Z,Houston,Cincinnati,False,points,60.84,62.5,61.5,1.66,under,lean,61.5,55.0,W,W,1.0
-2026-11-01T20:34Z,401856851,2026,2,10,2026-11-07T20:30Z,Houston,Cincinnati,False,anchored,61.28,62.5,61.5,1.22,under,small,61.5,55.0,W,W,1.0
-2026-11-01T20:34Z,401858516,2026,2,10,2026-11-07T20:30Z,Washington,Penn State,False,points,47.53,43.5,44.5,4.03,over,strong,44.5,53.0,W,W,1.0
-2026-11-01T20:34Z,401858516,2026,2,10,2026-11-07T20:30Z,Washington,Penn State,False,anchored,46.37,43.5,44.5,2.87,over,lean,44.5,53.0,W,W,1.0
-2026-11-01T20:34Z,401862819,2026,2,10,2026-11-07T20:30Z,UAB,Charlotte,False,points,52.81,49.5,51.5,3.31,over,strong,47.5,35.0,L,L,-2.0
-2026-11-01T20:34Z,401862819,2026,2,10,2026-11-07T20:30Z,UAB,Charlotte,False,anchored,51.18,49.5,51.5,1.68,over,lean,47.5,35.0,L,L,-2.0
-2026-11-01T20:34Z,401862820,2026,2,10,2026-11-07T20:30Z,Navy,Temple,False,points,49.63,52.5,52.5,2.87,under,lean,54.5,77.0,L,L,-2.0
-2026-11-01T20:34Z,401862820,2026,2,10,2026-11-07T20:30Z,Navy,Temple,False,anchored,53.06,52.5,52.5,0.56,over,small,54.5,77.0,W,W,2.0
-2026-11-01T20:34Z,401869951,2026,2,10,2026-11-07T20:30Z,Georgia Southern,Marshall,False,points,46.28,53.5,53.5,7.22,under,strong,54.5,62.0,L,L,-1.0
-2026-11-01T20:34Z,401869951,2026,2,10,2026-11-07T20:30Z,Georgia Southern,Marshall,False,anchored,53.48,53.5,53.5,0.02,under,small,54.5,62.0,L,L,-1.0
-2026-11-01T20:34Z,401871076,2026,2,10,2026-11-07T20:30Z,Middle Tennessee,Western Kentucky,False,points,55.44,52.5,52.5,2.94,over,lean,53.5,93.0,W,W,1.0
-2026-11-01T20:34Z,401871076,2026,2,10,2026-11-07T20:30Z,Middle Tennessee,Western Kentucky,False,anchored,53.58,52.5,52.5,1.08,over,small,53.5,93.0,W,W,1.0
-2026-11-01T20:34Z,401856850,2026,2,10,2026-11-07T20:45Z,Kansas,UCF,False,points,55.39,48.5,48.5,6.89,over,strong,48.5,65.0,W,W,0.0
-2026-11-01T20:34Z,401856850,2026,2,10,2026-11-07T20:45Z,Kansas,UCF,False,anchored,50.69,48.5,48.5,2.19,over,lean,48.5,65.0,W,W,0.0
-2026-11-01T20:34Z,401862821,2026,2,10,2026-11-07T21:00Z,North Texas,Rice,False,points,67.67,65.5,64.5,2.17,over,lean,64.5,75.0,W,W,-1.0
-2026-11-01T20:34Z,401862821,2026,2,10,2026-11-07T21:00Z,North Texas,Rice,False,anchored,64.06,65.5,64.5,1.44,under,small,64.5,75.0,L,L,1.0
-2026-11-01T20:34Z,401864534,2026,2,10,2026-11-07T21:00Z,San José State,Northern Illinois,False,points,48.44,50.5,50.5,2.06,under,lean,52.5,49.0,W,W,-2.0
-2026-11-01T20:34Z,401864534,2026,2,10,2026-11-07T21:00Z,San José State,Northern Illinois,False,anchored,51.51,50.5,50.5,1.01,over,small,52.5,49.0,L,L,2.0
-2026-11-01T20:34Z,401871074,2026,2,10,2026-11-07T21:00Z,Florida International,Missouri State,False,points,44.49,49.5,49.5,5.01,under,strong,49.5,43.0,W,W,-0.0
-2026-11-01T20:34Z,401871074,2026,2,10,2026-11-07T21:00Z,Florida International,Missouri State,False,anchored,50.43,49.5,49.5,0.93,over,small,49.5,43.0,L,L,0.0
-2026-11-01T20:34Z,401871098,2026,2,10,2026-11-07T21:00Z,Troy,Louisiana Tech,False,points,49.42,45.5,45.5,3.92,over,strong,47.5,58.0,W,W,2.0
-2026-11-01T20:34Z,401871098,2026,2,10,2026-11-07T21:00Z,Troy,Louisiana Tech,False,anchored,47.99,45.5,45.5,2.49,over,lean,47.5,58.0,W,W,2.0
-2026-11-01T20:34Z,401856742,2026,2,10,2026-11-07T21:15Z,Mississippi State,Vanderbilt,False,points,53.5,47.5,48.5,6.0,over,strong,48.5,48.0,W,L,1.0
-2026-11-01T20:34Z,401856742,2026,2,10,2026-11-07T21:15Z,Mississippi State,Vanderbilt,False,anchored,49.8,47.5,48.5,2.3,over,lean,48.5,48.0,W,L,1.0
-2026-11-01T20:34Z,401858517,2026,2,10,2026-11-07T21:15Z,Wisconsin,Rutgers,False,points,52.07,46.5,46.5,5.57,over,strong,45.5,41.0,L,L,-1.0
-2026-11-01T20:34Z,401858517,2026,2,10,2026-11-07T21:15Z,Wisconsin,Rutgers,False,anchored,48.95,46.5,46.5,2.45,over,lean,45.5,41.0,L,L,-1.0
-2026-11-01T20:34Z,401869968,2026,2,10,2026-11-07T22:00Z,Louisiana,South Alabama,False,points,60.95,57.5,57.5,3.45,over,strong,57.5,54.0,L,L,0.0
-2026-11-01T20:34Z,401869968,2026,2,10,2026-11-07T22:00Z,Louisiana,South Alabama,False,anchored,57.68,57.5,57.5,0.18,over,small,57.5,54.0,L,L,0.0
-2026-11-01T20:34Z,401860911,2026,2,10,2026-11-07T23:00Z,Colorado State,Boise State,False,points,78.77,68.5,68.5,10.27,over,strong,69.5,102.0,W,W,1.0
-2026-11-01T20:34Z,401860911,2026,2,10,2026-11-07T23:00Z,Colorado State,Boise State,False,anchored,67.23,68.5,68.5,1.27,under,small,69.5,102.0,L,L,-1.0
-2026-11-01T20:34Z,401871075,2026,2,10,2026-11-08T00:00Z,Jacksonville State,Sam Houston,False,points,42.95,47.5,47.5,4.55,under,strong,45.5,61.0,L,L,2.0
-2026-11-01T20:34Z,401871075,2026,2,10,2026-11-08T00:00Z,Jacksonville State,Sam Houston,False,anchored,48.85,47.5,47.5,1.35,over,small,45.5,61.0,W,W,-2.0
-2026-11-01T20:34Z,401856852,2026,2,10,2026-11-08T00:30Z,Arizona State,Colorado,False,points,55.16,49.5,49.5,5.66,over,strong,47.5,30.0,L,L,-2.0
-2026-11-01T20:34Z,401856852,2026,2,10,2026-11-08T00:30Z,Arizona State,Colorado,False,anchored,51.39,49.5,49.5,1.89,over,lean,47.5,30.0,L,L,-2.0
-2026-11-01T20:34Z,401858287,2026,2,10,2026-11-08T00:30Z,Georgia Tech,Louisville,False,points,65.14,59.5,59.5,5.64,over,strong,62.5,61.0,W,L,3.0
-2026-11-01T20:34Z,401858287,2026,2,10,2026-11-08T00:30Z,Georgia Tech,Louisville,False,anchored,59.5,59.5,59.5,0.0,over,small,62.5,61.0,W,L,3.0
-2026-11-01T20:34Z,401870795,2026,2,10,2026-11-08T01:00Z,New Mexico State,Liberty,False,points,46.08,47.5,47.5,1.42,under,small,46.5,44.0,W,W,1.0
-2026-11-01T20:34Z,401870795,2026,2,10,2026-11-08T01:00Z,New Mexico State,Liberty,False,anchored,49.13,47.5,47.5,1.63,over,lean,46.5,44.0,L,L,-1.0
-2026-11-01T20:34Z,401856856,2026,2,10,2026-11-08T02:30Z,Texas Tech,West Virginia,False,points,66.71,63.5,63.5,3.21,over,strong,67.5,101.0,W,W,4.0
-2026-11-01T20:34Z,401856856,2026,2,10,2026-11-08T02:30Z,Texas Tech,West Virginia,False,anchored,62.53,63.5,63.5,0.97,under,small,67.5,101.0,L,L,-4.0
-2026-11-01T20:34Z,401860913,2026,2,10,2026-11-08T02:30Z,Utah State,Fresno State,False,points,35.45,41.5,41.5,6.05,under,strong,44.5,27.0,W,W,-3.0
-2026-11-01T20:34Z,401860913,2026,2,10,2026-11-08T02:30Z,Utah State,Fresno State,False,anchored,43.84,41.5,41.5,2.34,over,lean,44.5,27.0,L,L,3.0
-2026-11-01T20:34Z,401864532,2026,2,10,2026-11-08T02:30Z,UTEP,Hawai'i,False,points,49.33,49.5,49.5,0.17,under,small,48.5,31.0,W,W,1.0
-2026-11-01T20:34Z,401864532,2026,2,10,2026-11-08T02:30Z,UTEP,Hawai'i,False,anchored,50.87,49.5,49.5,1.37,over,small,48.5,31.0,L,L,-1.0
-2026-11-01T20:34Z,401860912,2026,2,10,2026-11-08T03:30Z,Oregon State,Texas State,False,points,70.95,67.5,66.5,3.45,over,strong,71.5,63.0,L,L,4.0
-2026-11-01T20:34Z,401860912,2026,2,10,2026-11-08T03:30Z,Oregon State,Texas State,False,anchored,65.8,67.5,66.5,1.7,under,lean,71.5,63.0,W,W,-4.0
-2026-11-01T20:34Z,401864535,2026,2,10,2026-11-08T03:30Z,UNLV,Wyoming,False,points,37.48,46.5,45.5,9.02,under,strong,50.5,76.0,L,L,-4.0
-2026-11-01T20:34Z,401864535,2026,2,10,2026-11-08T03:30Z,UNLV,Wyoming,False,anchored,47.63,46.5,45.5,1.13,over,small,50.5,76.0,W,W,4.0
-2026-11-04T23:45Z,401858526,2026,2,11,2026-11-14T02:00Z,UCLA,Illinois,False,points,48.64,47.5,47.5,1.14,over,small,48.5,36.0,L,L,1.0
-2026-11-04T23:45Z,401858526,2026,2,11,2026-11-14T02:00Z,UCLA,Illinois,False,anchored,47.73,47.5,47.5,0.23,over,small,48.5,36.0,L,L,1.0
-2026-11-04T23:45Z,401856883,2026,2,11,2026-11-14T05:00Z,Georgia,Missouri,False,points,52.22,46.5,46.5,5.72,over,strong,48.5,69.0,W,W,2.0
-2026-11-04T23:45Z,401856883,2026,2,11,2026-11-14T05:00Z,Georgia,Missouri,False,anchored,47.64,46.5,46.5,1.14,over,small,48.5,69.0,W,W,2.0
-2026-11-04T23:45Z,401856864,2026,2,11,2026-11-14T05:00Z,Arizona,Utah,False,points,53.78,51.5,51.5,2.28,over,lean,55.5,79.0,W,W,4.0
-2026-11-04T23:45Z,401856864,2026,2,11,2026-11-14T05:00Z,Arizona,Utah,False,anchored,51.96,51.5,51.5,0.46,over,small,55.5,79.0,W,W,4.0
-2026-11-04T23:45Z,401856884,2026,2,11,2026-11-14T05:00Z,Kentucky,Florida,False,points,61.66,55.5,55.5,6.16,over,strong,52.5,35.0,L,L,-3.0
-2026-11-04T23:45Z,401856884,2026,2,11,2026-11-14T05:00Z,Kentucky,Florida,False,anchored,56.73,55.5,55.5,1.23,over,small,52.5,35.0,L,L,-3.0
-2026-11-04T23:45Z,401856885,2026,2,11,2026-11-14T05:00Z,LSU,Texas,False,points,49.98,46.5,54.5,3.48,over,strong,46.5,43.0,L,L,0.0
-2026-11-04T23:45Z,401856885,2026,2,11,2026-11-14T05:00Z,LSU,Texas,False,anchored,47.2,46.5,54.5,0.7,over,small,46.5,43.0,L,L,0.0
-2026-11-04T23:45Z,401856858,2026,2,11,2026-11-14T05:00Z,BYU,Baylor,False,points,44.47,47.5,47.5,3.03,under,strong,50.5,35.0,W,W,-3.0
-2026-11-04T23:45Z,401856858,2026,2,11,2026-11-14T05:00Z,BYU,Baylor,False,anchored,46.89,47.5,47.5,0.61,under,small,50.5,35.0,W,W,-3.0
-2026-11-04T23:45Z,401856863,2026,2,11,2026-11-14T05:00Z,Oklahoma State,Texas Tech,False,points,65.42,63.5,61.5,1.92,over,lean,74.5,79.0,W,W,11.0
-2026-11-04T23:45Z,401856863,2026,2,11,2026-11-14T05:00Z,Oklahoma State,Texas Tech,False,anchored,63.88,63.5,61.5,0.38,over,small,74.5,79.0,W,W,11.0
-2026-11-04T23:45Z,401858298,2026,2,11,2026-11-14T05:00Z,North Carolina,Louisville,False,points,59.49,59.5,59.5,0.01,under,small,57.5,30.0,W,W,2.0
-2026-11-04T23:45Z,401858298,2026,2,11,2026-11-14T05:00Z,North Carolina,Louisville,False,anchored,59.5,59.5,59.5,0.0,under,small,57.5,30.0,W,W,2.0
-2026-11-04T23:45Z,401858522,2026,2,11,2026-11-14T17:00Z,Ohio State,Northwestern,False,points,53.97,48.5,48.5,5.47,over,strong,45.5,47.0,L,W,-3.0
-2026-11-04T23:45Z,401858522,2026,2,11,2026-11-14T17:00Z,Ohio State,Northwestern,False,anchored,49.59,48.5,48.5,1.09,over,small,45.5,47.0,L,W,-3.0
-2026-11-04T23:45Z,401858301,2026,2,11,2026-11-14T17:00Z,SMU,Wake Forest,False,points,55.87,55.5,55.5,0.37,over,small,60.5,56.0,W,L,5.0
-2026-11-04T23:45Z,401858301,2026,2,11,2026-11-14T17:00Z,SMU,Wake Forest,False,anchored,55.57,55.5,55.5,0.07,over,small,60.5,56.0,W,L,5.0
-2026-11-04T23:45Z,401858518,2026,2,11,2026-11-14T20:30Z,Indiana,USC,False,points,49.85,50.5,58.5,0.65,under,small,51.5,40.0,W,W,-1.0
-2026-11-04T23:45Z,401858518,2026,2,11,2026-11-14T20:30Z,Indiana,USC,False,anchored,50.37,50.5,58.5,0.13,under,small,51.5,40.0,W,W,-1.0
-2026-11-04T23:45Z,401858523,2026,2,11,2026-11-14T20:30Z,Oregon,Michigan,False,points,42.94,44.5,53.5,1.56,under,lean,39.5,38.0,W,W,5.0
-2026-11-04T23:45Z,401858523,2026,2,11,2026-11-14T20:30Z,Oregon,Michigan,False,anchored,44.19,44.5,53.5,0.31,under,small,39.5,38.0,W,W,5.0
-2026-11-04T23:45Z,401860914,2026,2,11,2026-11-14T23:00Z,Boise State,Oregon State,False,points,66.37,62.5,62.5,3.87,over,strong,64.5,87.0,W,W,2.0
-2026-11-04T23:45Z,401860914,2026,2,11,2026-11-14T23:00Z,Boise State,Oregon State,False,anchored,63.27,62.5,62.5,0.77,over,small,64.5,87.0,W,W,2.0
-2026-11-08T01:28Z,401866458,2026,2,11,2026-11-11T00:00Z,Akron,Western Michigan,False,points,48.29,47.5,47.5,0.79,over,small,49.5,56.0,W,W,2.0
-2026-11-08T01:28Z,401866458,2026,2,11,2026-11-11T00:00Z,Akron,Western Michigan,False,anchored,47.66,47.5,47.5,0.16,over,small,49.5,56.0,W,W,2.0
-2026-11-08T01:28Z,401866459,2026,2,11,2026-11-11T00:00Z,Bowling Green,Kent State,False,points,42.17,44.5,44.5,2.33,under,lean,43.5,61.0,L,L,1.0
-2026-11-08T01:28Z,401866459,2026,2,11,2026-11-11T00:00Z,Bowling Green,Kent State,False,anchored,44.03,44.5,44.5,0.47,under,small,43.5,61.0,L,L,1.0
-2026-11-08T01:28Z,401866460,2026,2,11,2026-11-11T01:00Z,Miami (OH),Ohio,False,points,54.15,47.5,47.5,6.65,over,strong,47.5,51.0,W,W,0.0
-2026-11-08T01:28Z,401866460,2026,2,11,2026-11-11T01:00Z,Miami (OH),Ohio,False,anchored,48.83,47.5,47.5,1.33,over,small,47.5,51.0,W,W,0.0
-2026-11-08T01:28Z,401866461,2026,2,11,2026-11-12T00:30Z,Ball State,Buffalo,False,points,56.36,51.5,51.5,4.86,over,strong,51.5,35.0,L,L,0.0
-2026-11-08T01:28Z,401866461,2026,2,11,2026-11-12T00:30Z,Ball State,Buffalo,False,anchored,52.47,51.5,51.5,0.97,over,small,51.5,35.0,L,L,0.0
-2026-11-08T01:28Z,401866462,2026,2,11,2026-11-12T00:30Z,Central Michigan,Sacramento State,False,points,41.34,44.5,44.5,3.16,under,strong,42.5,35.0,W,W,2.0
-2026-11-08T01:28Z,401866462,2026,2,11,2026-11-12T00:30Z,Central Michigan,Sacramento State,False,anchored,43.87,44.5,44.5,0.63,under,small,42.5,35.0,W,W,2.0
-2026-11-08T01:28Z,401866463,2026,2,11,2026-11-12T00:30Z,Toledo,Massachusetts,False,points,54.54,53.5,53.5,1.04,over,small,52.5,24.0,L,L,-1.0
-2026-11-08T01:28Z,401866463,2026,2,11,2026-11-12T00:30Z,Toledo,Massachusetts,False,anchored,53.71,53.5,53.5,0.21,over,small,52.5,24.0,L,L,-1.0
-2026-11-08T09:06Z,401862824,2026,2,11,2026-11-13T01:00Z,South Florida,Memphis,False,points,51.67,49.5,49.5,2.17,over,lean,49.5,93.0,W,W,0.0
-2026-11-08T09:06Z,401862824,2026,2,11,2026-11-13T01:00Z,South Florida,Memphis,False,anchored,49.93,49.5,49.5,0.43,over,small,49.5,93.0,W,W,0.0
-2026-11-08T09:06Z,401869969,2026,2,11,2026-11-13T02:00Z,UL Monroe,Louisiana,False,points,49.07,48.5,48.5,0.57,over,small,47.5,63.0,W,W,-1.0
-2026-11-08T09:06Z,401869969,2026,2,11,2026-11-13T02:00Z,UL Monroe,Louisiana,False,anchored,48.61,48.5,48.5,0.11,over,small,47.5,63.0,W,W,-1.0
-2026-11-08T09:06Z,401858293,2026,2,11,2026-11-14T00:00Z,Pittsburgh,Florida State,False,points,54.42,53.5,53.5,0.92,over,small,52.5,26.0,L,L,-1.0
-2026-11-08T09:06Z,401858293,2026,2,11,2026-11-14T00:00Z,Pittsburgh,Florida State,False,anchored,53.68,53.5,53.5,0.18,over,small,52.5,26.0,L,L,-1.0
-2026-11-08T09:06Z,401856860,2026,2,11,2026-11-14T03:15Z,Colorado,Houston,False,points,45.7,48.5,47.5,2.8,under,lean,51.5,74.0,L,L,-3.0
-2026-11-08T09:06Z,401856860,2026,2,11,2026-11-14T03:15Z,Colorado,Houston,False,anchored,47.94,48.5,47.5,0.56,under,small,51.5,74.0,L,L,-3.0
-2026-11-08T09:06Z,401856887,2026,2,11,2026-11-14T05:00Z,Oklahoma,Ole Miss,False,points,48.53,50.5,53.5,1.97,under,lean,48.5,41.0,W,W,2.0
-2026-11-08T09:06Z,401856887,2026,2,11,2026-11-14T05:00Z,Oklahoma,Ole Miss,False,anchored,50.11,50.5,53.5,0.39,under,small,48.5,41.0,W,W,2.0
-2026-11-08T09:06Z,401856888,2026,2,11,2026-11-14T05:00Z,Texas A&M,Tennessee,False,points,39.64,43.5,55.5,3.86,under,strong,43.5,29.0,W,W,-0.0
-2026-11-08T09:06Z,401856888,2026,2,11,2026-11-14T05:00Z,Texas A&M,Tennessee,False,anchored,42.73,43.5,55.5,0.77,under,small,43.5,29.0,W,W,-0.0
-2026-11-08T09:06Z,401858296,2026,2,11,2026-11-14T17:00Z,Miami,Duke,False,points,57.87,54.5,55.5,3.37,over,strong,54.5,61.0,W,W,0.0
-2026-11-08T09:06Z,401858296,2026,2,11,2026-11-14T17:00Z,Miami,Duke,False,anchored,55.17,54.5,55.5,0.67,over,small,54.5,61.0,W,W,0.0
-2026-11-08T09:06Z,401856889,2026,2,11,2026-11-14T17:45Z,Vanderbilt,Alabama,False,points,54.95,54.5,54.5,0.45,over,small,48.5,27.0,L,L,-6.0
-2026-11-08T09:06Z,401856889,2026,2,11,2026-11-14T17:45Z,Vanderbilt,Alabama,False,anchored,54.59,54.5,54.5,0.09,over,small,48.5,27.0,L,L,-6.0
-2026-11-08T09:06Z,401858294,2026,2,11,2026-11-14T20:30Z,Notre Dame,Boston College,False,points,48.06,52.5,52.5,4.44,under,strong,51.5,48.0,W,W,1.0
-2026-11-08T09:06Z,401858294,2026,2,11,2026-11-14T20:30Z,Notre Dame,Boston College,False,anchored,51.61,52.5,52.5,0.89,under,small,51.5,48.0,W,W,1.0
-2026-11-08T09:06Z,401858524,2026,2,11,2026-11-15T00:00Z,Penn State,Minnesota,False,points,46.76,43.5,43.5,3.26,over,strong,42.5,56.0,W,W,-1.0
-2026-11-08T09:06Z,401858524,2026,2,11,2026-11-15T00:00Z,Penn State,Minnesota,False,anchored,44.15,43.5,43.5,0.65,over,small,42.5,56.0,W,W,-1.0
-2026-11-08T09:06Z,401856882,2026,2,11,2026-11-15T00:45Z,Arkansas,South Carolina,False,points,54.75,51.5,51.5,3.25,over,strong,51.5,40.0,L,L,0.0
-2026-11-08T09:06Z,401856882,2026,2,11,2026-11-15T00:45Z,Arkansas,South Carolina,False,anchored,52.15,51.5,51.5,0.65,over,small,51.5,40.0,L,L,0.0
-2026-11-08T16:43Z,401856857,2026,2,11,2026-11-14T05:00Z,UCF,Arizona State,False,points,58.98,52.5,52.5,6.48,over,strong,46.5,39.0,L,L,-6.0
-2026-11-08T16:43Z,401856857,2026,2,11,2026-11-14T05:00Z,UCF,Arizona State,False,anchored,53.8,52.5,52.5,1.3,over,small,46.5,39.0,L,L,-6.0
-2026-11-08T16:43Z,401856859,2026,2,11,2026-11-14T05:00Z,Iowa State,Cincinnati,False,points,61.39,60.5,60.5,0.89,over,small,57.5,54.0,L,L,-3.0
-2026-11-08T16:43Z,401856859,2026,2,11,2026-11-14T05:00Z,Iowa State,Cincinnati,False,anchored,60.68,60.5,60.5,0.18,over,small,57.5,54.0,L,L,-3.0
-2026-11-08T16:43Z,401856861,2026,2,11,2026-11-14T05:00Z,West Virginia,Kansas,False,points,68.28,64.5,64.5,3.78,over,strong,68.5,51.0,L,L,4.0
-2026-11-08T16:43Z,401856861,2026,2,11,2026-11-14T05:00Z,West Virginia,Kansas,False,anchored,65.26,64.5,64.5,0.76,over,small,68.5,51.0,L,L,4.0
-2026-11-08T16:43Z,401856862,2026,2,11,2026-11-14T05:00Z,TCU,Kansas State,False,points,44.22,45.5,45.5,1.28,under,small,44.5,30.0,W,W,1.0
-2026-11-08T16:43Z,401856862,2026,2,11,2026-11-14T05:00Z,TCU,Kansas State,False,anchored,45.24,45.5,45.5,0.26,under,small,44.5,30.0,W,W,1.0
-2026-11-08T16:43Z,401856886,2026,2,11,2026-11-14T17:00Z,Mississippi State,Auburn,False,points,52.54,50.5,51.5,2.04,over,lean,51.5,50.0,L,L,1.0
-2026-11-08T16:43Z,401856886,2026,2,11,2026-11-14T17:00Z,Mississippi State,Auburn,False,anchored,50.91,50.5,51.5,0.41,over,small,51.5,50.0,L,L,1.0
-2026-11-08T16:43Z,401858300,2026,2,11,2026-11-14T17:00Z,NC State,Syracuse,False,points,57.03,56.5,56.5,0.53,over,small,54.5,65.0,W,W,-2.0
-2026-11-08T16:43Z,401858300,2026,2,11,2026-11-14T17:00Z,NC State,Syracuse,False,anchored,56.61,56.5,56.5,0.11,over,small,54.5,65.0,W,W,-2.0
-2026-11-08T16:43Z,401858520,2026,2,11,2026-11-14T17:00Z,Maryland,Wisconsin,False,points,46.53,43.5,43.5,3.03,over,strong,41.5,45.0,W,W,-2.0
-2026-11-08T16:43Z,401858520,2026,2,11,2026-11-14T17:00Z,Maryland,Wisconsin,False,anchored,44.11,43.5,43.5,0.61,over,small,41.5,45.0,W,W,-2.0
-2026-11-08T16:43Z,401861967,2026,2,11,2026-11-14T17:00Z,UConn,James Madison,False,points,63.7,56.5,56.5,7.2,over,strong,57.5,68.0,W,W,1.0
-2026-11-08T16:43Z,401861967,2026,2,11,2026-11-14T17:00Z,UConn,James Madison,False,anchored,57.94,56.5,56.5,1.44,over,small,57.5,68.0,W,W,1.0
-2026-11-08T16:43Z,401858297,2026,2,11,2026-11-14T17:30Z,Clemson,Georgia Tech,False,points,46.19,49.5,49.5,3.31,under,strong,47.5,26.0,W,W,2.0
-2026-11-08T16:43Z,401858297,2026,2,11,2026-11-14T17:30Z,Clemson,Georgia Tech,False,anchored,48.84,49.5,49.5,0.66,under,small,47.5,26.0,W,W,2.0
-2026-11-08T16:43Z,401858525,2026,2,11,2026-11-14T17:30Z,Rutgers,Nebraska,False,points,55.89,54.5,54.5,1.39,over,small,51.5,31.0,L,L,-3.0
-2026-11-08T16:43Z,401858525,2026,2,11,2026-11-14T17:30Z,Rutgers,Nebraska,False,anchored,54.78,54.5,54.5,0.28,over,small,51.5,31.0,L,L,-3.0
-2026-11-08T16:43Z,401862825,2026,2,11,2026-11-14T18:00Z,Charlotte,East Carolina,False,points,51.73,45.5,47.5,6.23,over,strong,45.5,33.0,L,L,0.0
-2026-11-08T16:43Z,401862825,2026,2,11,2026-11-14T18:00Z,Charlotte,East Carolina,False,anchored,46.75,45.5,47.5,1.25,over,small,45.5,33.0,L,L,0.0
-2026-11-08T16:43Z,401862829,2026,2,11,2026-11-14T18:00Z,Temple,UAB,False,points,46.37,51.5,51.5,5.13,under,strong,47.5,46.0,W,W,4.0
-2026-11-08T16:43Z,401862829,2026,2,11,2026-11-14T18:00Z,Temple,UAB,False,anchored,50.47,51.5,51.5,1.03,under,small,47.5,46.0,W,W,4.0
-2026-11-08T16:43Z,401869937,2026,2,11,2026-11-14T18:00Z,Coastal Carolina,Arkansas State,False,points,48.16,50.5,50.5,2.34,under,lean,53.5,49.0,W,W,-3.0
-2026-11-08T16:43Z,401869937,2026,2,11,2026-11-14T18:00Z,Coastal Carolina,Arkansas State,False,anchored,50.03,50.5,50.5,0.47,under,small,53.5,49.0,W,W,-3.0
-2026-11-08T16:43Z,401862828,2026,2,11,2026-11-14T19:00Z,Rice,Tulane,False,points,47.1,46.5,46.5,0.6,over,small,49.5,37.0,L,L,3.0
-2026-11-08T16:43Z,401862828,2026,2,11,2026-11-14T19:00Z,Rice,Tulane,False,anchored,46.62,46.5,46.5,0.12,over,small,49.5,37.0,L,L,3.0
-2026-11-08T16:43Z,401870769,2026,2,11,2026-11-14T19:00Z,Sam Houston,Kennesaw State,False,points,44.44,44.5,44.5,0.06,under,small,45.5,33.0,W,W,-1.0
-2026-11-08T16:43Z,401870769,2026,2,11,2026-11-14T19:00Z,Sam Houston,Kennesaw State,False,anchored,44.49,44.5,44.5,0.01,under,small,45.5,33.0,W,W,-1.0
-2026-11-08T16:43Z,401870796,2026,2,11,2026-11-14T20:00Z,Missouri State,New Mexico State,False,points,51.06,50.5,50.5,0.56,over,small,49.5,48.0,L,L,-1.0
-2026-11-08T16:43Z,401870796,2026,2,11,2026-11-14T20:00Z,Missouri State,New Mexico State,False,anchored,50.61,50.5,50.5,0.11,over,small,49.5,48.0,L,L,-1.0
-2026-11-08T16:43Z,401858295,2026,2,11,2026-11-14T20:30Z,Virginia,California,False,points,46.27,47.5,47.5,1.23,under,small,46.5,43.0,W,W,1.0
-2026-11-08T16:43Z,401858295,2026,2,11,2026-11-14T20:30Z,Virginia,California,False,anchored,47.25,47.5,47.5,0.25,under,small,46.5,43.0,W,W,1.0
-2026-11-08T16:43Z,401862826,2026,2,11,2026-11-14T20:30Z,Tulsa,Florida Atlantic,False,points,69.63,70.5,66.5,0.87,under,small,73.5,59.0,W,W,-3.0
-2026-11-08T16:43Z,401862826,2026,2,11,2026-11-14T20:30Z,Tulsa,Florida Atlantic,False,anchored,70.33,70.5,66.5,0.17,under,small,73.5,59.0,W,W,-3.0
-2026-11-08T16:43Z,401864536,2026,2,11,2026-11-14T20:30Z,Northern Illinois,Nevada,False,points,49.13,46.5,46.5,2.63,over,lean,47.5,35.0,L,L,1.0
-2026-11-08T16:43Z,401864536,2026,2,11,2026-11-14T20:30Z,Northern Illinois,Nevada,False,anchored,47.03,46.5,46.5,0.53,over,small,47.5,35.0,L,L,1.0
-2026-11-08T16:43Z,401869952,2026,2,11,2026-11-14T20:30Z,Georgia State,Georgia Southern,False,points,55.44,55.5,55.5,0.06,under,small,55.5,51.0,W,W,-0.0
-2026-11-08T16:43Z,401869952,2026,2,11,2026-11-14T20:30Z,Georgia State,Georgia Southern,False,anchored,55.49,55.5,55.5,0.01,under,small,55.5,51.0,W,W,-0.0
-2026-11-08T16:43Z,401870752,2026,2,11,2026-11-14T20:30Z,Western Kentucky,Jacksonville State,False,points,55.54,52.5,52.5,3.04,over,strong,54.5,58.0,W,W,2.0
-2026-11-08T16:43Z,401870752,2026,2,11,2026-11-14T20:30Z,Western Kentucky,Jacksonville State,False,anchored,53.11,52.5,52.5,0.61,over,small,54.5,58.0,W,W,2.0
-2026-11-08T16:43Z,401871061,2026,2,11,2026-11-14T20:30Z,Liberty,Middle Tennessee,False,points,53.13,54.5,54.5,1.37,under,small,53.5,51.0,W,W,1.0
-2026-11-08T16:43Z,401871061,2026,2,11,2026-11-14T20:30Z,Liberty,Middle Tennessee,False,anchored,54.23,54.5,54.5,0.27,under,small,53.5,51.0,W,W,1.0
-2026-11-08T16:43Z,401860916,2026,2,11,2026-11-14T21:00Z,Texas State,Fresno State,False,points,58.78,58.5,58.5,0.28,over,small,60.5,72.0,W,W,2.0
-2026-11-08T16:43Z,401860916,2026,2,11,2026-11-14T21:00Z,Texas State,Fresno State,False,anchored,58.56,58.5,58.5,0.06,over,small,60.5,72.0,W,W,2.0
-2026-11-08T16:43Z,401858521,2026,2,11,2026-11-14T21:15Z,Michigan State,Washington,False,points,45.26,45.5,45.5,0.24,under,small,44.5,35.0,W,W,1.0
-2026-11-08T16:43Z,401858521,2026,2,11,2026-11-14T21:15Z,Michigan State,Washington,False,anchored,45.45,45.5,45.5,0.05,under,small,44.5,35.0,W,W,1.0
-2026-11-08T16:43Z,401871099,2026,2,11,2026-11-14T22:00Z,Louisiana Tech,Southern Miss,False,points,59.52,54.5,54.5,5.02,over,strong,56.5,94.0,W,W,2.0
-2026-11-08T16:43Z,401871099,2026,2,11,2026-11-14T22:00Z,Louisiana Tech,Southern Miss,False,anchored,55.5,54.5,54.5,1.0,over,small,56.5,94.0,W,W,2.0
-2026-11-08T16:43Z,401869928,2026,2,11,2026-11-14T23:00Z,Marshall,App State,False,points,51.58,53.5,53.5,1.92,under,lean,54.5,36.0,W,W,-1.0
-2026-11-08T16:43Z,401869928,2026,2,11,2026-11-14T23:00Z,Marshall,App State,False,anchored,53.12,53.5,53.5,0.38,under,small,54.5,36.0,W,W,-1.0
-2026-11-08T16:43Z,401871100,2026,2,11,2026-11-15T00:00Z,South Alabama,Troy,False,points,60.13,56.5,56.5,3.63,over,strong,55.5,41.0,L,L,-1.0
-2026-11-08T16:43Z,401871100,2026,2,11,2026-11-15T00:00Z,South Alabama,Troy,False,anchored,57.23,56.5,56.5,0.73,over,small,55.5,41.0,L,L,-1.0
-2026-11-08T16:43Z,401858519,2026,2,11,2026-11-15T00:30Z,Iowa,Purdue,False,points,50.92,45.5,45.5,5.42,over,strong,47.5,35.0,L,L,2.0
-2026-11-08T16:43Z,401858519,2026,2,11,2026-11-15T00:30Z,Iowa,Purdue,False,anchored,46.58,45.5,45.5,1.08,over,small,47.5,35.0,L,L,2.0
-2026-11-08T16:43Z,401858299,2026,2,11,2026-11-14T05:00Z,Virginia Tech,Stanford,False,points,60.37,59.5,59.5,0.87,over,small,57.5,62.0,W,W,-2.0
-2026-11-08T16:43Z,401858299,2026,2,11,2026-11-14T05:00Z,Virginia Tech,Stanford,False,anchored,59.67,59.5,59.5,0.17,over,small,57.5,62.0,W,W,-2.0
-2026-11-08T16:43Z,401864539,2026,2,11,2026-11-15T00:30Z,New Mexico,UNLV,False,points,49.84,47.5,47.5,2.34,over,lean,46.5,38.0,L,L,-1.0
-2026-11-08T16:43Z,401864539,2026,2,11,2026-11-15T00:30Z,New Mexico,UNLV,False,anchored,47.97,47.5,47.5,0.47,over,small,46.5,38.0,L,L,-1.0
-2026-11-08T16:43Z,401862827,2026,2,11,2026-11-15T02:00Z,UTSA,North Texas,False,points,73.87,75.5,75.5,1.63,under,lean,75.5,51.0,W,W,-0.0
-2026-11-08T16:43Z,401862827,2026,2,11,2026-11-15T02:00Z,UTSA,North Texas,False,anchored,75.17,75.5,75.5,0.33,under,small,75.5,51.0,W,W,-0.0
-2026-11-08T16:43Z,401860915,2026,2,11,2026-11-15T02:30Z,San Diego State,Utah State,False,points,39.85,44.5,44.5,4.65,under,strong,43.5,43.0,W,W,1.0
-2026-11-08T16:43Z,401860915,2026,2,11,2026-11-15T02:30Z,San Diego State,Utah State,False,anchored,43.57,44.5,44.5,0.93,under,small,43.5,43.0,W,W,1.0
-2026-11-08T16:43Z,401864540,2026,2,11,2026-11-15T03:00Z,UTEP,Wyoming,False,points,45.48,43.5,43.5,1.98,over,lean,40.5,42.0,L,W,-3.0
-2026-11-08T16:43Z,401864540,2026,2,11,2026-11-15T03:00Z,UTEP,Wyoming,False,anchored,43.9,43.5,43.5,0.4,over,small,40.5,42.0,L,W,-3.0
-2026-11-08T16:43Z,401860917,2026,2,11,2026-11-15T03:30Z,Washington State,Colorado State,False,points,69.03,62.5,62.5,6.53,over,strong,64.5,80.0,W,W,2.0
-2026-11-08T16:43Z,401860917,2026,2,11,2026-11-15T03:30Z,Washington State,Colorado State,False,anchored,63.81,62.5,62.5,1.31,over,small,64.5,80.0,W,W,2.0
-2026-11-08T22:13Z,401871060,2026,2,11,2026-11-14T20:00Z,Delaware,Florida International,False,points,47.0,53.5,50.5,6.5,under,strong,54.5,40.0,W,W,-1.0
-2026-11-08T22:13Z,401871060,2026,2,11,2026-11-14T20:00Z,Delaware,Florida International,False,anchored,52.2,53.5,50.5,1.3,under,small,54.5,40.0,W,W,-1.0
-2026-11-08T22:13Z,401864538,2026,2,11,2026-11-15T00:00Z,Air Force,San José State,False,points,44.31,47.5,49.5,3.19,under,strong,48.5,27.0,W,W,-1.0
-2026-11-08T22:13Z,401864538,2026,2,11,2026-11-15T00:00Z,Air Force,San José State,False,anchored,46.86,47.5,49.5,0.64,under,small,48.5,27.0,W,W,-1.0
-2026-11-08T22:13Z,401864537,2026,2,11,2026-11-15T04:00Z,Hawai'i,North Dakota State,False,points,37.71,39.5,42.5,1.79,under,lean,39.5,34.0,W,W,-0.0
-2026-11-08T22:13Z,401864537,2026,2,11,2026-11-15T04:00Z,Hawai'i,North Dakota State,False,anchored,39.14,39.5,42.5,0.36,under,small,39.5,34.0,W,W,-0.0
-2026-11-12T00:48Z,401856872,2026,2,12,2026-11-21T05:00Z,TCU,Utah,False,points,43.26,44.5,44.5,1.24,under,small,46.5,55.0,L,L,-2.0
-2026-11-12T00:48Z,401856872,2026,2,12,2026-11-21T05:00Z,TCU,Utah,False,anchored,44.25,44.5,44.5,0.25,under,small,46.5,55.0,L,L,-2.0
-2026-11-12T00:48Z,401858528,2026,2,12,2026-11-21T05:00Z,Michigan,UCLA,False,points,38.99,42.5,42.5,3.51,under,strong,35.5,34.0,W,W,7.0
-2026-11-12T00:48Z,401858528,2026,2,12,2026-11-21T05:00Z,Michigan,UCLA,False,anchored,41.8,42.5,42.5,0.7,under,small,35.5,34.0,W,W,7.0
-2026-11-12T00:48Z,401858302,2026,2,12,2026-11-21T05:00Z,Miami,Virginia Tech,False,points,68.31,61.5,56.5,6.81,over,strong,61.5,48.0,L,L,0.0
-2026-11-12T00:48Z,401858302,2026,2,12,2026-11-21T05:00Z,Miami,Virginia Tech,False,anchored,62.86,61.5,56.5,1.36,over,small,61.5,48.0,L,L,0.0
-2026-11-12T00:48Z,401856871,2026,2,12,2026-11-21T05:00Z,Baylor,Texas Tech,False,points,55.46,55.5,55.5,0.04,under,small,57.5,30.0,W,W,-2.0
-2026-11-12T00:48Z,401856871,2026,2,12,2026-11-21T05:00Z,Baylor,Texas Tech,False,anchored,55.49,55.5,55.5,0.01,under,small,57.5,30.0,W,W,-2.0
-2026-11-12T00:48Z,401858531,2026,2,12,2026-11-21T05:00Z,Nebraska,Ohio State,False,points,51.25,47.5,47.5,3.75,over,strong,41.5,59.0,W,W,-6.0
-2026-11-12T00:48Z,401858531,2026,2,12,2026-11-21T05:00Z,Nebraska,Ohio State,False,anchored,48.25,47.5,47.5,0.75,over,small,41.5,59.0,W,W,-6.0
-2026-11-12T00:48Z,401858527,2026,2,12,2026-11-21T19:30Z,Illinois,Iowa,False,points,42.69,43.5,43.5,0.81,under,small,40.5,51.0,L,L,3.0
-2026-11-12T00:48Z,401858527,2026,2,12,2026-11-21T19:30Z,Illinois,Iowa,False,anchored,43.34,43.5,43.5,0.16,under,small,40.5,51.0,L,L,3.0
-2026-11-12T00:48Z,401856754,2026,2,12,2026-11-21T20:30Z,Tennessee,LSU,False,points,49.62,48.5,57.5,1.12,over,small,45.5,40.0,L,L,-3.0
-2026-11-12T00:48Z,401856754,2026,2,12,2026-11-21T20:30Z,Tennessee,LSU,False,anchored,48.72,48.5,57.5,0.22,over,small,45.5,40.0,L,L,-3.0
-2026-11-12T00:48Z,401856753,2026,2,12,2026-11-22T00:30Z,South Carolina,Georgia,False,points,59.49,50.5,50.5,8.99,over,strong,51.5,40.0,L,L,1.0
-2026-11-12T00:48Z,401856753,2026,2,12,2026-11-22T00:30Z,South Carolina,Georgia,False,anchored,52.3,50.5,50.5,1.8,over,lean,51.5,40.0,L,L,1.0
-2026-11-12T00:48Z,401858307,2026,2,12,2026-11-22T00:30Z,Notre Dame,SMU,False,points,58.21,57.5,56.5,0.71,over,small,55.5,27.0,L,L,-2.0
-2026-11-12T00:48Z,401858307,2026,2,12,2026-11-22T00:30Z,Notre Dame,SMU,False,anchored,57.64,57.5,56.5,0.14,over,small,55.5,27.0,L,L,-2.0
-2026-11-12T00:48Z,401856751,2026,2,12,2026-11-22T00:30Z,Missouri,Kentucky,False,points,53.2,49.5,49.5,3.7,over,strong,49.5,42.0,L,L,0.0
-2026-11-12T00:48Z,401856751,2026,2,12,2026-11-22T00:30Z,Missouri,Kentucky,False,anchored,50.24,49.5,49.5,0.74,over,small,49.5,42.0,L,L,0.0
-2026-11-15T09:34Z,401866465,2026,2,12,2026-11-17T23:00Z,Western Michigan,Eastern Michigan,False,points,46.14,47.5,47.5,1.36,under,small,46.5,61.0,L,L,1.0
-2026-11-15T09:34Z,401866465,2026,2,12,2026-11-17T23:00Z,Western Michigan,Eastern Michigan,False,anchored,47.23,47.5,47.5,0.27,under,small,46.5,61.0,L,L,1.0
-2026-11-15T09:34Z,401866464,2026,2,12,2026-11-18T00:00Z,Ohio,Ball State,False,points,55.83,50.5,50.5,5.33,over,strong,50.5,63.0,W,W,0.0
-2026-11-15T09:34Z,401866464,2026,2,12,2026-11-18T00:00Z,Ohio,Ball State,False,anchored,51.57,50.5,50.5,1.07,over,small,50.5,63.0,W,W,0.0
-2026-11-15T09:34Z,401866466,2026,2,12,2026-11-18T00:00Z,Kent State,Miami (OH),False,points,49.32,45.5,45.5,3.82,over,strong,45.5,23.0,L,L,0.0
-2026-11-15T09:34Z,401866466,2026,2,12,2026-11-18T00:00Z,Kent State,Miami (OH),False,anchored,46.26,45.5,45.5,0.76,over,small,45.5,23.0,L,L,0.0
-2026-11-15T09:34Z,401866467,2026,2,12,2026-11-19T00:00Z,Massachusetts,Akron,False,points,46.43,45.5,47.5,0.93,over,small,47.5,67.0,W,W,2.0
-2026-11-15T09:34Z,401866467,2026,2,12,2026-11-19T00:00Z,Massachusetts,Akron,False,anchored,45.69,45.5,47.5,0.19,over,small,47.5,67.0,W,W,2.0
-2026-11-15T09:34Z,401866469,2026,2,12,2026-11-19T00:30Z,Buffalo,Central Michigan,False,points,41.68,43.5,43.5,1.82,under,lean,47.5,61.0,L,L,-4.0
-2026-11-15T09:34Z,401866469,2026,2,12,2026-11-19T00:30Z,Buffalo,Central Michigan,False,anchored,43.14,43.5,43.5,0.36,under,small,47.5,61.0,L,L,-4.0
-2026-11-15T09:34Z,401856869,2026,2,12,2026-11-20T23:00Z,UCF,Iowa State,False,points,56.22,54.5,54.5,1.72,over,lean,50.5,65.0,W,W,-4.0
-2026-11-15T09:34Z,401856869,2026,2,12,2026-11-20T23:00Z,UCF,Iowa State,False,anchored,54.84,54.5,54.5,0.34,over,small,50.5,65.0,W,W,-4.0
-2026-11-15T09:34Z,401858303,2026,2,12,2026-11-21T00:30Z,Duke,Clemson,False,points,37.22,44.5,44.5,7.28,under,strong,41.5,30.0,W,W,3.0
-2026-11-15T09:34Z,401858303,2026,2,12,2026-11-21T00:30Z,Duke,Clemson,False,anchored,43.04,44.5,44.5,1.46,under,small,41.5,30.0,W,W,3.0
-2026-11-15T09:34Z,401858529,2026,2,12,2026-11-21T01:00Z,Michigan State,Oregon,False,points,47.01,44.5,45.5,2.51,over,lean,42.5,52.0,W,W,-2.0
-2026-11-15T09:34Z,401858529,2026,2,12,2026-11-21T01:00Z,Michigan State,Oregon,False,anchored,45.0,44.5,45.5,0.5,over,small,42.5,52.0,W,W,-2.0
-2026-11-15T09:34Z,401856866,2026,2,12,2026-11-21T05:00Z,Kansas,BYU,False,points,47.26,50.5,50.5,3.24,under,strong,46.5,60.0,L,L,4.0
-2026-11-15T09:34Z,401856866,2026,2,12,2026-11-21T05:00Z,Kansas,BYU,False,anchored,49.85,50.5,50.5,0.65,under,small,46.5,60.0,L,L,4.0
-2026-11-15T09:34Z,401858310,2026,2,12,2026-11-21T05:00Z,Georgia Tech,Wake Forest,False,points,56.75,56.5,56.5,0.25,over,small,55.5,79.0,W,W,-1.0
-2026-11-15T09:34Z,401858310,2026,2,12,2026-11-21T05:00Z,Georgia Tech,Wake Forest,False,anchored,56.55,56.5,56.5,0.05,over,small,55.5,79.0,W,W,-1.0
-2026-11-15T09:34Z,401856755,2026,2,12,2026-11-21T20:30Z,Texas,Arkansas,False,points,42.94,48.5,48.5,5.56,under,strong,46.5,48.0,W,L,2.0
-2026-11-15T09:34Z,401856755,2026,2,12,2026-11-21T20:30Z,Texas,Arkansas,False,anchored,47.39,48.5,48.5,1.11,under,small,46.5,48.0,W,L,2.0
-2026-11-15T09:34Z,401858535,2026,2,12,2026-11-21T20:30Z,Washington,Indiana,False,points,42.29,43.5,43.5,1.21,under,small,44.5,51.0,L,L,-1.0
-2026-11-15T09:34Z,401858535,2026,2,12,2026-11-21T20:30Z,Washington,Indiana,False,anchored,43.26,43.5,43.5,0.24,under,small,44.5,51.0,L,L,-1.0
-2026-11-15T17:14Z,401862830,2026,2,12,2026-11-20T00:30Z,Temple,Rice,False,points,51.03,47.5,47.5,3.53,over,strong,51.5,58.0,W,W,4.0
-2026-11-15T17:14Z,401862830,2026,2,12,2026-11-20T00:30Z,Temple,Rice,False,anchored,48.21,47.5,47.5,0.71,over,small,51.5,58.0,W,W,4.0
-2026-11-15T17:14Z,401866468,2026,2,12,2026-11-21T00:30Z,Toledo,Bowling Green,False,points,54.46,47.5,47.5,6.96,over,strong,45.5,19.0,L,L,-2.0
-2026-11-15T17:14Z,401866468,2026,2,12,2026-11-21T00:30Z,Toledo,Bowling Green,False,anchored,48.89,47.5,47.5,1.39,over,small,45.5,19.0,L,L,-2.0
-2026-11-15T17:14Z,401864545,2026,2,12,2026-11-21T01:00Z,Air Force,UTEP,False,points,49.75,46.5,46.5,3.25,over,strong,48.5,55.0,W,W,2.0
-2026-11-15T17:14Z,401864545,2026,2,12,2026-11-21T01:00Z,Air Force,UTEP,False,anchored,47.15,46.5,46.5,0.65,over,small,48.5,55.0,W,W,2.0
-2026-11-15T17:14Z,401864542,2026,2,12,2026-11-21T02:00Z,Wyoming,New Mexico,False,points,42.75,38.5,38.5,4.25,over,strong,37.5,41.0,W,W,-1.0
-2026-11-15T17:14Z,401864542,2026,2,12,2026-11-21T02:00Z,Wyoming,New Mexico,False,anchored,39.35,38.5,38.5,0.85,over,small,37.5,41.0,W,W,-1.0
-2026-11-15T17:14Z,401862835,2026,2,12,2026-11-21T05:00Z,Tulane,North Texas,False,points,61.87,60.5,60.5,1.37,over,small,55.5,52.0,L,L,-5.0
-2026-11-15T17:14Z,401862835,2026,2,12,2026-11-21T05:00Z,Tulane,North Texas,False,anchored,60.77,60.5,60.5,0.27,over,small,55.5,52.0,L,L,-5.0
-2026-11-15T17:14Z,401856748,2026,2,12,2026-11-21T17:00Z,Florida,Vanderbilt,False,points,50.98,48.5,48.5,2.48,over,lean,46.5,61.0,W,W,-2.0
-2026-11-15T17:14Z,401856748,2026,2,12,2026-11-21T17:00Z,Florida,Vanderbilt,False,anchored,49.0,48.5,48.5,0.5,over,small,46.5,61.0,W,W,-2.0
-2026-11-15T17:14Z,401856867,2026,2,12,2026-11-21T17:00Z,Cincinnati,Colorado,False,points,52.97,60.5,59.5,7.53,under,strong,57.5,63.0,L,L,3.0
-2026-11-15T17:14Z,401856867,2026,2,12,2026-11-21T17:00Z,Cincinnati,Colorado,False,anchored,58.99,60.5,59.5,1.51,under,lean,57.5,63.0,L,L,3.0
-2026-11-15T17:14Z,401858309,2026,2,12,2026-11-21T17:00Z,Boston College,Syracuse,False,points,50.4,50.5,50.5,0.1,under,small,52.5,42.0,W,W,-2.0
-2026-11-15T17:14Z,401858309,2026,2,12,2026-11-21T17:00Z,Boston College,Syracuse,False,anchored,50.48,50.5,50.5,0.02,under,small,52.5,42.0,W,W,-2.0
-2026-11-15T17:14Z,401858530,2026,2,12,2026-11-21T17:00Z,Minnesota,Northwestern,False,points,49.33,43.5,43.5,5.83,over,strong,41.5,37.0,L,L,-2.0
-2026-11-15T17:14Z,401858530,2026,2,12,2026-11-21T17:00Z,Minnesota,Northwestern,False,anchored,44.67,43.5,43.5,1.17,over,small,41.5,37.0,L,L,-2.0
-2026-11-15T17:14Z,401858533,2026,2,12,2026-11-21T17:00Z,Purdue,Wisconsin,False,points,49.75,44.5,44.5,5.25,over,strong,46.5,52.0,W,W,2.0
-2026-11-15T17:14Z,401858533,2026,2,12,2026-11-21T17:00Z,Purdue,Wisconsin,False,anchored,45.55,44.5,44.5,1.05,over,small,46.5,52.0,W,W,2.0
-2026-11-15T17:14Z,401862831,2026,2,12,2026-11-21T17:00Z,Army,East Carolina,False,points,49.14,42.5,42.5,6.64,over,strong,46.5,16.0,L,L,4.0
-2026-11-15T17:14Z,401862831,2026,2,12,2026-11-21T17:00Z,Army,East Carolina,False,anchored,43.83,42.5,42.5,1.33,over,small,46.5,16.0,L,L,4.0
-2026-11-15T17:14Z,401862834,2026,2,12,2026-11-21T17:00Z,Navy,Memphis,False,points,65.96,64.5,64.5,1.46,over,small,67.5,72.0,W,W,3.0
-2026-11-15T17:14Z,401862834,2026,2,12,2026-11-21T17:00Z,Navy,Memphis,False,anchored,64.79,64.5,64.5,0.29,over,small,67.5,72.0,W,W,3.0
-2026-11-15T17:14Z,401856868,2026,2,12,2026-11-21T18:00Z,West Virginia,Houston,False,points,67.84,71.5,71.5,3.66,under,strong,70.5,65.0,W,W,1.0
-2026-11-15T17:14Z,401856868,2026,2,12,2026-11-21T18:00Z,West Virginia,Houston,False,anchored,70.77,71.5,71.5,0.73,under,small,70.5,65.0,W,W,1.0
-2026-11-15T17:14Z,401871080,2026,2,12,2026-11-21T18:00Z,Liberty,Western Kentucky,False,points,52.61,52.5,52.5,0.11,over,small,53.5,59.0,W,W,1.0
-2026-11-15T17:14Z,401871080,2026,2,12,2026-11-21T18:00Z,Liberty,Western Kentucky,False,anchored,52.52,52.5,52.5,0.02,over,small,53.5,59.0,W,W,1.0
-2026-11-15T17:14Z,401862832,2026,2,12,2026-11-21T19:00Z,Tulsa,Charlotte,False,points,53.88,52.5,52.5,1.38,over,small,51.5,56.0,W,W,-1.0
-2026-11-15T17:14Z,401862832,2026,2,12,2026-11-21T19:00Z,Tulsa,Charlotte,False,anchored,52.78,52.5,52.5,0.28,over,small,51.5,56.0,W,W,-1.0
-2026-11-15T17:14Z,401871079,2026,2,12,2026-11-21T19:00Z,Jacksonville State,Missouri State,False,points,53.81,53.5,53.5,0.31,over,small,52.5,45.0,L,L,-1.0
-2026-11-15T17:14Z,401871079,2026,2,12,2026-11-21T19:00Z,Jacksonville State,Missouri State,False,anchored,53.56,53.5,53.5,0.06,over,small,52.5,45.0,L,L,-1.0
-2026-11-15T17:14Z,401871081,2026,2,12,2026-11-21T19:00Z,Sam Houston,Middle Tennessee,False,points,50.13,49.5,49.5,0.63,over,small,48.5,59.0,W,W,-1.0
-2026-11-15T17:14Z,401871081,2026,2,12,2026-11-21T19:00Z,Sam Houston,Middle Tennessee,False,anchored,49.63,49.5,49.5,0.13,over,small,48.5,59.0,W,W,-1.0
-2026-11-15T17:14Z,401862833,2026,2,12,2026-11-21T19:30Z,Florida Atlantic,South Florida,False,points,64.39,68.5,69.5,4.11,under,strong,63.5,49.0,W,W,5.0
-2026-11-15T17:14Z,401862833,2026,2,12,2026-11-21T19:30Z,Florida Atlantic,South Florida,False,anchored,67.68,68.5,69.5,0.82,under,small,63.5,49.0,W,W,5.0
-2026-11-15T17:14Z,401869929,2026,2,12,2026-11-21T19:30Z,App State,UL Monroe,False,points,49.89,50.5,50.5,0.61,under,small,50.5,33.0,W,W,-0.0
-2026-11-15T17:14Z,401869929,2026,2,12,2026-11-21T19:30Z,App State,UL Monroe,False,anchored,50.38,50.5,50.5,0.12,under,small,50.5,33.0,W,W,-0.0
-2026-11-15T17:14Z,401869946,2026,2,12,2026-11-21T20:00Z,Louisiana,Coastal Carolina,False,points,47.72,50.5,50.5,2.78,under,lean,49.5,62.0,L,L,1.0
-2026-11-15T17:14Z,401869946,2026,2,12,2026-11-21T20:00Z,Louisiana,Coastal Carolina,False,anchored,49.94,50.5,50.5,0.56,under,small,49.5,62.0,L,L,1.0
-2026-11-15T17:14Z,401871077,2026,2,12,2026-11-21T20:00Z,New Mexico State,Delaware,False,points,54.72,53.5,53.5,1.22,over,small,53.5,72.0,W,W,0.0
-2026-11-15T17:14Z,401871077,2026,2,12,2026-11-21T20:00Z,New Mexico State,Delaware,False,anchored,53.74,53.5,53.5,0.24,over,small,53.5,72.0,W,W,0.0
-2026-11-15T17:14Z,401871078,2026,2,12,2026-11-21T20:00Z,Kennesaw State,Florida International,False,points,37.88,43.5,42.5,5.62,under,strong,44.5,59.0,L,L,-1.0
-2026-11-15T17:14Z,401871078,2026,2,12,2026-11-21T20:00Z,Kennesaw State,Florida International,False,anchored,42.38,43.5,42.5,1.12,under,small,44.5,59.0,L,L,-1.0
-2026-11-15T17:14Z,401858304,2026,2,12,2026-11-21T20:30Z,Florida State,NC State,False,points,59.13,54.5,54.5,4.63,over,strong,56.5,38.0,L,L,2.0
-2026-11-15T17:14Z,401858304,2026,2,12,2026-11-21T20:30Z,Florida State,NC State,False,anchored,55.43,54.5,54.5,0.93,over,small,56.5,38.0,L,L,2.0
-2026-11-15T17:14Z,401858532,2026,2,12,2026-11-21T20:30Z,Penn State,Rutgers,False,points,56.43,49.5,49.5,6.93,over,strong,48.5,49.0,L,W,-1.0
-2026-11-15T17:14Z,401858532,2026,2,12,2026-11-21T20:30Z,Penn State,Rutgers,False,anchored,50.89,49.5,49.5,1.39,over,small,48.5,49.0,L,W,-1.0
-2026-11-15T17:14Z,401861968,2026,2,12,2026-11-21T20:30Z,UConn,Old Dominion,False,points,48.58,48.5,48.5,0.08,over,small,47.5,50.0,W,W,-1.0
-2026-11-15T17:14Z,401861968,2026,2,12,2026-11-21T20:30Z,UConn,Old Dominion,False,anchored,48.52,48.5,48.5,0.02,over,small,47.5,50.0,W,W,-1.0
-2026-11-15T17:14Z,401864543,2026,2,12,2026-11-21T21:00Z,North Dakota State,Northern Illinois,False,points,45.38,47.5,48.5,2.12,under,lean,46.5,56.0,L,L,1.0
-2026-11-15T17:14Z,401864543,2026,2,12,2026-11-21T21:00Z,North Dakota State,Northern Illinois,False,anchored,47.08,47.5,48.5,0.42,under,small,46.5,56.0,L,L,1.0
-2026-11-15T17:14Z,401869953,2026,2,12,2026-11-21T21:00Z,Troy,Georgia Southern,False,points,43.64,47.5,47.5,3.86,under,strong,47.5,52.0,L,L,-0.0
-2026-11-15T17:14Z,401869953,2026,2,12,2026-11-21T21:00Z,Troy,Georgia Southern,False,anchored,46.73,47.5,47.5,0.77,under,small,47.5,52.0,L,L,-0.0
-2026-11-15T17:14Z,401869958,2026,2,12,2026-11-21T21:00Z,Marshall,Georgia State,False,points,58.64,57.5,57.5,1.14,over,small,56.5,55.0,L,L,-1.0
-2026-11-15T17:14Z,401869958,2026,2,12,2026-11-21T21:00Z,Marshall,Georgia State,False,anchored,57.73,57.5,57.5,0.23,over,small,56.5,55.0,L,L,-1.0
-2026-11-15T17:14Z,401871101,2026,2,12,2026-11-21T21:00Z,Southern Miss,South Alabama,False,points,69.46,62.5,62.5,6.96,over,strong,65.5,75.0,W,W,3.0
-2026-11-15T17:14Z,401871101,2026,2,12,2026-11-21T21:00Z,Southern Miss,South Alabama,False,anchored,63.89,62.5,62.5,1.39,over,small,65.5,75.0,W,W,3.0
-2026-11-15T17:14Z,401860920,2026,2,12,2026-11-21T23:00Z,Texas State,Washington State,False,points,58.26,57.5,57.5,0.76,over,small,61.5,56.0,L,L,4.0
-2026-11-15T17:14Z,401860920,2026,2,12,2026-11-21T23:00Z,Texas State,Washington State,False,anchored,57.65,57.5,57.5,0.15,over,small,61.5,56.0,L,L,4.0
-2026-11-15T17:14Z,401858534,2026,2,12,2026-11-21T23:15Z,USC,Maryland,False,points,59.98,56.5,56.5,3.48,over,strong,56.5,56.0,L,L,0.0
-2026-11-15T17:14Z,401858534,2026,2,12,2026-11-21T23:15Z,USC,Maryland,False,anchored,57.2,56.5,56.5,0.7,over,small,56.5,56.0,L,L,0.0
-2026-11-15T17:14Z,401856865,2026,2,12,2026-11-22T00:00Z,Kansas State,Arizona,False,points,56.97,50.5,50.5,6.47,over,strong,53.5,63.0,W,W,3.0
-2026-11-15T17:14Z,401856865,2026,2,12,2026-11-22T00:00Z,Kansas State,Arizona,False,anchored,51.79,50.5,50.5,1.29,over,small,53.5,63.0,W,W,3.0
-2026-11-15T17:14Z,401864544,2026,2,12,2026-11-22T00:00Z,San José State,UNLV,False,points,42.9,49.5,49.5,6.6,under,strong,47.5,46.0,W,W,2.0
-2026-11-15T17:14Z,401864544,2026,2,12,2026-11-22T00:00Z,San José State,UNLV,False,anchored,48.18,49.5,49.5,1.32,under,small,47.5,46.0,W,W,2.0
-2026-11-15T17:14Z,401869938,2026,2,12,2026-11-22T00:00Z,Louisiana Tech,Arkansas State,False,points,55.57,50.5,50.5,5.07,over,strong,54.5,51.0,W,L,4.0
-2026-11-15T17:14Z,401869938,2026,2,12,2026-11-22T00:00Z,Louisiana Tech,Arkansas State,False,anchored,51.51,50.5,50.5,1.01,over,small,54.5,51.0,W,L,4.0
-2026-11-15T17:14Z,401858308,2026,2,12,2026-11-22T00:30Z,California,Stanford,False,points,54.64,54.5,55.5,0.14,over,small,55.5,72.0,W,W,1.0
-2026-11-15T17:14Z,401858308,2026,2,12,2026-11-22T00:30Z,California,Stanford,False,anchored,54.53,54.5,55.5,0.03,over,small,55.5,72.0,W,W,1.0
-2026-11-15T17:14Z,401860918,2026,2,12,2026-11-22T00:30Z,Fresno State,Colorado State,False,points,73.02,61.5,61.5,11.52,over,strong,66.5,91.0,W,W,5.0
-2026-11-15T17:14Z,401860918,2026,2,12,2026-11-22T00:30Z,Fresno State,Colorado State,False,anchored,63.8,61.5,61.5,2.3,over,lean,66.5,91.0,W,W,5.0
-2026-11-15T17:14Z,401862836,2026,2,12,2026-11-22T01:00Z,UAB,UTSA,False,points,49.02,53.5,53.5,4.48,under,strong,49.5,36.0,W,W,4.0
-2026-11-15T17:14Z,401862836,2026,2,12,2026-11-22T01:00Z,UAB,UTSA,False,anchored,52.6,53.5,53.5,0.9,under,small,49.5,36.0,W,W,4.0
-2026-11-15T17:14Z,401860925,2026,2,12,2026-11-22T02:30Z,Boise State,San Diego State,False,points,64.46,62.5,62.5,1.96,over,lean,60.5,42.0,L,L,-2.0
-2026-11-15T17:14Z,401860925,2026,2,12,2026-11-22T02:30Z,Boise State,San Diego State,False,anchored,62.89,62.5,62.5,0.39,over,small,60.5,42.0,L,L,-2.0
-2026-11-15T17:14Z,401856870,2026,2,12,2026-11-22T03:15Z,Arizona State,Oklahoma State,False,points,68.73,62.5,62.5,6.23,over,strong,59.5,57.0,L,L,-3.0
-2026-11-15T17:14Z,401856870,2026,2,12,2026-11-22T03:15Z,Arizona State,Oklahoma State,False,anchored,63.75,62.5,62.5,1.25,over,small,59.5,57.0,L,L,-3.0
-2026-11-15T17:14Z,401860919,2026,2,12,2026-11-22T03:30Z,Oregon State,Utah State,False,points,44.94,49.5,49.5,4.56,under,strong,51.5,55.0,L,L,-2.0
-2026-11-15T17:14Z,401860919,2026,2,12,2026-11-22T03:30Z,Oregon State,Utah State,False,anchored,48.59,49.5,49.5,0.91,under,small,51.5,55.0,L,L,-2.0
-2026-11-15T17:14Z,401864541,2026,2,12,2026-11-22T03:30Z,Nevada,Hawai'i,False,points,39.7,42.5,42.5,2.8,under,lean,40.5,24.0,W,W,2.0
-2026-11-15T17:14Z,401864541,2026,2,12,2026-11-22T03:30Z,Nevada,Hawai'i,False,anchored,41.94,42.5,42.5,0.56,under,small,40.5,24.0,W,W,2.0
-2026-11-15T21:42Z,401858306,2026,2,12,2026-11-21T05:00Z,Louisville,Pittsburgh,False,points,54.21,51.5,51.5,2.71,over,lean,50.5,52.0,W,W,-1.0
-2026-11-15T21:42Z,401858306,2026,2,12,2026-11-21T05:00Z,Louisville,Pittsburgh,False,anchored,52.04,51.5,51.5,0.54,over,small,50.5,52.0,W,W,-1.0
-2026-11-15T21:42Z,401856752,2026,2,12,2026-11-21T17:00Z,Oklahoma,Texas A&M,False,points,34.56,38.5,51.5,3.94,under,strong,36.5,35.0,W,W,2.0
-2026-11-15T21:42Z,401856752,2026,2,12,2026-11-21T17:00Z,Oklahoma,Texas A&M,False,anchored,37.71,38.5,51.5,0.79,under,small,36.5,35.0,W,W,2.0
-2026-11-15T21:42Z,401858305,2026,2,12,2026-11-21T17:30Z,Virginia,North Carolina,False,points,42.32,43.5,43.5,1.18,under,small,41.5,65.0,L,L,2.0
-2026-11-15T21:42Z,401858305,2026,2,12,2026-11-21T17:30Z,Virginia,North Carolina,False,anchored,43.26,43.5,43.5,0.24,under,small,41.5,65.0,L,L,2.0
-2026-11-16T06:08Z,401858313,2026,2,13,2026-11-28T05:00Z,North Carolina,NC State,False,points,52.58,55.5,55.5,2.92,under,lean,53.5,,,,
-2026-11-16T06:08Z,401858313,2026,2,13,2026-11-28T05:00Z,North Carolina,NC State,False,anchored,54.92,55.5,55.5,0.58,under,small,53.5,,,,
-2026-11-19T00:28Z,401856879,2026,2,13,2026-11-27T01:00Z,Texas Tech,TCU,False,points,45.8,47.5,55.5,1.7,under,lean,46.5,75.0,L,L,1.0
-2026-11-19T00:28Z,401856879,2026,2,13,2026-11-27T01:00Z,Texas Tech,TCU,False,anchored,47.16,47.5,55.5,0.34,under,small,46.5,75.0,L,L,1.0
-2026-11-19T00:28Z,401858536,2026,2,13,2026-11-27T17:00Z,Iowa,Nebraska,False,points,36.69,38.5,38.5,1.81,under,lean,40.5,38.0,W,W,-2.0
-2026-11-19T00:28Z,401858536,2026,2,13,2026-11-27T17:00Z,Iowa,Nebraska,False,anchored,38.14,38.5,38.5,0.36,under,small,40.5,38.0,W,W,-2.0
-2026-11-19T00:28Z,401856756,2026,2,13,2026-11-28T00:30Z,Texas A&M,Texas,False,points,39.14,41.5,53.5,2.36,under,lean,41.5,22,W,W,-0.0
-2026-11-19T00:28Z,401856756,2026,2,13,2026-11-28T00:30Z,Texas A&M,Texas,False,anchored,41.03,41.5,53.5,0.47,under,small,41.5,22,W,W,-0.0
-2026-11-19T00:28Z,401856757,2026,2,13,2026-11-28T05:00Z,Alabama,Auburn,False,points,52.88,50.5,52.5,2.38,over,lean,50.5,,,,
-2026-11-19T00:28Z,401856757,2026,2,13,2026-11-28T05:00Z,Alabama,Auburn,False,anchored,50.98,50.5,52.5,0.48,over,small,50.5,,,,
-2026-11-19T00:28Z,401858312,2026,2,13,2026-11-28T05:00Z,Wake Forest,Duke,False,points,50.73,52.5,52.5,1.77,under,lean,55.5,,,,
-2026-11-19T00:28Z,401858312,2026,2,13,2026-11-28T05:00Z,Wake Forest,Duke,False,anchored,52.15,52.5,52.5,0.35,under,small,55.5,,,,
-2026-11-19T00:28Z,401858541,2026,2,13,2026-11-28T05:00Z,Oregon,Washington,False,points,51.03,48.5,54.5,2.53,over,lean,51.5,,,,
-2026-11-19T00:28Z,401858541,2026,2,13,2026-11-28T05:00Z,Oregon,Washington,False,anchored,49.01,48.5,54.5,0.51,over,small,51.5,,,,
-2026-11-19T00:28Z,401856761,2026,2,13,2026-11-28T05:00Z,Kentucky,Louisville,False,points,60.14,54.5,54.5,5.64,over,strong,53.5,,,,
-2026-11-19T00:28Z,401856761,2026,2,13,2026-11-28T05:00Z,Kentucky,Louisville,False,anchored,55.63,54.5,54.5,1.13,over,small,53.5,,,,
-2026-11-19T00:28Z,401858314,2026,2,13,2026-11-28T17:00Z,Syracuse,Notre Dame,False,points,56.61,54.5,54.5,2.11,over,lean,53.5,,,,
-2026-11-19T00:28Z,401858314,2026,2,13,2026-11-28T17:00Z,Syracuse,Notre Dame,False,anchored,54.92,54.5,54.5,0.42,over,small,53.5,,,,
-2026-11-19T00:28Z,401858540,2026,2,13,2026-11-28T17:00Z,Ohio State,Michigan,False,points,43.98,41.5,46.5,2.48,over,lean,37.5,,,,
-2026-11-19T00:28Z,401858540,2026,2,13,2026-11-28T17:00Z,Ohio State,Michigan,False,anchored,42.0,41.5,46.5,0.5,over,small,37.5,,,,
-2026-11-19T00:28Z,401858543,2026,2,13,2026-11-28T20:30Z,UCLA,USC,False,points,52.65,52.5,55.5,0.15,over,small,46.5,,,,
-2026-11-19T00:28Z,401858543,2026,2,13,2026-11-28T20:30Z,UCLA,USC,False,anchored,52.53,52.5,55.5,0.03,over,small,46.5,,,,
-2026-11-19T00:28Z,401856763,2026,2,13,2026-11-28T21:15Z,Missouri,Oklahoma,False,points,43.3,42.5,42.5,0.8,over,small,41.5,,,,
-2026-11-19T00:28Z,401856763,2026,2,13,2026-11-28T21:15Z,Missouri,Oklahoma,False,anchored,42.66,42.5,42.5,0.16,over,small,41.5,,,,
-2026-11-22T02:18Z,401866470,2026,2,13,2026-11-25T00:00Z,Eastern Michigan,Kent State,False,points,43.98,46.5,46.5,2.52,under,lean,46.5,29.0,W,W,-0.0
-2026-11-22T02:18Z,401866470,2026,2,13,2026-11-25T00:00Z,Eastern Michigan,Kent State,False,anchored,46.0,46.5,46.5,0.5,under,small,46.5,29.0,W,W,-0.0
-2026-11-22T02:18Z,401866471,2026,2,13,2026-11-25T00:00Z,Western Michigan,Miami (OH),False,points,49.39,46.5,46.5,2.89,over,lean,45.5,52.0,W,W,-1.0
-2026-11-22T02:18Z,401866471,2026,2,13,2026-11-25T00:00Z,Western Michigan,Miami (OH),False,anchored,47.08,46.5,46.5,0.58,over,small,45.5,52.0,W,W,-1.0
-2026-11-22T02:18Z,401856762,2026,2,13,2026-11-27T17:00Z,Ole Miss,Mississippi State,False,points,59.65,57.5,57.5,2.15,over,lean,56.5,58.0,W,W,-1.0
-2026-11-22T02:18Z,401856762,2026,2,13,2026-11-27T17:00Z,Ole Miss,Mississippi State,False,anchored,57.93,57.5,57.5,0.43,over,small,56.5,58.0,W,W,-1.0
-2026-11-22T02:18Z,401866472,2026,2,13,2026-11-27T17:00Z,Akron,Buffalo,False,points,53.36,49.5,49.5,3.86,over,strong,48.5,26.0,L,L,-1.0
-2026-11-22T02:18Z,401866472,2026,2,13,2026-11-27T17:00Z,Akron,Buffalo,False,anchored,50.27,49.5,49.5,0.77,over,small,48.5,26.0,L,L,-1.0
-2026-11-22T02:18Z,401858537,2026,2,13,2026-11-28T17:30Z,Northwestern,Illinois,False,points,49.57,47.5,52.5,2.07,over,lean,48.5,,,,
-2026-11-22T02:18Z,401858537,2026,2,13,2026-11-28T17:30Z,Northwestern,Illinois,False,anchored,47.91,47.5,52.5,0.41,over,small,48.5,,,,
-2026-11-22T12:39Z,401856759,2026,2,13,2026-11-27T20:30Z,Florida State,Florida,False,points,57.34,54.5,52.5,2.84,over,lean,54.5,36.0,L,L,0.0
-2026-11-22T12:39Z,401856759,2026,2,13,2026-11-27T20:30Z,Florida State,Florida,False,anchored,55.07,54.5,52.5,0.57,over,small,54.5,36.0,L,L,0.0
-2026-11-22T12:39Z,401856764,2026,2,13,2026-11-28T20:00Z,Clemson,South Carolina,False,points,44.59,42.5,53.5,2.09,over,lean,42.5,,,,
-2026-11-22T12:39Z,401856764,2026,2,13,2026-11-28T20:00Z,Clemson,South Carolina,False,anchored,42.92,42.5,53.5,0.42,over,small,42.5,,,,
-2026-11-22T12:39Z,401858317,2026,2,13,2026-11-28T20:00Z,Virginia Tech,Virginia,False,points,52.34,53.5,53.5,1.16,under,small,50.5,,,,
-2026-11-22T12:39Z,401858317,2026,2,13,2026-11-28T20:00Z,Virginia Tech,Virginia,False,anchored,53.27,53.5,53.5,0.23,under,small,50.5,,,,
-2026-11-22T12:39Z,401856765,2026,2,13,2026-11-29T00:00Z,Vanderbilt,Tennessee,False,points,43.34,44.5,57.5,1.16,under,small,43.5,,,,
-2026-11-22T12:39Z,401856765,2026,2,13,2026-11-29T00:00Z,Vanderbilt,Tennessee,False,anchored,44.27,44.5,57.5,0.23,under,small,43.5,,,,
-2026-11-22T20:45Z,401862840,2026,2,13,2026-11-27T17:00Z,UTSA,Tulsa,False,points,54.85,58.5,58.5,3.65,under,strong,57.5,50.0,W,W,1.0
-2026-11-22T20:45Z,401862840,2026,2,13,2026-11-27T17:00Z,UTSA,Tulsa,False,anchored,57.77,58.5,58.5,0.73,under,small,57.5,50.0,W,W,1.0
-2026-11-22T20:45Z,401866473,2026,2,13,2026-11-27T17:00Z,Ohio,Toledo,False,points,54.1,49.5,48.5,4.6,over,strong,44.5,65.0,W,W,-5.0
-2026-11-22T20:45Z,401866473,2026,2,13,2026-11-27T17:00Z,Ohio,Toledo,False,anchored,50.42,49.5,48.5,0.92,over,small,44.5,65.0,W,W,-5.0
-2026-11-22T20:45Z,401869930,2026,2,13,2026-11-27T20:00Z,South Alabama,App State,False,points,57.69,56.5,55.5,1.19,over,small,56.5,33.0,L,L,0.0
-2026-11-22T20:45Z,401869930,2026,2,13,2026-11-27T20:00Z,South Alabama,App State,False,anchored,56.74,56.5,55.5,0.24,over,small,56.5,33.0,L,L,0.0
-2026-11-22T20:45Z,401862838,2026,2,13,2026-11-27T20:30Z,Memphis,Temple,False,points,64.94,64.5,64.5,0.44,over,small,66.5,66.0,W,L,2.0
-2026-11-22T20:45Z,401862838,2026,2,13,2026-11-27T20:30Z,Memphis,Temple,False,anchored,64.59,64.5,64.5,0.09,over,small,66.5,66.0,W,L,2.0
-2026-11-22T20:45Z,401864549,2026,2,13,2026-11-27T20:30Z,San José State,North Dakota State,False,points,37.25,39.5,39.5,2.25,under,lean,41.5,69.0,L,L,-2.0
-2026-11-22T20:45Z,401864549,2026,2,13,2026-11-27T20:30Z,San José State,North Dakota State,False,anchored,39.05,39.5,39.5,0.45,under,small,41.5,69.0,L,L,-2.0
-2026-11-22T20:45Z,401864546,2026,2,13,2026-11-27T21:30Z,New Mexico,Air Force,False,points,47.49,41.5,41.5,5.99,over,strong,42.5,61.0,W,W,1.0
-2026-11-22T20:45Z,401864546,2026,2,13,2026-11-27T21:30Z,New Mexico,Air Force,False,anchored,42.7,41.5,41.5,1.2,over,small,42.5,61.0,W,W,1.0
-2026-11-22T20:45Z,401858544,2026,2,13,2026-11-28T00:30Z,Wisconsin,Minnesota,False,points,40.67,36.5,38.5,4.17,over,strong,37.5,33,L,L,1.0
-2026-11-22T20:45Z,401858544,2026,2,13,2026-11-28T00:30Z,Wisconsin,Minnesota,False,anchored,37.33,36.5,38.5,0.83,over,small,37.5,33,L,L,1.0
-2026-11-22T20:45Z,401856880,2026,2,13,2026-11-28T02:00Z,Utah,West Virginia,False,points,70.15,68.5,68.5,1.65,over,lean,65.5,80,W,W,-3.0
-2026-11-22T20:45Z,401856880,2026,2,13,2026-11-28T02:00Z,Utah,West Virginia,False,anchored,68.83,68.5,68.5,0.33,over,small,65.5,80,W,W,-3.0
-2026-11-22T20:45Z,401858311,2026,2,13,2026-11-28T17:00Z,Miami,Boston College,False,points,56.83,53.5,53.5,3.33,over,strong,55.5,,,,
-2026-11-22T20:45Z,401858311,2026,2,13,2026-11-28T17:00Z,Miami,Boston College,False,anchored,54.17,53.5,53.5,0.67,over,small,55.5,,,,
-2026-11-22T20:45Z,401861969,2026,2,13,2026-11-28T17:00Z,Wyoming,UConn,False,points,50.13,48.5,49.5,1.63,over,lean,44.5,,,,
-2026-11-22T20:45Z,401861969,2026,2,13,2026-11-28T17:00Z,Wyoming,UConn,False,anchored,48.83,48.5,49.5,0.33,over,small,44.5,,,,
-2026-11-22T20:45Z,401862842,2026,2,13,2026-11-28T17:00Z,Charlotte,Navy,False,points,57.94,56.5,53.5,1.44,over,small,53.5,,,,
-2026-11-22T20:45Z,401862842,2026,2,13,2026-11-28T17:00Z,Charlotte,Navy,False,anchored,56.79,56.5,53.5,0.29,over,small,53.5,,,,
-2026-11-22T20:45Z,401866474,2026,2,13,2026-11-28T17:00Z,Ball State,Central Michigan,False,points,50.48,46.5,46.5,3.98,over,strong,50.5,,,,
-2026-11-22T20:45Z,401866474,2026,2,13,2026-11-28T17:00Z,Ball State,Central Michigan,False,anchored,47.3,46.5,46.5,0.8,over,small,50.5,,,,
-2026-11-22T20:45Z,401869954,2026,2,13,2026-11-28T17:00Z,Georgia Southern,Louisiana Tech,False,points,53.08,52.5,50.5,0.58,over,small,52.5,,,,
-2026-11-22T20:45Z,401869954,2026,2,13,2026-11-28T17:00Z,Georgia Southern,Louisiana Tech,False,anchored,52.62,52.5,50.5,0.12,over,small,52.5,,,,
-2026-11-22T20:45Z,401856758,2026,2,13,2026-11-28T17:45Z,Arkansas,LSU,False,points,49.0,47.5,47.5,1.5,over,lean,49.5,,,,
-2026-11-22T20:45Z,401856758,2026,2,13,2026-11-28T17:45Z,Arkansas,LSU,False,anchored,47.8,47.5,47.5,0.3,over,small,49.5,,,,
-2026-11-22T20:45Z,401862837,2026,2,13,2026-11-28T18:00Z,East Carolina,Florida Atlantic,False,points,59.75,55.5,55.5,4.25,over,strong,58.5,,,,
-2026-11-22T20:45Z,401862837,2026,2,13,2026-11-28T18:00Z,East Carolina,Florida Atlantic,False,anchored,56.35,55.5,55.5,0.85,over,small,58.5,,,,
-2026-11-22T20:45Z,401870804,2026,2,13,2026-11-28T18:00Z,Western Kentucky,Kennesaw State,False,points,56.62,54.5,53.5,2.12,over,lean,53.5,,,,
-2026-11-22T20:45Z,401870804,2026,2,13,2026-11-28T18:00Z,Western Kentucky,Kennesaw State,False,anchored,54.92,54.5,53.5,0.42,over,small,53.5,,,,
-2026-11-22T20:45Z,401871102,2026,2,13,2026-11-28T18:00Z,UL Monroe,Marshall,False,points,50.56,50.5,49.5,0.06,over,small,51.5,,,,
-2026-11-22T20:45Z,401871102,2026,2,13,2026-11-28T18:00Z,UL Monroe,Marshall,False,anchored,50.51,50.5,49.5,0.01,over,small,51.5,,,,
-2026-11-22T20:45Z,401871103,2026,2,13,2026-11-28T18:00Z,Old Dominion,Southern Miss,False,points,52.51,50.5,50.5,2.01,over,lean,48.5,,,,
-2026-11-22T20:45Z,401871103,2026,2,13,2026-11-28T18:00Z,Old Dominion,Southern Miss,False,anchored,50.9,50.5,50.5,0.4,over,small,48.5,,,,
-2026-11-22T20:45Z,401856875,2026,2,13,2026-11-28T19:00Z,Colorado,UCF,False,points,51.37,51.5,50.5,0.13,under,small,47.5,,,,
-2026-11-22T20:45Z,401856875,2026,2,13,2026-11-28T19:00Z,Colorado,UCF,False,anchored,51.47,51.5,50.5,0.03,under,small,47.5,,,,
-2026-11-22T20:45Z,401856878,2026,2,13,2026-11-28T19:00Z,Iowa State,Kansas State,False,points,58.5,54.5,54.5,4.0,over,strong,52.5,,,,
-2026-11-22T20:45Z,401856878,2026,2,13,2026-11-28T19:00Z,Iowa State,Kansas State,False,anchored,55.3,54.5,54.5,0.8,over,small,52.5,,,,
-2026-11-22T20:45Z,401862841,2026,2,13,2026-11-28T19:00Z,Rice,Army,False,points,51.6,48.5,50.5,3.1,over,strong,46.5,,,,
-2026-11-22T20:45Z,401862841,2026,2,13,2026-11-28T19:00Z,Rice,Army,False,anchored,49.12,48.5,50.5,0.62,over,small,46.5,,,,
-2026-11-22T20:45Z,401869947,2026,2,13,2026-11-28T19:00Z,James Madison,Coastal Carolina,False,points,57.02,55.5,55.5,1.52,over,lean,54.5,,,,
-2026-11-22T20:45Z,401869947,2026,2,13,2026-11-28T19:00Z,James Madison,Coastal Carolina,False,anchored,55.8,55.5,55.5,0.3,over,small,54.5,,,,
-2026-11-22T20:45Z,401869959,2026,2,13,2026-11-28T19:00Z,Georgia State,Louisiana,False,points,58.42,56.5,56.5,1.92,over,lean,54.5,,,,
-2026-11-22T20:45Z,401869959,2026,2,13,2026-11-28T19:00Z,Georgia State,Louisiana,False,anchored,56.88,56.5,56.5,0.38,over,small,54.5,,,,
-2026-11-22T20:45Z,401871063,2026,2,13,2026-11-28T19:00Z,Missouri State,Liberty,False,points,49.19,51.5,51.5,2.31,under,lean,52.5,,,,
-2026-11-22T20:45Z,401871063,2026,2,13,2026-11-28T19:00Z,Missouri State,Liberty,False,anchored,51.04,51.5,51.5,0.46,under,small,52.5,,,,
-2026-11-22T20:45Z,401871082,2026,2,13,2026-11-28T19:00Z,Florida International,Sam Houston,False,points,35.07,41.5,39.5,6.43,under,strong,41.5,,,,
-2026-11-22T20:45Z,401871082,2026,2,13,2026-11-28T19:00Z,Florida International,Sam Houston,False,anchored,40.21,41.5,39.5,1.29,under,small,41.5,,,,
-2026-11-22T20:45Z,401871083,2026,2,13,2026-11-28T19:00Z,Middle Tennessee,New Mexico State,False,points,56.05,52.5,52.5,3.55,over,strong,51.5,,,,
-2026-11-22T20:45Z,401871083,2026,2,13,2026-11-28T19:00Z,Middle Tennessee,New Mexico State,False,anchored,53.21,52.5,52.5,0.71,over,small,51.5,,,,
-2026-11-22T20:45Z,401869939,2026,2,13,2026-11-28T20:00Z,Arkansas State,Troy,False,points,46.65,46.5,46.5,0.15,over,small,46.5,,,,
-2026-11-22T20:45Z,401869939,2026,2,13,2026-11-28T20:00Z,Arkansas State,Troy,False,anchored,46.53,46.5,46.5,0.03,over,small,46.5,,,,
-2026-11-22T20:45Z,401856760,2026,2,13,2026-11-28T20:30Z,Georgia,Georgia Tech,False,points,57.47,55.5,55.5,1.97,over,lean,55.5,,,,
-2026-11-22T20:45Z,401856760,2026,2,13,2026-11-28T20:30Z,Georgia,Georgia Tech,False,anchored,55.89,55.5,55.5,0.39,over,small,55.5,,,,
-2026-11-22T20:45Z,401856876,2026,2,13,2026-11-28T20:30Z,BYU,Cincinnati,False,points,54.24,55.5,56.5,1.26,under,small,55.5,,,,
-2026-11-22T20:45Z,401856876,2026,2,13,2026-11-28T20:30Z,BYU,Cincinnati,False,anchored,55.25,55.5,56.5,0.25,under,small,55.5,,,,
-2026-11-22T20:45Z,401858316,2026,2,13,2026-11-28T20:30Z,Stanford,SMU,False,points,58.96,60.5,60.5,1.54,under,lean,60.5,,,,
-2026-11-22T20:45Z,401858316,2026,2,13,2026-11-28T20:30Z,Stanford,SMU,False,anchored,60.19,60.5,60.5,0.31,under,small,60.5,,,,
-2026-11-22T20:45Z,401858539,2026,2,13,2026-11-28T20:30Z,Maryland,Penn State,False,points,53.72,50.5,49.5,3.22,over,strong,48.5,,,,
-2026-11-22T20:45Z,401858539,2026,2,13,2026-11-28T20:30Z,Maryland,Penn State,False,anchored,51.14,50.5,49.5,0.64,over,small,48.5,,,,
-2026-11-22T20:45Z,401862839,2026,2,13,2026-11-28T20:30Z,South Florida,Tulane,False,points,41.59,42.5,45.5,0.91,under,small,44.5,,,,
-2026-11-22T20:45Z,401862839,2026,2,13,2026-11-28T20:30Z,South Florida,Tulane,False,anchored,42.32,42.5,45.5,0.18,under,small,44.5,,,,
-2026-11-22T20:45Z,401864550,2026,2,13,2026-11-28T20:30Z,Northern Illinois,UTEP,False,points,55.38,48.5,49.5,6.88,over,strong,50.5,,,,
-2026-11-22T20:45Z,401864550,2026,2,13,2026-11-28T20:30Z,Northern Illinois,UTEP,False,anchored,49.88,48.5,49.5,1.38,over,small,50.5,,,,
-2026-11-22T20:45Z,401866475,2026,2,13,2026-11-28T20:30Z,Bowling Green,Massachusetts,False,points,42.47,43.5,43.5,1.03,under,small,41.5,,,,
-2026-11-22T20:45Z,401866475,2026,2,13,2026-11-28T20:30Z,Bowling Green,Massachusetts,False,anchored,43.29,43.5,43.5,0.21,under,small,41.5,,,,
-2026-11-22T20:45Z,401871062,2026,2,13,2026-11-28T20:30Z,Delaware,Jacksonville State,False,points,56.81,57.5,57.5,0.69,under,small,58.5,,,,
-2026-11-22T20:45Z,401871062,2026,2,13,2026-11-28T20:30Z,Delaware,Jacksonville State,False,anchored,57.36,57.5,57.5,0.14,under,small,58.5,,,,
-2026-11-22T20:45Z,401862843,2026,2,13,2026-11-28T21:00Z,North Texas,UAB,False,points,59.19,48.5,48.5,10.69,over,strong,44.5,,,,
-2026-11-22T20:45Z,401862843,2026,2,13,2026-11-28T21:00Z,North Texas,UAB,False,anchored,50.64,48.5,48.5,2.14,over,lean,44.5,,,,
-2026-11-22T20:45Z,401858542,2026,2,13,2026-11-28T21:15Z,Rutgers,Michigan State,False,points,51.77,48.5,48.5,3.27,over,strong,45.5,,,,
-2026-11-22T20:45Z,401858542,2026,2,13,2026-11-28T21:15Z,Rutgers,Michigan State,False,anchored,49.15,48.5,48.5,0.65,over,small,45.5,,,,
-2026-11-22T20:45Z,401860926,2026,2,13,2026-11-28T23:00Z,Colorado State,Boise State,False,points,83.78,75.5,75.5,8.28,over,strong,76.5,,,,
-2026-11-22T20:45Z,401860926,2026,2,13,2026-11-28T23:00Z,Colorado State,Boise State,False,anchored,77.16,75.5,75.5,1.66,over,lean,76.5,,,,
-2026-11-22T20:45Z,401856877,2026,2,13,2026-11-28T23:15Z,Oklahoma State,Kansas,False,points,66.06,66.5,67.5,0.44,under,small,65.5,,,,
-2026-11-22T20:45Z,401856877,2026,2,13,2026-11-28T23:15Z,Oklahoma State,Kansas,False,anchored,66.41,66.5,67.5,0.09,under,small,65.5,,,,
-2026-11-22T20:45Z,401860929,2026,2,13,2026-11-28T23:30Z,Washington State,San Diego State,False,points,48.45,45.5,46.5,2.95,over,lean,46.5,,,,
-2026-11-22T20:45Z,401860929,2026,2,13,2026-11-28T23:30Z,Washington State,San Diego State,False,anchored,46.09,45.5,46.5,0.59,over,small,46.5,,,,
-2026-11-22T20:45Z,401858538,2026,2,13,2026-11-29T00:00Z,Indiana,Purdue,False,points,51.75,52.5,52.5,0.75,under,small,52.5,,,,
-2026-11-22T20:45Z,401858538,2026,2,13,2026-11-29T00:00Z,Indiana,Purdue,False,anchored,52.35,52.5,52.5,0.15,under,small,52.5,,,,
-2026-11-22T20:45Z,401858315,2026,2,13,2026-11-29T00:30Z,California,Pittsburgh,False,points,49.04,47.5,47.5,1.54,over,lean,47.5,,,,
-2026-11-22T20:45Z,401858315,2026,2,13,2026-11-29T00:30Z,California,Pittsburgh,False,anchored,47.81,47.5,47.5,0.31,over,small,47.5,,,,
-2026-11-22T20:45Z,401856873,2026,2,13,2026-11-29T02:00Z,Arizona,Arizona State,False,points,56.61,54.5,52.5,2.11,over,lean,53.5,,,,
-2026-11-22T20:45Z,401856873,2026,2,13,2026-11-29T02:00Z,Arizona,Arizona State,False,anchored,54.92,54.5,52.5,0.42,over,small,53.5,,,,
-2026-11-22T20:45Z,401864548,2026,2,13,2026-11-29T02:00Z,UNLV,Nevada,False,points,42.58,43.5,45.5,0.92,under,small,44.5,,,,
-2026-11-22T20:45Z,401864548,2026,2,13,2026-11-29T02:00Z,UNLV,Nevada,False,anchored,43.32,43.5,45.5,0.18,under,small,44.5,,,,
-2026-11-22T20:45Z,401856874,2026,2,13,2026-11-29T02:30Z,Houston,Baylor,False,points,48.38,55.5,54.5,7.12,under,strong,56.5,,,,
-2026-11-22T20:45Z,401856874,2026,2,13,2026-11-29T02:30Z,Houston,Baylor,False,anchored,54.08,55.5,54.5,1.42,under,small,56.5,,,,
-2026-11-22T20:45Z,401860928,2026,2,13,2026-11-29T02:30Z,Utah State,Texas State,False,points,48.28,52.5,53.5,4.22,under,strong,52.5,,,,
-2026-11-22T20:45Z,401860928,2026,2,13,2026-11-29T02:30Z,Utah State,Texas State,False,anchored,51.66,52.5,53.5,0.84,under,small,52.5,,,,
-2026-11-22T20:45Z,401860927,2026,2,13,2026-11-29T03:00Z,Fresno State,Oregon State,False,points,60.5,56.5,56.5,4.0,over,strong,58.5,,,,
-2026-11-22T20:45Z,401860927,2026,2,13,2026-11-29T03:00Z,Fresno State,Oregon State,False,anchored,57.3,56.5,56.5,0.8,over,small,58.5,,,,
-2026-11-22T20:45Z,401864547,2026,2,13,2026-11-29T04:00Z,Hawai'i,Sacramento State,False,points,40.59,38.5,44.5,2.09,over,lean,39.5,,,,
-2026-11-22T20:45Z,401864547,2026,2,13,2026-11-29T04:00Z,Hawai'i,Sacramento State,False,anchored,38.92,38.5,44.5,0.42,over,small,39.5,,,,
-2026-11-23T07:21Z,401869542,2026,2,14,2026-12-05T01:00Z,Boise State,San Diego State,False,points,60.64,57.5,57.5,3.14,over,strong,58.5,,,,
-2026-11-23T07:21Z,401869542,2026,2,14,2026-12-05T01:00Z,Boise State,San Diego State,False,anchored,58.13,57.5,57.5,0.63,over,small,58.5,,,,
-2026-11-23T07:21Z,401858318,2026,2,14,2026-12-05T17:00Z,Miami,Wake Forest,True,points,65.91,56.5,56.5,9.41,over,strong,57.5,,,,
-2026-11-23T07:21Z,401858318,2026,2,14,2026-12-05T17:00Z,Miami,Wake Forest,True,anchored,58.38,56.5,56.5,1.88,over,lean,57.5,,,,
-2026-11-27T08:44Z,401869533,2026,2,14,2026-12-05T01:00Z,Utah,Texas Tech,True,points,63.22,56.5,56.5,6.72,over,strong,59.5,,,,
-2026-11-27T08:44Z,401869533,2026,2,14,2026-12-05T01:00Z,Utah,Texas Tech,True,anchored,57.84,56.5,56.5,1.34,over,small,59.5,,,,
-2026-11-28T02:45Z,401869536,2026,2,14,2026-12-05T17:00Z,Buffalo,Toledo,True,points,51.49,49.5,49.5,1.99,over,lean,49.5,,,,
-2026-11-28T02:45Z,401869536,2026,2,14,2026-12-05T17:00Z,Buffalo,Toledo,True,anchored,49.9,49.5,49.5,0.4,over,small,49.5,,,,
+logged_at,id,season,seasontype,week,kickoff,home,away,neutral,source,proj,total_logged,open_total,edge,side,tier,close_total,final_total,result_logged,result_close,clv,model_version,price_logged,edge_at_open,best_line,best_price,best_books,best_age_min,result_at_open,clv_from_open,result_best
+2026-10-29T23:15Z,401862812,2026,2,9,2026-10-29T23:30Z,North Texas,Florida Atlantic,False,points,82.81,77.5,69.5,5.31,over,strong,77.5,89.0,W,W,0.0,2026-10-29a,,13.31,,,,,W,8.0,
+2026-10-29T23:15Z,401862812,2026,2,9,2026-10-29T23:30Z,North Texas,Florida Atlantic,False,anchored,74.09,77.5,69.5,3.41,under,strong,77.5,89.0,L,L,-0.0,2026-10-29a,,-4.59,,,,,L,-8.0,
+2026-10-29T23:15Z,401869963,2026,2,9,2026-10-29T23:30Z,James Madison,Troy,False,points,56.9,52.5,52.5,4.4,over,strong,52.5,45.0,L,L,0.0,2026-10-29a,,4.4,,,,,L,0.0,
+2026-10-29T23:15Z,401869963,2026,2,9,2026-10-29T23:30Z,James Madison,Troy,False,anchored,53.71,52.5,52.5,1.21,over,small,52.5,45.0,L,L,0.0,2026-10-29a,,1.21,,,,,L,0.0,
+2026-10-29T23:15Z,401862813,2026,2,9,2026-10-30T23:00Z,Charlotte,Tulane,False,points,45.79,47.5,45.5,1.71,under,lean,47.5,69.0,L,L,-0.0,2026-10-29a,,-0.29,,,,,L,-2.0,
+2026-10-29T23:15Z,401862813,2026,2,9,2026-10-30T23:00Z,Charlotte,Tulane,False,anchored,49.1,47.5,45.5,1.6,over,lean,47.5,69.0,W,W,0.0,2026-10-29a,,3.6,,,,,W,2.0,
+2026-10-29T23:15Z,401856844,2026,2,9,2026-10-30T23:30Z,UCF,Baylor,False,points,49.69,48.5,49.5,1.19,over,small,49.5,50.0,W,W,1.0,2026-10-29a,,0.19,,,,,W,0.0,
+2026-10-29T23:15Z,401856844,2026,2,9,2026-10-30T23:30Z,UCF,Baylor,False,anchored,50.17,48.5,49.5,1.67,over,lean,49.5,50.0,W,W,1.0,2026-10-29a,,0.67,,,,,W,0.0,
+2026-10-29T23:15Z,401866451,2026,2,9,2026-10-31T02:30Z,Sacramento State,Kent State,False,points,44.06,46.5,45.5,2.44,under,lean,46.5,41.0,W,W,-0.0,2026-10-29a,,1.44,,,,,W,-1.0,
+2026-10-29T23:15Z,401866451,2026,2,9,2026-10-31T02:30Z,Sacramento State,Kent State,False,anchored,48.23,46.5,45.5,1.73,over,lean,46.5,41.0,L,L,0.0,2026-10-29a,,2.73,,,,,L,1.0,
+2026-10-29T23:15Z,401859185,2026,2,9,2026-10-31T16:00Z,Navy,Notre Dame,True,points,56.78,56.5,53.5,0.28,over,small,56.5,48.0,L,L,0.0,2026-10-29a,,3.28,,,,,L,3.0,
+2026-10-29T23:15Z,401859185,2026,2,9,2026-10-31T16:00Z,Navy,Notre Dame,True,anchored,56.59,56.5,53.5,0.09,over,small,56.5,48.0,L,L,0.0,2026-10-29a,,3.09,,,,,L,3.0,
+2026-10-29T23:15Z,401856842,2026,2,9,2026-10-31T16:00Z,Texas Tech,Arizona,False,points,52.09,54.5,52.5,2.41,under,lean,54.5,60.0,L,L,-0.0,2026-10-29a,,0.41,,,,,L,-2.0,
+2026-10-29T23:15Z,401856842,2026,2,9,2026-10-31T16:00Z,Texas Tech,Arizona,False,anchored,54.72,54.5,52.5,0.22,over,small,54.5,60.0,W,W,0.0,2026-10-29a,,2.22,,,,,W,2.0,
+2026-10-29T23:15Z,401858278,2026,2,9,2026-10-31T16:00Z,Syracuse,SMU,False,points,59.09,57.5,55.5,1.59,over,lean,58.5,57.0,L,L,1.0,2026-10-29a,,3.59,,,,,W,3.0,
+2026-10-29T23:15Z,401858278,2026,2,9,2026-10-31T16:00Z,Syracuse,SMU,False,anchored,57.52,57.5,55.5,0.02,over,small,58.5,57.0,L,L,1.0,2026-10-29a,,2.02,,,,,W,3.0,
+2026-10-29T23:15Z,401858502,2026,2,9,2026-10-31T16:00Z,Iowa,Wisconsin,False,points,37.58,36.5,39.5,1.08,over,small,36.5,30.0,L,L,0.0,2026-10-29a,,-1.92,,,,,L,-3.0,
+2026-10-29T23:15Z,401858502,2026,2,9,2026-10-31T16:00Z,Iowa,Wisconsin,False,anchored,40.42,36.5,39.5,3.92,over,strong,36.5,30.0,L,L,0.0,2026-10-29a,,0.92,,,,,L,-3.0,
+2026-10-29T23:15Z,401858277,2026,2,9,2026-10-31T16:00Z,NC State,California,False,points,60.69,56.5,56.5,4.19,over,strong,56.5,41.0,L,L,0.0,2026-10-29a,,4.19,,,,,L,0.0,
+2026-10-29T23:15Z,401858277,2026,2,9,2026-10-31T16:00Z,NC State,California,False,anchored,56.94,56.5,56.5,0.44,over,small,56.5,41.0,L,L,0.0,2026-10-29a,,0.44,,,,,L,0.0,
+2026-10-29T23:15Z,401858279,2026,2,9,2026-10-31T16:00Z,Duke,Boston College,False,points,41.59,48.5,47.5,6.91,under,strong,48.5,49.0,L,L,-0.0,2026-10-29a,,5.91,,,,,L,-1.0,
+2026-10-29T23:15Z,401858279,2026,2,9,2026-10-31T16:00Z,Duke,Boston College,False,anchored,49.45,48.5,47.5,0.95,over,small,48.5,49.0,W,W,0.0,2026-10-29a,,1.95,,,,,W,1.0,
+2026-10-29T23:15Z,401858503,2026,2,9,2026-10-31T16:00Z,Maryland,Illinois,False,points,60.05,54.5,52.5,5.55,over,strong,53.5,37.0,L,L,-1.0,2026-10-29a,,7.55,,,,,L,1.0,
+2026-10-29T23:15Z,401858503,2026,2,9,2026-10-31T16:00Z,Maryland,Illinois,False,anchored,55.44,54.5,52.5,0.94,over,small,53.5,37.0,L,L,-1.0,2026-10-29a,,2.94,,,,,L,1.0,
+2026-10-29T23:15Z,401862816,2026,2,9,2026-10-31T16:00Z,South Florida,UAB,False,points,40.27,42.5,46.5,2.23,under,lean,41.5,40.0,W,W,1.0,2026-10-29a,,6.23,,,,,W,5.0,
+2026-10-29T23:15Z,401862816,2026,2,9,2026-10-31T16:00Z,South Florida,UAB,False,anchored,45.0,42.5,46.5,2.5,over,lean,41.5,40.0,L,L,-1.0,2026-10-29a,,-1.5,,,,,L,-5.0,
+2026-10-29T23:15Z,401866452,2026,2,9,2026-10-31T16:00Z,Western Michigan,Bowling Green,False,points,46.61,44.5,43.5,2.11,over,lean,44.5,33.0,L,L,0.0,2026-10-29a,,3.11,,,,,L,1.0,
+2026-10-29T23:15Z,401866452,2026,2,9,2026-10-31T16:00Z,Western Michigan,Bowling Green,False,anchored,47.01,44.5,43.5,2.51,over,lean,44.5,33.0,L,L,0.0,2026-10-29a,,3.51,,,,,L,1.0,
+2026-10-29T23:15Z,401858507,2026,2,9,2026-10-31T16:30Z,Rutgers,Michigan,False,points,51.33,45.5,47.5,5.83,over,strong,46.5,49.0,W,W,1.0,2026-10-29a,,3.83,,,,,W,-1.0,
+2026-10-29T23:15Z,401858507,2026,2,9,2026-10-31T16:30Z,Rutgers,Michigan,False,anchored,48.16,45.5,47.5,2.66,over,lean,46.5,49.0,W,W,1.0,2026-10-29a,,0.66,,,,,W,-1.0,
+2026-10-29T23:15Z,401856735,2026,2,9,2026-10-31T16:45Z,Ole Miss,Auburn,False,points,53.95,57.5,53.5,3.55,under,strong,58.5,60.0,L,L,-1.0,2026-10-29a,,-0.45,,,,,L,-5.0,
+2026-10-29T23:15Z,401856735,2026,2,9,2026-10-31T16:45Z,Ole Miss,Auburn,False,anchored,57.06,57.5,53.5,0.44,under,small,58.5,60.0,L,L,-1.0,2026-10-29a,,-3.56,,,,,L,-5.0,
+2026-10-29T23:15Z,401871096,2026,2,9,2026-10-31T17:00Z,Old Dominion,Marshall,False,points,39.58,44.5,46.5,4.92,under,strong,46.5,59.0,L,L,-2.0,2026-10-29a,,6.92,,,,,L,-0.0,
+2026-10-29T23:15Z,401871096,2026,2,9,2026-10-31T17:00Z,Old Dominion,Marshall,False,anchored,46.38,44.5,46.5,1.88,over,lean,46.5,59.0,W,W,2.0,2026-10-29a,,-0.12,,,,,W,0.0,
+2026-10-29T23:15Z,401856846,2026,2,9,2026-10-31T18:00Z,Colorado,Kansas State,False,points,49.82,46.5,48.5,3.32,over,strong,46.5,51.0,W,W,0.0,2026-10-29a,,1.32,,,,,W,-2.0,
+2026-10-29T23:15Z,401856846,2026,2,9,2026-10-31T18:00Z,Colorado,Kansas State,False,anchored,48.74,46.5,48.5,2.24,over,lean,46.5,51.0,W,W,0.0,2026-10-29a,,0.24,,,,,W,-2.0,
+2026-10-29T23:15Z,401869944,2026,2,9,2026-10-31T18:00Z,Georgia State,Coastal Carolina,False,points,58.03,55.5,57.5,2.53,over,lean,55.5,51.0,L,L,0.0,2026-10-29a,,0.53,,,,,L,-2.0,
+2026-10-29T23:15Z,401869944,2026,2,9,2026-10-31T18:00Z,Georgia State,Coastal Carolina,False,anchored,55.98,55.5,57.5,0.48,over,small,55.5,51.0,L,L,0.0,2026-10-29a,,-1.52,,,,,L,-2.0,
+2026-10-29T23:15Z,401861966,2026,2,9,2026-10-31T19:00Z,Air Force,UConn,False,points,56.04,51.5,56.5,4.54,over,strong,53.5,61.0,W,W,2.0,2026-10-29a,,-0.46,,,,,W,-3.0,
+2026-10-29T23:15Z,401861966,2026,2,9,2026-10-31T19:00Z,Air Force,UConn,False,anchored,52.91,51.5,56.5,1.41,over,small,53.5,61.0,W,W,2.0,2026-10-29a,,-3.59,,,,,W,-3.0,
+2026-10-29T23:15Z,401862815,2026,2,9,2026-10-31T19:00Z,East Carolina,Temple,False,points,51.1,49.5,49.5,1.6,over,lean,51.5,26.0,L,L,2.0,2026-10-29a,,1.6,,,,,L,2.0,
+2026-10-29T23:15Z,401862815,2026,2,9,2026-10-31T19:00Z,East Carolina,Temple,False,anchored,51.02,49.5,49.5,1.52,over,lean,51.5,26.0,L,L,2.0,2026-10-29a,,1.52,,,,,L,2.0,
+2026-10-29T23:15Z,401871097,2026,2,9,2026-10-31T19:00Z,South Alabama,Louisiana Tech,False,points,65.81,58.5,56.5,7.31,over,strong,57.5,55.0,L,L,-1.0,2026-10-29a,,9.31,,,,,L,1.0,
+2026-10-29T23:15Z,401871097,2026,2,9,2026-10-31T19:00Z,South Alabama,Louisiana Tech,False,anchored,58.84,58.5,56.5,0.34,over,small,57.5,55.0,L,L,-1.0,2026-10-29a,,2.34,,,,,L,1.0,
+2026-10-29T23:15Z,401858283,2026,2,9,2026-10-31T19:15Z,Louisville,Stanford,False,points,60.84,60.5,61.5,0.34,over,small,59.5,76.0,W,W,-1.0,2026-10-29a,,-0.66,,,,,W,-2.0,
+2026-10-29T23:15Z,401858283,2026,2,9,2026-10-31T19:15Z,Louisville,Stanford,False,anchored,59.84,60.5,61.5,0.66,under,small,59.5,76.0,L,L,1.0,2026-10-29a,,1.66,,,,,L,2.0,
+2026-10-29T23:15Z,401856734,2026,2,9,2026-10-31T19:30Z,Georgia,Florida,True,points,68.59,56.5,53.5,12.09,over,strong,56.5,35.0,L,L,0.0,2026-10-29a,,15.09,,,,,L,3.0,
+2026-10-29T23:15Z,401856734,2026,2,9,2026-10-31T19:30Z,Georgia,Florida,True,anchored,57.65,56.5,53.5,1.15,over,small,56.5,35.0,L,L,0.0,2026-10-29a,,4.15,,,,,L,3.0,
+2026-10-29T23:15Z,401858501,2026,2,9,2026-10-31T19:30Z,Indiana,Minnesota,False,points,40.2,41.5,45.5,1.3,under,small,40.5,39.0,W,W,1.0,2026-10-29a,,5.3,,,,,W,5.0,
+2026-10-29T23:15Z,401858501,2026,2,9,2026-10-31T19:30Z,Indiana,Minnesota,False,anchored,44.27,41.5,45.5,2.77,over,lean,40.5,39.0,L,L,-1.0,2026-10-29a,,-1.23,,,,,L,-5.0,
+2026-10-29T23:15Z,401856843,2026,2,9,2026-10-31T19:30Z,BYU,Arizona State,False,points,57.62,48.5,51.5,9.12,over,strong,47.5,47.0,L,L,-1.0,2026-10-29a,,6.12,,,,,L,-4.0,
+2026-10-29T23:15Z,401856843,2026,2,9,2026-10-31T19:30Z,BYU,Arizona State,False,anchored,50.89,48.5,51.5,2.39,over,lean,47.5,47.0,L,L,-1.0,2026-10-29a,,-0.61,,,,,L,-4.0,
+2026-10-29T23:15Z,401858505,2026,2,9,2026-10-31T19:30Z,Oregon,Northwestern,False,points,50.55,47.5,50.5,3.05,over,strong,47.5,60.0,W,W,0.0,2026-10-29a,,0.05,,,,,W,-3.0,
+2026-10-29T23:15Z,401858505,2026,2,9,2026-10-31T19:30Z,Oregon,Northwestern,False,anchored,49.53,47.5,50.5,2.03,over,lean,47.5,60.0,W,W,0.0,2026-10-29a,,-0.97,,,,,W,-3.0,
+2026-10-29T23:15Z,401856845,2026,2,9,2026-10-31T19:30Z,TCU,Kansas,False,points,40.66,45.5,48.5,4.84,under,strong,45.5,38.0,W,W,-0.0,2026-10-29a,,7.84,,,,,W,3.0,
+2026-10-29T23:15Z,401856845,2026,2,9,2026-10-31T19:30Z,TCU,Kansas,False,anchored,47.2,45.5,48.5,1.7,over,lean,45.5,38.0,L,L,0.0,2026-10-29a,,-1.3,,,,,L,-3.0,
+2026-10-29T23:15Z,401860910,2026,2,9,2026-10-31T19:30Z,Utah State,Colorado State,False,points,61.92,63.5,64.5,1.58,under,lean,60.5,45.0,W,W,3.0,2026-10-29a,,2.58,,,,,W,4.0,
+2026-10-29T23:15Z,401860910,2026,2,9,2026-10-31T19:30Z,Utah State,Colorado State,False,anchored,62.1,63.5,64.5,1.4,under,small,60.5,45.0,W,W,3.0,2026-10-29a,,2.4,,,,,W,4.0,
+2026-10-29T23:15Z,401864531,2026,2,9,2026-10-31T19:30Z,North Dakota State,UTEP,False,points,46.54,42.5,49.5,4.04,over,strong,44.5,38.0,L,L,2.0,2026-10-29a,,-2.96,,,,,L,-5.0,
+2026-10-29T23:15Z,401864531,2026,2,9,2026-10-31T19:30Z,North Dakota State,UTEP,False,anchored,45.56,42.5,49.5,3.06,over,strong,44.5,38.0,L,L,2.0,2026-10-29a,,-3.94,,,,,L,-5.0,
+2026-10-29T23:15Z,401871059,2026,2,9,2026-10-31T19:30Z,Liberty,Florida International,False,points,33.27,45.5,44.5,12.23,under,strong,45.5,59.0,L,L,-0.0,2026-10-29a,,11.23,,,,,L,-1.0,
+2026-10-29T23:15Z,401871059,2026,2,9,2026-10-31T19:30Z,Liberty,Florida International,False,anchored,46.53,45.5,44.5,1.03,over,small,45.5,59.0,W,W,0.0,2026-10-29a,,2.03,,,,,W,1.0,
+2026-10-29T23:15Z,401871095,2026,2,9,2026-10-31T19:30Z,UL Monroe,Southern Miss,False,points,58.3,55.5,52.5,2.8,over,lean,54.5,56.0,W,W,-1.0,2026-10-29a,,5.8,,,,,W,2.0,
+2026-10-29T23:15Z,401871095,2026,2,9,2026-10-31T19:30Z,UL Monroe,Southern Miss,False,anchored,56.0,55.5,52.5,0.5,over,small,54.5,56.0,W,W,-1.0,2026-10-29a,,3.5,,,,,W,2.0,
+2026-10-29T23:15Z,401856848,2026,2,9,2026-10-31T19:45Z,Cincinnati,Utah,False,points,59.79,56.5,56.5,3.29,over,strong,56.5,74.0,W,W,0.0,2026-10-29a,,3.29,,,,,W,0.0,
+2026-10-29T23:15Z,401856848,2026,2,9,2026-10-31T19:45Z,Cincinnati,Utah,False,anchored,56.86,56.5,56.5,0.36,over,small,56.5,74.0,W,W,0.0,2026-10-29a,,0.36,,,,,W,0.0,
+2026-10-29T23:15Z,401858284,2026,2,9,2026-10-31T19:45Z,Wake Forest,Virginia,False,points,44.84,49.5,49.5,4.66,under,strong,47.5,58.0,L,L,2.0,2026-10-29a,,4.66,,,,,L,2.0,
+2026-10-29T23:15Z,401858284,2026,2,9,2026-10-31T19:45Z,Wake Forest,Virginia,False,anchored,50.46,49.5,49.5,0.96,over,small,47.5,58.0,W,W,-2.0,2026-10-29a,,0.96,,,,,W,-2.0,
+2026-10-29T23:15Z,401864529,2026,2,9,2026-10-31T20:00Z,San José State,New Mexico,False,points,45.62,42.5,42.5,3.12,over,strong,42.5,37.0,L,L,0.0,2026-10-29a,,3.12,,,,,L,0.0,
+2026-10-29T23:15Z,401864529,2026,2,9,2026-10-31T20:00Z,San José State,New Mexico,False,anchored,45.48,42.5,42.5,2.98,over,lean,42.5,37.0,L,L,0.0,2026-10-29a,,2.98,,,,,L,0.0,
+2026-10-29T23:15Z,401858508,2026,2,9,2026-10-31T20:15Z,UCLA,Nevada,False,points,47.29,44.5,48.5,2.79,over,lean,42.5,27.0,L,L,-2.0,2026-10-29a,,-1.21,,,,,L,-6.0,
+2026-10-29T23:15Z,401858508,2026,2,9,2026-10-31T20:15Z,UCLA,Nevada,False,anchored,47.07,44.5,48.5,2.57,over,lean,42.5,27.0,L,L,-2.0,2026-10-29a,,-1.43,,,,,L,-6.0,
+2026-10-29T23:15Z,401856736,2026,2,9,2026-10-31T20:15Z,Oklahoma,South Carolina,False,points,47.05,44.5,43.5,2.55,over,lean,44.5,67.0,W,W,0.0,2026-10-29a,,3.55,,,,,W,1.0,
+2026-10-29T23:15Z,401856736,2026,2,9,2026-10-31T20:15Z,Oklahoma,South Carolina,False,anchored,47.05,44.5,43.5,2.55,over,lean,44.5,67.0,W,W,0.0,2026-10-29a,,3.55,,,,,W,1.0,
+2026-10-29T23:15Z,401858506,2026,2,9,2026-10-31T20:15Z,Penn State,Purdue,False,points,59.2,54.5,52.5,4.7,over,strong,55.5,48.0,L,L,1.0,2026-10-29a,,6.7,,,,,L,3.0,
+2026-10-29T23:15Z,401858506,2026,2,9,2026-10-31T20:15Z,Penn State,Purdue,False,anchored,55.36,54.5,52.5,0.86,over,small,55.5,48.0,L,L,1.0,2026-10-29a,,2.86,,,,,L,3.0,
+2026-10-29T23:15Z,401869846,2026,2,9,2026-10-31T22:30Z,Georgia Southern,App State,False,points,49.67,56.5,54.5,6.83,under,strong,55.5,22.0,W,W,1.0,2026-10-29a,,4.83,,,,,W,-1.0,
+2026-10-29T23:15Z,401869846,2026,2,9,2026-10-31T22:30Z,Georgia Southern,App State,False,anchored,55.95,56.5,54.5,0.55,under,small,55.5,22.0,W,W,1.0,2026-10-29a,,-1.45,,,,,W,-1.0,
+2026-10-29T23:15Z,401856847,2026,2,9,2026-10-31T23:00Z,Iowa State,Oklahoma State,False,points,56.83,57.5,56.5,0.67,under,small,58.5,100.0,L,L,-1.0,2026-10-29a,,-0.33,,,,,L,-2.0,
+2026-10-29T23:15Z,401856847,2026,2,9,2026-10-31T23:00Z,Iowa State,Oklahoma State,False,anchored,57.31,57.5,56.5,0.19,under,small,58.5,100.0,L,L,-1.0,2026-10-29a,,-0.81,,,,,L,-2.0,
+2026-10-29T23:15Z,401858280,2026,2,9,2026-10-31T23:00Z,Florida State,Clemson,False,points,46.08,49.5,51.5,3.42,under,strong,50.5,60.0,L,L,-1.0,2026-10-29a,,5.42,,,,,L,1.0,
+2026-10-29T23:15Z,401858280,2026,2,9,2026-10-31T23:00Z,Florida State,Clemson,False,anchored,50.57,49.5,51.5,1.07,over,small,50.5,60.0,W,W,1.0,2026-10-29a,,-0.93,,,,,W,-1.0,
+2026-10-29T23:15Z,401860909,2026,2,9,2026-10-31T23:00Z,San Diego State,Washington State,False,points,50.94,48.5,48.5,2.44,over,lean,47.5,46.0,L,L,-1.0,2026-10-29a,,2.44,,,,,L,-1.0,
+2026-10-29T23:15Z,401860909,2026,2,9,2026-10-31T23:00Z,San Diego State,Washington State,False,anchored,50.29,48.5,48.5,1.79,over,lean,47.5,46.0,L,L,-1.0,2026-10-29a,,1.79,,,,,L,-1.0,
+2026-10-29T23:15Z,401858282,2026,2,9,2026-10-31T23:30Z,North Carolina,Miami,False,points,59.21,52.5,50.5,6.71,over,strong,52.5,73.0,W,W,0.0,2026-10-29a,,8.71,,,,,W,2.0,
+2026-10-29T23:15Z,401858282,2026,2,9,2026-10-31T23:30Z,North Carolina,Miami,False,anchored,53.92,52.5,50.5,1.42,over,small,52.5,73.0,W,W,0.0,2026-10-29a,,3.42,,,,,W,2.0,
+2026-10-29T23:15Z,401858509,2026,2,9,2026-10-31T23:30Z,USC,Ohio State,False,points,59.83,51.5,55.5,8.33,over,strong,50.5,48.0,L,L,-1.0,2026-10-29a,,4.33,,,,,L,-5.0,
+2026-10-29T23:15Z,401858509,2026,2,9,2026-10-31T23:30Z,USC,Ohio State,False,anchored,53.25,51.5,55.5,1.75,over,lean,50.5,48.0,L,L,-1.0,2026-10-29a,,-2.25,,,,,L,-5.0,
+2026-10-29T23:15Z,401856737,2026,2,9,2026-10-31T23:30Z,Texas,Mississippi State,False,points,53.57,50.5,52.5,3.07,over,strong,49.5,34.0,L,L,-1.0,2026-10-29a,,1.07,,,,,L,-3.0,
+2026-10-29T23:15Z,401856737,2026,2,9,2026-10-31T23:30Z,Texas,Mississippi State,False,anchored,51.97,50.5,52.5,1.47,over,small,49.5,34.0,L,L,-1.0,2026-10-29a,,-0.53,,,,,L,-3.0,
+2026-10-29T23:15Z,401858281,2026,2,9,2026-10-31T23:30Z,Pittsburgh,Georgia Tech,False,points,55.66,54.5,52.5,1.16,over,small,54.5,45.0,L,L,0.0,2026-10-29a,,3.16,,,,,L,2.0,
+2026-10-29T23:15Z,401858281,2026,2,9,2026-10-31T23:30Z,Pittsburgh,Georgia Tech,False,anchored,55.04,54.5,52.5,0.54,over,small,54.5,45.0,L,L,0.0,2026-10-29a,,2.54,,,,,L,2.0,
+2026-10-29T23:15Z,401856733,2026,2,9,2026-10-31T23:45Z,Arkansas,Missouri,False,points,45.52,49.5,48.5,3.98,under,strong,48.5,44.0,W,W,1.0,2026-10-29a,,2.98,,,,,W,-0.0,
+2026-10-29T23:15Z,401856733,2026,2,9,2026-10-31T23:45Z,Arkansas,Missouri,False,anchored,50.52,49.5,48.5,1.02,over,small,48.5,44.0,L,L,-1.0,2026-10-29a,,2.02,,,,,L,0.0,
+2026-10-29T23:15Z,401858504,2026,2,9,2026-11-01T00:00Z,Nebraska,Washington,False,points,51.83,50.5,49.5,1.33,over,small,49.5,27.0,L,L,-1.0,2026-10-29a,,2.33,,,,,L,0.0,
+2026-10-29T23:15Z,401858504,2026,2,9,2026-11-01T00:00Z,Nebraska,Washington,False,anchored,51.81,50.5,49.5,1.31,over,small,49.5,27.0,L,L,-1.0,2026-10-29a,,2.31,,,,,L,0.0,
+2026-10-29T23:15Z,401862814,2026,2,9,2026-11-01T00:00Z,Memphis,Army,False,points,62.89,60.5,56.5,2.39,over,lean,59.5,71.0,W,W,-1.0,2026-10-29a,,6.39,,,,,W,3.0,
+2026-10-29T23:15Z,401862814,2026,2,9,2026-11-01T00:00Z,Memphis,Army,False,anchored,60.02,60.5,56.5,0.48,under,small,59.5,71.0,L,L,1.0,2026-10-29a,,-3.52,,,,,L,-3.0,
+2026-10-29T23:15Z,401860908,2026,2,9,2026-11-01T02:00Z,Boise State,Texas State,False,points,63.58,63.5,65.5,0.08,over,small,63.5,91.0,W,W,0.0,2026-10-29a,,-1.92,,,,,W,-2.0,
+2026-10-29T23:15Z,401860908,2026,2,9,2026-11-01T02:00Z,Boise State,Texas State,False,anchored,62.25,63.5,65.5,1.25,under,small,63.5,91.0,L,L,-0.0,2026-10-29a,,3.25,,,,,L,2.0,
+2026-10-29T23:15Z,401864530,2026,2,9,2026-11-01T02:30Z,UNLV,Northern Illinois,False,points,49.66,54.5,52.5,4.84,under,strong,55.5,55.0,L,W,-1.0,2026-10-29a,,2.84,,,,,L,-3.0,
+2026-10-29T23:15Z,401864530,2026,2,9,2026-11-01T02:30Z,UNLV,Northern Illinois,False,anchored,54.5,54.5,52.5,0.0,over,small,55.5,55.0,W,L,1.0,2026-10-29a,,2.0,,,,,W,3.0,
+2026-10-29T23:15Z,401860924,2026,2,9,2026-11-01T03:00Z,Fresno State,Oregon State,False,points,56.81,58.5,56.5,1.69,under,lean,57.5,60.0,L,L,1.0,2026-10-29a,,-0.31,,,,,L,-1.0,
+2026-10-29T23:15Z,401860924,2026,2,9,2026-11-01T03:00Z,Fresno State,Oregon State,False,anchored,58.03,58.5,56.5,0.47,under,small,57.5,60.0,L,L,1.0,2026-10-29a,,-1.53,,,,,L,-1.0,
+2026-10-29T23:15Z,401858288,2026,2,10,2026-11-07T00:00Z,SMU,Virginia Tech,False,points,59.2,57.5,57.5,1.7,over,lean,56.5,79.0,W,W,-1.0,2026-10-29a,,1.7,,,,,W,-1.0,
+2026-10-29T23:15Z,401858288,2026,2,10,2026-11-07T00:00Z,SMU,Virginia Tech,False,anchored,57.53,57.5,57.5,0.03,over,small,56.5,79.0,W,W,-1.0,2026-10-29a,,0.03,,,,,W,-1.0,
+2026-10-29T23:15Z,401858512,2026,2,10,2026-11-07T05:00Z,Minnesota,UCLA,False,points,45.08,42.5,42.5,2.58,over,lean,37.5,54.0,W,W,-5.0,2026-10-29a,,2.58,,,,,W,-5.0,
+2026-10-29T23:15Z,401858512,2026,2,10,2026-11-07T05:00Z,Minnesota,UCLA,False,anchored,45.43,42.5,42.5,2.93,over,lean,37.5,54.0,W,W,-5.0,2026-10-29a,,2.93,,,,,W,-5.0,
+2026-10-29T23:15Z,401858513,2026,2,10,2026-11-07T05:00Z,Northwestern,Iowa,False,points,44.72,42.5,42.5,2.22,over,lean,42.5,34.0,L,L,0.0,2026-10-29a,,2.22,,,,,L,0.0,
+2026-10-29T23:15Z,401858513,2026,2,10,2026-11-07T05:00Z,Northwestern,Iowa,False,anchored,45.4,42.5,42.5,2.9,over,lean,42.5,34.0,L,L,0.0,2026-10-29a,,2.9,,,,,L,0.0,
+2026-10-29T23:15Z,401858511,2026,2,10,2026-11-07T05:00Z,Michigan,Michigan State,False,points,37.99,39.5,50.5,1.51,under,lean,39.5,21.0,W,W,-0.0,2026-10-29a,,12.51,,,,,W,11.0,
+2026-10-29T23:15Z,401858511,2026,2,10,2026-11-07T05:00Z,Michigan,Michigan State,False,anchored,42.63,39.5,50.5,3.13,over,strong,39.5,21.0,L,L,0.0,2026-10-29a,,-7.87,,,,,L,-11.0,
+2026-10-29T23:15Z,401856849,2026,2,10,2026-11-07T17:00Z,Utah,BYU,False,points,51.57,48.5,51.5,3.07,over,strong,49.5,48.0,L,L,1.0,2026-10-29a,,0.07,,,,,L,-2.0,
+2026-10-29T23:15Z,401856849,2026,2,10,2026-11-07T17:00Z,Utah,BYU,False,anchored,50.34,48.5,51.5,1.84,over,lean,49.5,48.0,L,L,1.0,2026-10-29a,,-1.16,,,,,L,-2.0,
+2026-10-29T23:15Z,401856743,2026,2,10,2026-11-07T17:00Z,Missouri,Texas,False,points,45.56,49.5,49.5,3.94,under,strong,43.5,54.0,L,L,6.0,2026-10-29a,,3.94,,,,,L,6.0,
+2026-10-29T23:15Z,401856743,2026,2,10,2026-11-07T17:00Z,Missouri,Texas,False,anchored,50.53,49.5,49.5,1.03,over,small,43.5,54.0,W,W,-6.0,2026-10-29a,,1.03,,,,,W,-6.0,
+2026-10-29T23:15Z,401858514,2026,2,10,2026-11-07T20:30Z,Ohio State,Oregon,False,points,52.96,45.5,52.5,7.46,over,strong,44.5,69.0,W,W,-1.0,2026-10-29a,,0.46,,,,,W,-8.0,
+2026-10-29T23:15Z,401858514,2026,2,10,2026-11-07T20:30Z,Ohio State,Oregon,False,anchored,48.3,45.5,52.5,2.8,over,lean,44.5,69.0,W,W,-1.0,2026-10-29a,,-4.2,,,,,W,-8.0,
+2026-10-29T23:15Z,401856740,2026,2,10,2026-11-07T20:30Z,LSU,Alabama,False,points,59.98,52.5,54.5,7.48,over,strong,53.5,44.0,L,L,1.0,2026-10-29a,,5.48,,,,,L,-1.0,
+2026-10-29T23:15Z,401856740,2026,2,10,2026-11-07T20:30Z,LSU,Alabama,False,anchored,53.99,52.5,54.5,1.49,over,small,53.5,44.0,L,L,1.0,2026-10-29a,,-0.51,,,,,L,-1.0,
+2026-10-29T23:15Z,401856745,2026,2,10,2026-11-07T23:15Z,Tennessee,Kentucky,False,points,52.01,50.5,50.5,1.51,over,lean,49.5,40.0,L,L,-1.0,2026-10-29a,,1.51,,,,,L,-1.0,
+2026-10-29T23:15Z,401856745,2026,2,10,2026-11-07T23:15Z,Tennessee,Kentucky,False,anchored,51.83,50.5,50.5,1.33,over,small,49.5,40.0,L,L,-1.0,2026-10-29a,,1.33,,,,,L,-1.0,
+2026-10-29T23:15Z,401858291,2026,2,10,2026-11-08T00:30Z,Notre Dame,Miami,False,points,65.85,55.5,54.5,10.35,over,strong,54.5,55.0,L,W,-1.0,2026-10-29a,,11.35,,,,,W,0.0,
+2026-10-29T23:15Z,401858291,2026,2,10,2026-11-08T00:30Z,Notre Dame,Miami,False,anchored,56.68,55.5,54.5,1.18,over,small,54.5,55.0,L,W,-1.0,2026-10-29a,,2.18,,,,,W,0.0,
+2026-10-29T23:15Z,401856741,2026,2,10,2026-11-08T00:30Z,Ole Miss,Georgia,False,points,63.9,56.5,55.5,7.4,over,strong,56.5,49.0,L,L,0.0,2026-10-29a,,8.4,,,,,L,1.0,
+2026-10-29T23:15Z,401856741,2026,2,10,2026-11-08T00:30Z,Ole Miss,Georgia,False,anchored,57.23,56.5,55.5,0.73,over,small,56.5,49.0,L,L,0.0,2026-10-29a,,1.73,,,,,L,1.0,
+2026-10-29T23:15Z,401862823,2026,2,10,2026-11-08T00:30Z,Army,Air Force,False,points,55.63,51.5,52.5,4.13,over,strong,43.5,45.0,L,W,-8.0,2026-10-29a,,3.13,,,,,L,-9.0,
+2026-10-29T23:15Z,401862823,2026,2,10,2026-11-08T00:30Z,Army,Air Force,False,anchored,52.87,51.5,52.5,1.37,over,small,43.5,45.0,L,W,-8.0,2026-10-29a,,0.37,,,,,L,-9.0,
+2026-10-29T23:15Z,401856739,2026,2,10,2026-11-08T00:45Z,Florida,Oklahoma,False,points,51.91,48.5,48.5,3.41,over,strong,45.5,30.0,L,L,-3.0,2026-10-29a,,3.41,,,,,L,-3.0,
+2026-10-29T23:15Z,401856739,2026,2,10,2026-11-08T00:45Z,Florida,Oklahoma,False,anchored,50.37,48.5,48.5,1.87,over,lean,45.5,30.0,L,L,-3.0,2026-10-29a,,1.87,,,,,L,-3.0,
+2026-10-31T23:26Z,401866453,2026,2,10,2026-11-04T00:00Z,Akron,Ohio,False,points,53.86,49.5,49.5,4.36,over,strong,51.5,48.0,L,L,2.0,2026-10-29b,,4.36,,,,,L,2.0,
+2026-10-31T23:26Z,401866453,2026,2,10,2026-11-04T00:00Z,Akron,Ohio,False,anchored,51.27,49.5,49.5,1.77,over,lean,51.5,48.0,L,L,2.0,2026-10-29b,,1.77,,,,,L,2.0,
+2026-10-31T23:26Z,401866454,2026,2,10,2026-11-04T01:00Z,Miami (OH),Buffalo,False,points,49.81,45.5,45.5,4.31,over,strong,44.5,65.0,W,W,-1.0,2026-10-29b,,4.31,,,,,W,-1.0,
+2026-10-31T23:26Z,401866454,2026,2,10,2026-11-04T01:00Z,Miami (OH),Buffalo,False,anchored,48.02,45.5,45.5,2.52,over,lean,44.5,65.0,W,W,-1.0,2026-10-29b,,2.52,,,,,W,-1.0,
+2026-10-31T23:26Z,401866455,2026,2,10,2026-11-05T00:00Z,Massachusetts,Ball State,False,points,50.98,48.5,48.5,2.48,over,lean,48.5,61.0,W,W,0.0,2026-10-29b,,2.48,,,,,W,0.0,
+2026-10-31T23:26Z,401866455,2026,2,10,2026-11-05T00:00Z,Massachusetts,Ball State,False,anchored,50.29,48.5,48.5,1.79,over,lean,48.5,61.0,W,W,0.0,2026-10-29b,,1.79,,,,,W,0.0,
+2026-10-31T23:26Z,401866456,2026,2,10,2026-11-05T00:30Z,Eastern Michigan,Central Michigan,True,points,42.25,46.5,46.5,4.25,under,strong,44.5,42.0,W,W,2.0,2026-10-29b,,4.25,,,,,W,2.0,
+2026-10-31T23:26Z,401866456,2026,2,10,2026-11-05T00:30Z,Eastern Michigan,Central Michigan,True,anchored,48.06,46.5,46.5,1.56,over,lean,44.5,42.0,L,L,-2.0,2026-10-29b,,1.56,,,,,L,-2.0,
+2026-11-01T06:17Z,401866457,2026,2,10,2026-11-05T00:00Z,Sacramento State,Toledo,False,points,59.26,51.5,51.5,7.76,over,strong,52.5,37.0,L,L,1.0,2026-10-29b,,7.76,,,,,L,1.0,
+2026-11-01T06:17Z,401866457,2026,2,10,2026-11-05T00:00Z,Sacramento State,Toledo,False,anchored,53.2,51.5,51.5,1.7,over,lean,52.5,37.0,L,L,1.0,2026-10-29b,,1.7,,,,,L,1.0,
+2026-11-01T06:17Z,401862817,2026,2,10,2026-11-06T00:30Z,Florida Atlantic,UTSA,False,points,71.27,71.5,70.5,0.23,under,small,72.5,89.0,L,L,-1.0,2026-10-29b,,-0.77,,,,,L,-2.0,
+2026-11-01T06:17Z,401862817,2026,2,10,2026-11-06T00:30Z,Florida Atlantic,UTSA,False,anchored,68.72,71.5,70.5,2.78,under,lean,72.5,89.0,L,L,-1.0,2026-10-29b,,1.78,,,,,L,-2.0,
+2026-11-01T06:17Z,401869964,2026,2,10,2026-11-06T01:00Z,Southern Miss,James Madison,False,points,62.43,55.5,56.5,6.93,over,strong,58.5,77.0,W,W,3.0,2026-10-29b,,5.93,,,,,W,2.0,
+2026-11-01T06:17Z,401869964,2026,2,10,2026-11-06T01:00Z,Southern Miss,James Madison,False,anchored,56.37,55.5,56.5,0.87,over,small,58.5,77.0,W,W,3.0,2026-10-29b,,-0.13,,,,,W,2.0,
+2026-11-01T06:17Z,401862818,2026,2,10,2026-11-07T00:30Z,East Carolina,South Florida,False,points,42.06,45.5,45.5,3.44,under,strong,39.5,37.0,W,W,6.0,2026-10-29b,,3.44,,,,,W,6.0,
+2026-11-01T06:17Z,401862818,2026,2,10,2026-11-07T00:30Z,East Carolina,South Florida,False,anchored,47.32,45.5,45.5,1.82,over,lean,39.5,37.0,L,L,-6.0,2026-10-29b,,1.82,,,,,L,-6.0,
+2026-11-01T06:17Z,401858510,2026,2,10,2026-11-07T01:00Z,Illinois,Nebraska,False,points,50.27,48.5,50.5,1.77,over,lean,52.5,37.0,L,L,4.0,2026-10-29b,,-0.23,,,,,L,2.0,
+2026-11-01T06:17Z,401858510,2026,2,10,2026-11-07T01:00Z,Illinois,Nebraska,False,anchored,50.23,48.5,50.5,1.73,over,lean,52.5,37.0,L,L,4.0,2026-10-29b,,-0.27,,,,,L,2.0,
+2026-11-01T06:17Z,401864533,2026,2,10,2026-11-07T02:00Z,Nevada,New Mexico,False,points,46.77,43.5,43.5,3.27,over,strong,38.5,34.0,L,L,-5.0,2026-10-29b,,3.27,,,,,L,-5.0,
+2026-11-01T06:17Z,401864533,2026,2,10,2026-11-07T02:00Z,Nevada,New Mexico,False,anchored,46.3,43.5,43.5,2.8,over,lean,38.5,34.0,L,L,-5.0,2026-10-29b,,2.8,,,,,L,-5.0,
+2026-11-01T06:17Z,401856855,2026,2,10,2026-11-07T03:15Z,Arizona,TCU,False,points,38.12,44.5,44.5,6.38,under,strong,46.5,57.0,L,L,-2.0,2026-10-29b,,6.38,,,,,L,-2.0,
+2026-11-01T06:17Z,401856855,2026,2,10,2026-11-07T03:15Z,Arizona,TCU,False,anchored,46.25,44.5,44.5,1.75,over,lean,46.5,57.0,W,W,2.0,2026-10-29b,,1.75,,,,,W,2.0,
+2026-11-01T20:34Z,401856853,2026,2,10,2026-11-07T17:00Z,Baylor,Iowa State,False,points,49.42,51.5,50.5,2.08,under,lean,50.5,73.0,L,L,1.0,2026-10-29b,,1.08,,,,,L,-0.0,
+2026-11-01T20:34Z,401856853,2026,2,10,2026-11-07T17:00Z,Baylor,Iowa State,False,anchored,52.32,51.5,50.5,0.82,over,small,50.5,73.0,W,W,-1.0,2026-10-29b,,1.82,,,,,W,0.0,
+2026-11-01T20:34Z,401858285,2026,2,10,2026-11-07T17:00Z,Syracuse,Clemson,False,points,47.5,49.5,49.5,2.0,under,lean,49.5,31.0,W,W,-0.0,2026-10-29b,,2.0,,,,,W,-0.0,
+2026-11-01T20:34Z,401858285,2026,2,10,2026-11-07T17:00Z,Syracuse,Clemson,False,anchored,50.7,49.5,49.5,1.2,over,small,49.5,31.0,L,L,0.0,2026-10-29b,,1.2,,,,,L,0.0,
+2026-11-01T20:34Z,401858289,2026,2,10,2026-11-07T17:00Z,Boston College,Florida State,False,points,50.7,51.5,51.5,0.8,under,small,53.5,55.0,L,L,-2.0,2026-10-29b,,0.8,,,,,L,-2.0,
+2026-11-01T20:34Z,401858289,2026,2,10,2026-11-07T17:00Z,Boston College,Florida State,False,anchored,52.43,51.5,51.5,0.93,over,small,53.5,55.0,W,W,2.0,2026-10-29b,,0.93,,,,,W,2.0,
+2026-11-01T20:34Z,401858292,2026,2,10,2026-11-07T17:00Z,UConn,North Carolina,False,points,55.19,52.5,51.5,2.69,over,lean,55.5,59.0,W,W,3.0,2026-10-29b,,3.69,,,,,W,4.0,
+2026-11-01T20:34Z,401858292,2026,2,10,2026-11-07T17:00Z,UConn,North Carolina,False,anchored,53.56,52.5,51.5,1.06,over,small,55.5,59.0,W,W,3.0,2026-10-29b,,2.06,,,,,W,4.0,
+2026-11-01T20:34Z,401862822,2026,2,10,2026-11-07T17:00Z,Tulane,Tulsa,False,points,44.47,48.5,48.5,4.03,under,strong,50.5,70.0,L,L,-2.0,2026-10-29b,,4.03,,,,,L,-2.0,
+2026-11-01T20:34Z,401862822,2026,2,10,2026-11-07T17:00Z,Tulane,Tulsa,False,anchored,49.71,48.5,48.5,1.21,over,small,50.5,70.0,W,W,2.0,2026-10-29b,,1.21,,,,,W,2.0,
+2026-11-01T20:34Z,401858286,2026,2,10,2026-11-07T17:30Z,NC State,Duke,False,points,52.21,50.5,49.5,1.71,over,lean,52.5,44.0,L,L,2.0,2026-10-29b,,2.71,,,,,L,3.0,
+2026-11-01T20:34Z,401858286,2026,2,10,2026-11-07T17:30Z,NC State,Duke,False,anchored,51.85,50.5,49.5,1.35,over,small,52.5,44.0,L,L,2.0,2026-10-29b,,2.35,,,,,L,3.0,
+2026-11-01T20:34Z,401858515,2026,2,10,2026-11-07T17:30Z,Purdue,Maryland,False,points,63.63,57.5,57.5,6.13,over,strong,56.5,63.0,W,W,-1.0,2026-10-29b,,6.13,,,,,W,-1.0,
+2026-11-01T20:34Z,401858515,2026,2,10,2026-11-07T17:30Z,Purdue,Maryland,False,anchored,57.93,57.5,57.5,0.43,over,small,56.5,63.0,W,W,-1.0,2026-10-29b,,0.43,,,,,W,-1.0,
+2026-11-01T20:34Z,401856738,2026,2,10,2026-11-07T17:45Z,Auburn,Arkansas,False,points,46.26,50.5,50.5,4.24,under,strong,54.5,49.0,W,W,-4.0,2026-10-29b,,4.24,,,,,W,-4.0,
+2026-11-01T20:34Z,401856738,2026,2,10,2026-11-07T17:45Z,Auburn,Arkansas,False,anchored,51.31,50.5,50.5,0.81,over,small,54.5,49.0,L,L,4.0,2026-10-29b,,0.81,,,,,L,4.0,
+2026-11-01T20:34Z,401856854,2026,2,10,2026-11-07T18:00Z,Kansas State,Oklahoma State,False,points,63.9,60.5,60.5,3.4,over,strong,63.5,94.0,W,W,3.0,2026-10-29b,,3.4,,,,,W,3.0,
+2026-11-01T20:34Z,401856854,2026,2,10,2026-11-07T18:00Z,Kansas State,Oklahoma State,False,anchored,60.12,60.5,60.5,0.38,under,small,63.5,94.0,L,L,-3.0,2026-10-29b,,0.38,,,,,L,-3.0,
+2026-11-01T20:34Z,401869945,2026,2,10,2026-11-07T18:00Z,Coastal Carolina,Old Dominion,False,points,43.05,45.5,45.5,2.45,under,lean,44.5,29.0,W,W,1.0,2026-10-29b,,2.45,,,,,W,1.0,
+2026-11-01T20:34Z,401869945,2026,2,10,2026-11-07T18:00Z,Coastal Carolina,Old Dominion,False,anchored,47.41,45.5,45.5,1.91,over,lean,44.5,29.0,L,L,-1.0,2026-10-29b,,1.91,,,,,L,-1.0,
+2026-11-01T20:34Z,401869927,2026,2,10,2026-11-07T19:30Z,App State,Georgia State,False,points,56.1,57.5,57.5,1.4,under,small,53.5,62.0,L,L,4.0,2026-10-29b,,1.4,,,,,L,4.0,
+2026-11-01T20:34Z,401869927,2026,2,10,2026-11-07T19:30Z,App State,Georgia State,False,anchored,57.25,57.5,57.5,0.25,under,small,53.5,62.0,L,L,4.0,2026-10-29b,,0.25,,,,,L,4.0,
+2026-11-01T20:34Z,401856744,2026,2,10,2026-11-07T20:00Z,South Carolina,Texas A&M,False,points,53.82,51.5,51.5,2.32,over,lean,52.5,26.0,L,L,1.0,2026-10-29b,,2.32,,,,,L,1.0,
+2026-11-01T20:34Z,401856744,2026,2,10,2026-11-07T20:00Z,South Carolina,Texas A&M,False,anchored,52.71,51.5,51.5,1.21,over,small,52.5,26.0,L,L,1.0,2026-10-29b,,1.21,,,,,L,1.0,
+2026-11-01T20:34Z,401869936,2026,2,10,2026-11-07T20:00Z,Arkansas State,UL Monroe,False,points,54.88,51.5,51.5,3.38,over,strong,52.5,36.0,L,L,1.0,2026-10-29b,,3.38,,,,,L,1.0,
+2026-11-01T20:34Z,401869936,2026,2,10,2026-11-07T20:00Z,Arkansas State,UL Monroe,False,anchored,52.81,51.5,51.5,1.31,over,small,52.5,36.0,L,L,1.0,2026-10-29b,,1.31,,,,,L,1.0,
+2026-11-01T20:34Z,401871073,2026,2,10,2026-11-07T20:00Z,Kennesaw State,Delaware,False,points,51.9,52.5,51.5,0.6,under,small,57.5,82.0,L,L,-5.0,2026-10-29b,,-0.4,,,,,L,-6.0,
+2026-11-01T20:34Z,401871073,2026,2,10,2026-11-07T20:00Z,Kennesaw State,Delaware,False,anchored,53.26,52.5,51.5,0.76,over,small,57.5,82.0,W,W,5.0,2026-10-29b,,1.76,,,,,W,6.0,
+2026-11-01T20:34Z,401856851,2026,2,10,2026-11-07T20:30Z,Houston,Cincinnati,False,points,60.84,62.5,61.5,1.66,under,lean,61.5,55.0,W,W,1.0,2026-10-29b,,0.66,,,,,W,-0.0,
+2026-11-01T20:34Z,401856851,2026,2,10,2026-11-07T20:30Z,Houston,Cincinnati,False,anchored,61.28,62.5,61.5,1.22,under,small,61.5,55.0,W,W,1.0,2026-10-29b,,0.22,,,,,W,-0.0,
+2026-11-01T20:34Z,401858516,2026,2,10,2026-11-07T20:30Z,Washington,Penn State,False,points,47.53,43.5,44.5,4.03,over,strong,44.5,53.0,W,W,1.0,2026-10-29b,,3.03,,,,,W,0.0,
+2026-11-01T20:34Z,401858516,2026,2,10,2026-11-07T20:30Z,Washington,Penn State,False,anchored,46.37,43.5,44.5,2.87,over,lean,44.5,53.0,W,W,1.0,2026-10-29b,,1.87,,,,,W,0.0,
+2026-11-01T20:34Z,401862819,2026,2,10,2026-11-07T20:30Z,UAB,Charlotte,False,points,52.81,49.5,51.5,3.31,over,strong,47.5,35.0,L,L,-2.0,2026-10-29b,,1.31,,,,,L,-4.0,
+2026-11-01T20:34Z,401862819,2026,2,10,2026-11-07T20:30Z,UAB,Charlotte,False,anchored,51.18,49.5,51.5,1.68,over,lean,47.5,35.0,L,L,-2.0,2026-10-29b,,-0.32,,,,,L,-4.0,
+2026-11-01T20:34Z,401862820,2026,2,10,2026-11-07T20:30Z,Navy,Temple,False,points,49.63,52.5,52.5,2.87,under,lean,54.5,77.0,L,L,-2.0,2026-10-29b,,2.87,,,,,L,-2.0,
+2026-11-01T20:34Z,401862820,2026,2,10,2026-11-07T20:30Z,Navy,Temple,False,anchored,53.06,52.5,52.5,0.56,over,small,54.5,77.0,W,W,2.0,2026-10-29b,,0.56,,,,,W,2.0,
+2026-11-01T20:34Z,401869951,2026,2,10,2026-11-07T20:30Z,Georgia Southern,Marshall,False,points,46.28,53.5,53.5,7.22,under,strong,54.5,62.0,L,L,-1.0,2026-10-29b,,7.22,,,,,L,-1.0,
+2026-11-01T20:34Z,401869951,2026,2,10,2026-11-07T20:30Z,Georgia Southern,Marshall,False,anchored,53.48,53.5,53.5,0.02,under,small,54.5,62.0,L,L,-1.0,2026-10-29b,,0.02,,,,,L,-1.0,
+2026-11-01T20:34Z,401871076,2026,2,10,2026-11-07T20:30Z,Middle Tennessee,Western Kentucky,False,points,55.44,52.5,52.5,2.94,over,lean,53.5,93.0,W,W,1.0,2026-10-29b,,2.94,,,,,W,1.0,
+2026-11-01T20:34Z,401871076,2026,2,10,2026-11-07T20:30Z,Middle Tennessee,Western Kentucky,False,anchored,53.58,52.5,52.5,1.08,over,small,53.5,93.0,W,W,1.0,2026-10-29b,,1.08,,,,,W,1.0,
+2026-11-01T20:34Z,401856850,2026,2,10,2026-11-07T20:45Z,Kansas,UCF,False,points,55.39,48.5,48.5,6.89,over,strong,48.5,65.0,W,W,0.0,2026-10-29b,,6.89,,,,,W,0.0,
+2026-11-01T20:34Z,401856850,2026,2,10,2026-11-07T20:45Z,Kansas,UCF,False,anchored,50.69,48.5,48.5,2.19,over,lean,48.5,65.0,W,W,0.0,2026-10-29b,,2.19,,,,,W,0.0,
+2026-11-01T20:34Z,401862821,2026,2,10,2026-11-07T21:00Z,North Texas,Rice,False,points,67.67,65.5,64.5,2.17,over,lean,64.5,75.0,W,W,-1.0,2026-10-29b,,3.17,,,,,W,0.0,
+2026-11-01T20:34Z,401862821,2026,2,10,2026-11-07T21:00Z,North Texas,Rice,False,anchored,64.06,65.5,64.5,1.44,under,small,64.5,75.0,L,L,1.0,2026-10-29b,,0.44,,,,,L,-0.0,
+2026-11-01T20:34Z,401864534,2026,2,10,2026-11-07T21:00Z,San José State,Northern Illinois,False,points,48.44,50.5,50.5,2.06,under,lean,52.5,49.0,W,W,-2.0,2026-10-29b,,2.06,,,,,W,-2.0,
+2026-11-01T20:34Z,401864534,2026,2,10,2026-11-07T21:00Z,San José State,Northern Illinois,False,anchored,51.51,50.5,50.5,1.01,over,small,52.5,49.0,L,L,2.0,2026-10-29b,,1.01,,,,,L,2.0,
+2026-11-01T20:34Z,401871074,2026,2,10,2026-11-07T21:00Z,Florida International,Missouri State,False,points,44.49,49.5,49.5,5.01,under,strong,49.5,43.0,W,W,-0.0,2026-10-29b,,5.01,,,,,W,-0.0,
+2026-11-01T20:34Z,401871074,2026,2,10,2026-11-07T21:00Z,Florida International,Missouri State,False,anchored,50.43,49.5,49.5,0.93,over,small,49.5,43.0,L,L,0.0,2026-10-29b,,0.93,,,,,L,0.0,
+2026-11-01T20:34Z,401871098,2026,2,10,2026-11-07T21:00Z,Troy,Louisiana Tech,False,points,49.42,45.5,45.5,3.92,over,strong,47.5,58.0,W,W,2.0,2026-10-29b,,3.92,,,,,W,2.0,
+2026-11-01T20:34Z,401871098,2026,2,10,2026-11-07T21:00Z,Troy,Louisiana Tech,False,anchored,47.99,45.5,45.5,2.49,over,lean,47.5,58.0,W,W,2.0,2026-10-29b,,2.49,,,,,W,2.0,
+2026-11-01T20:34Z,401856742,2026,2,10,2026-11-07T21:15Z,Mississippi State,Vanderbilt,False,points,53.5,47.5,48.5,6.0,over,strong,48.5,48.0,W,L,1.0,2026-10-29b,,5.0,,,,,L,0.0,
+2026-11-01T20:34Z,401856742,2026,2,10,2026-11-07T21:15Z,Mississippi State,Vanderbilt,False,anchored,49.8,47.5,48.5,2.3,over,lean,48.5,48.0,W,L,1.0,2026-10-29b,,1.3,,,,,L,0.0,
+2026-11-01T20:34Z,401858517,2026,2,10,2026-11-07T21:15Z,Wisconsin,Rutgers,False,points,52.07,46.5,46.5,5.57,over,strong,45.5,41.0,L,L,-1.0,2026-10-29b,,5.57,,,,,L,-1.0,
+2026-11-01T20:34Z,401858517,2026,2,10,2026-11-07T21:15Z,Wisconsin,Rutgers,False,anchored,48.95,46.5,46.5,2.45,over,lean,45.5,41.0,L,L,-1.0,2026-10-29b,,2.45,,,,,L,-1.0,
+2026-11-01T20:34Z,401869968,2026,2,10,2026-11-07T22:00Z,Louisiana,South Alabama,False,points,60.95,57.5,57.5,3.45,over,strong,57.5,54.0,L,L,0.0,2026-10-29b,,3.45,,,,,L,0.0,
+2026-11-01T20:34Z,401869968,2026,2,10,2026-11-07T22:00Z,Louisiana,South Alabama,False,anchored,57.68,57.5,57.5,0.18,over,small,57.5,54.0,L,L,0.0,2026-10-29b,,0.18,,,,,L,0.0,
+2026-11-01T20:34Z,401860911,2026,2,10,2026-11-07T23:00Z,Colorado State,Boise State,False,points,78.77,68.5,68.5,10.27,over,strong,69.5,102.0,W,W,1.0,2026-10-29b,,10.27,,,,,W,1.0,
+2026-11-01T20:34Z,401860911,2026,2,10,2026-11-07T23:00Z,Colorado State,Boise State,False,anchored,67.23,68.5,68.5,1.27,under,small,69.5,102.0,L,L,-1.0,2026-10-29b,,1.27,,,,,L,-1.0,
+2026-11-01T20:34Z,401871075,2026,2,10,2026-11-08T00:00Z,Jacksonville State,Sam Houston,False,points,42.95,47.5,47.5,4.55,under,strong,45.5,61.0,L,L,2.0,2026-10-29b,,4.55,,,,,L,2.0,
+2026-11-01T20:34Z,401871075,2026,2,10,2026-11-08T00:00Z,Jacksonville State,Sam Houston,False,anchored,48.85,47.5,47.5,1.35,over,small,45.5,61.0,W,W,-2.0,2026-10-29b,,1.35,,,,,W,-2.0,
+2026-11-01T20:34Z,401856852,2026,2,10,2026-11-08T00:30Z,Arizona State,Colorado,False,points,55.16,49.5,49.5,5.66,over,strong,47.5,30.0,L,L,-2.0,2026-10-29b,,5.66,,,,,L,-2.0,
+2026-11-01T20:34Z,401856852,2026,2,10,2026-11-08T00:30Z,Arizona State,Colorado,False,anchored,51.39,49.5,49.5,1.89,over,lean,47.5,30.0,L,L,-2.0,2026-10-29b,,1.89,,,,,L,-2.0,
+2026-11-01T20:34Z,401858287,2026,2,10,2026-11-08T00:30Z,Georgia Tech,Louisville,False,points,65.14,59.5,59.5,5.64,over,strong,62.5,61.0,W,L,3.0,2026-10-29b,,5.64,,,,,W,3.0,
+2026-11-01T20:34Z,401858287,2026,2,10,2026-11-08T00:30Z,Georgia Tech,Louisville,False,anchored,59.5,59.5,59.5,0.0,over,small,62.5,61.0,W,L,3.0,2026-10-29b,,0.0,,,,,W,3.0,
+2026-11-01T20:34Z,401870795,2026,2,10,2026-11-08T01:00Z,New Mexico State,Liberty,False,points,46.08,47.5,47.5,1.42,under,small,46.5,44.0,W,W,1.0,2026-10-29b,,1.42,,,,,W,1.0,
+2026-11-01T20:34Z,401870795,2026,2,10,2026-11-08T01:00Z,New Mexico State,Liberty,False,anchored,49.13,47.5,47.5,1.63,over,lean,46.5,44.0,L,L,-1.0,2026-10-29b,,1.63,,,,,L,-1.0,
+2026-11-01T20:34Z,401856856,2026,2,10,2026-11-08T02:30Z,Texas Tech,West Virginia,False,points,66.71,63.5,63.5,3.21,over,strong,67.5,101.0,W,W,4.0,2026-10-29b,,3.21,,,,,W,4.0,
+2026-11-01T20:34Z,401856856,2026,2,10,2026-11-08T02:30Z,Texas Tech,West Virginia,False,anchored,62.53,63.5,63.5,0.97,under,small,67.5,101.0,L,L,-4.0,2026-10-29b,,0.97,,,,,L,-4.0,
+2026-11-01T20:34Z,401860913,2026,2,10,2026-11-08T02:30Z,Utah State,Fresno State,False,points,35.45,41.5,41.5,6.05,under,strong,44.5,27.0,W,W,-3.0,2026-10-29b,,6.05,,,,,W,-3.0,
+2026-11-01T20:34Z,401860913,2026,2,10,2026-11-08T02:30Z,Utah State,Fresno State,False,anchored,43.84,41.5,41.5,2.34,over,lean,44.5,27.0,L,L,3.0,2026-10-29b,,2.34,,,,,L,3.0,
+2026-11-01T20:34Z,401864532,2026,2,10,2026-11-08T02:30Z,UTEP,Hawai'i,False,points,49.33,49.5,49.5,0.17,under,small,48.5,31.0,W,W,1.0,2026-10-29b,,0.17,,,,,W,1.0,
+2026-11-01T20:34Z,401864532,2026,2,10,2026-11-08T02:30Z,UTEP,Hawai'i,False,anchored,50.87,49.5,49.5,1.37,over,small,48.5,31.0,L,L,-1.0,2026-10-29b,,1.37,,,,,L,-1.0,
+2026-11-01T20:34Z,401860912,2026,2,10,2026-11-08T03:30Z,Oregon State,Texas State,False,points,70.95,67.5,66.5,3.45,over,strong,71.5,63.0,L,L,4.0,2026-10-29b,,4.45,,,,,L,5.0,
+2026-11-01T20:34Z,401860912,2026,2,10,2026-11-08T03:30Z,Oregon State,Texas State,False,anchored,65.8,67.5,66.5,1.7,under,lean,71.5,63.0,W,W,-4.0,2026-10-29b,,0.7,,,,,W,-5.0,
+2026-11-01T20:34Z,401864535,2026,2,10,2026-11-08T03:30Z,UNLV,Wyoming,False,points,37.48,46.5,45.5,9.02,under,strong,50.5,76.0,L,L,-4.0,2026-10-29b,,8.02,,,,,L,-5.0,
+2026-11-01T20:34Z,401864535,2026,2,10,2026-11-08T03:30Z,UNLV,Wyoming,False,anchored,47.63,46.5,45.5,1.13,over,small,50.5,76.0,W,W,4.0,2026-10-29b,,2.13,,,,,W,5.0,
+2026-11-04T23:45Z,401858526,2026,2,11,2026-11-14T02:00Z,UCLA,Illinois,False,points,48.64,47.5,47.5,1.14,over,small,48.5,36.0,L,L,1.0,2026-11-01,,1.14,,,,,L,1.0,
+2026-11-04T23:45Z,401858526,2026,2,11,2026-11-14T02:00Z,UCLA,Illinois,False,anchored,47.73,47.5,47.5,0.23,over,small,48.5,36.0,L,L,1.0,2026-11-01,,0.23,,,,,L,1.0,
+2026-11-04T23:45Z,401856883,2026,2,11,2026-11-14T05:00Z,Georgia,Missouri,False,points,52.22,46.5,46.5,5.72,over,strong,48.5,69.0,W,W,2.0,2026-11-01,,5.72,,,,,W,2.0,
+2026-11-04T23:45Z,401856883,2026,2,11,2026-11-14T05:00Z,Georgia,Missouri,False,anchored,47.64,46.5,46.5,1.14,over,small,48.5,69.0,W,W,2.0,2026-11-01,,1.14,,,,,W,2.0,
+2026-11-04T23:45Z,401856864,2026,2,11,2026-11-14T05:00Z,Arizona,Utah,False,points,53.78,51.5,51.5,2.28,over,lean,55.5,79.0,W,W,4.0,2026-11-01,,2.28,,,,,W,4.0,
+2026-11-04T23:45Z,401856864,2026,2,11,2026-11-14T05:00Z,Arizona,Utah,False,anchored,51.96,51.5,51.5,0.46,over,small,55.5,79.0,W,W,4.0,2026-11-01,,0.46,,,,,W,4.0,
+2026-11-04T23:45Z,401856884,2026,2,11,2026-11-14T05:00Z,Kentucky,Florida,False,points,61.66,55.5,55.5,6.16,over,strong,52.5,35.0,L,L,-3.0,2026-11-01,,6.16,,,,,L,-3.0,
+2026-11-04T23:45Z,401856884,2026,2,11,2026-11-14T05:00Z,Kentucky,Florida,False,anchored,56.73,55.5,55.5,1.23,over,small,52.5,35.0,L,L,-3.0,2026-11-01,,1.23,,,,,L,-3.0,
+2026-11-04T23:45Z,401856885,2026,2,11,2026-11-14T05:00Z,LSU,Texas,False,points,49.98,46.5,54.5,3.48,over,strong,46.5,43.0,L,L,0.0,2026-11-01,,-4.52,,,,,L,-8.0,
+2026-11-04T23:45Z,401856885,2026,2,11,2026-11-14T05:00Z,LSU,Texas,False,anchored,47.2,46.5,54.5,0.7,over,small,46.5,43.0,L,L,0.0,2026-11-01,,-7.3,,,,,L,-8.0,
+2026-11-04T23:45Z,401856858,2026,2,11,2026-11-14T05:00Z,BYU,Baylor,False,points,44.47,47.5,47.5,3.03,under,strong,50.5,35.0,W,W,-3.0,2026-11-01,,3.03,,,,,W,-3.0,
+2026-11-04T23:45Z,401856858,2026,2,11,2026-11-14T05:00Z,BYU,Baylor,False,anchored,46.89,47.5,47.5,0.61,under,small,50.5,35.0,W,W,-3.0,2026-11-01,,0.61,,,,,W,-3.0,
+2026-11-04T23:45Z,401856863,2026,2,11,2026-11-14T05:00Z,Oklahoma State,Texas Tech,False,points,65.42,63.5,61.5,1.92,over,lean,74.5,79.0,W,W,11.0,2026-11-01,,3.92,,,,,W,13.0,
+2026-11-04T23:45Z,401856863,2026,2,11,2026-11-14T05:00Z,Oklahoma State,Texas Tech,False,anchored,63.88,63.5,61.5,0.38,over,small,74.5,79.0,W,W,11.0,2026-11-01,,2.38,,,,,W,13.0,
+2026-11-04T23:45Z,401858298,2026,2,11,2026-11-14T05:00Z,North Carolina,Louisville,False,points,59.49,59.5,59.5,0.01,under,small,57.5,30.0,W,W,2.0,2026-11-01,,0.01,,,,,W,2.0,
+2026-11-04T23:45Z,401858298,2026,2,11,2026-11-14T05:00Z,North Carolina,Louisville,False,anchored,59.5,59.5,59.5,0.0,under,small,57.5,30.0,W,W,2.0,2026-11-01,,-0.0,,,,,W,2.0,
+2026-11-04T23:45Z,401858522,2026,2,11,2026-11-14T17:00Z,Ohio State,Northwestern,False,points,53.97,48.5,48.5,5.47,over,strong,45.5,47.0,L,W,-3.0,2026-11-01,,5.47,,,,,L,-3.0,
+2026-11-04T23:45Z,401858522,2026,2,11,2026-11-14T17:00Z,Ohio State,Northwestern,False,anchored,49.59,48.5,48.5,1.09,over,small,45.5,47.0,L,W,-3.0,2026-11-01,,1.09,,,,,L,-3.0,
+2026-11-04T23:45Z,401858301,2026,2,11,2026-11-14T17:00Z,SMU,Wake Forest,False,points,55.87,55.5,55.5,0.37,over,small,60.5,56.0,W,L,5.0,2026-11-01,,0.37,,,,,W,5.0,
+2026-11-04T23:45Z,401858301,2026,2,11,2026-11-14T17:00Z,SMU,Wake Forest,False,anchored,55.57,55.5,55.5,0.07,over,small,60.5,56.0,W,L,5.0,2026-11-01,,0.07,,,,,W,5.0,
+2026-11-04T23:45Z,401858518,2026,2,11,2026-11-14T20:30Z,Indiana,USC,False,points,49.85,50.5,58.5,0.65,under,small,51.5,40.0,W,W,-1.0,2026-11-01,,8.65,,,,,W,7.0,
+2026-11-04T23:45Z,401858518,2026,2,11,2026-11-14T20:30Z,Indiana,USC,False,anchored,50.37,50.5,58.5,0.13,under,small,51.5,40.0,W,W,-1.0,2026-11-01,,8.13,,,,,W,7.0,
+2026-11-04T23:45Z,401858523,2026,2,11,2026-11-14T20:30Z,Oregon,Michigan,False,points,42.94,44.5,53.5,1.56,under,lean,39.5,38.0,W,W,5.0,2026-11-01,,10.56,,,,,W,14.0,
+2026-11-04T23:45Z,401858523,2026,2,11,2026-11-14T20:30Z,Oregon,Michigan,False,anchored,44.19,44.5,53.5,0.31,under,small,39.5,38.0,W,W,5.0,2026-11-01,,9.31,,,,,W,14.0,
+2026-11-04T23:45Z,401860914,2026,2,11,2026-11-14T23:00Z,Boise State,Oregon State,False,points,66.37,62.5,62.5,3.87,over,strong,64.5,87.0,W,W,2.0,2026-11-01,,3.87,,,,,W,2.0,
+2026-11-04T23:45Z,401860914,2026,2,11,2026-11-14T23:00Z,Boise State,Oregon State,False,anchored,63.27,62.5,62.5,0.77,over,small,64.5,87.0,W,W,2.0,2026-11-01,,0.77,,,,,W,2.0,
+2026-11-08T01:28Z,401866458,2026,2,11,2026-11-11T00:00Z,Akron,Western Michigan,False,points,48.29,47.5,47.5,0.79,over,small,49.5,56.0,W,W,2.0,2026-11-01,,0.79,,,,,W,2.0,
+2026-11-08T01:28Z,401866458,2026,2,11,2026-11-11T00:00Z,Akron,Western Michigan,False,anchored,47.66,47.5,47.5,0.16,over,small,49.5,56.0,W,W,2.0,2026-11-01,,0.16,,,,,W,2.0,
+2026-11-08T01:28Z,401866459,2026,2,11,2026-11-11T00:00Z,Bowling Green,Kent State,False,points,42.17,44.5,44.5,2.33,under,lean,43.5,61.0,L,L,1.0,2026-11-01,,2.33,,,,,L,1.0,
+2026-11-08T01:28Z,401866459,2026,2,11,2026-11-11T00:00Z,Bowling Green,Kent State,False,anchored,44.03,44.5,44.5,0.47,under,small,43.5,61.0,L,L,1.0,2026-11-01,,0.47,,,,,L,1.0,
+2026-11-08T01:28Z,401866460,2026,2,11,2026-11-11T01:00Z,Miami (OH),Ohio,False,points,54.15,47.5,47.5,6.65,over,strong,47.5,51.0,W,W,0.0,2026-11-01,,6.65,,,,,W,0.0,
+2026-11-08T01:28Z,401866460,2026,2,11,2026-11-11T01:00Z,Miami (OH),Ohio,False,anchored,48.83,47.5,47.5,1.33,over,small,47.5,51.0,W,W,0.0,2026-11-01,,1.33,,,,,W,0.0,
+2026-11-08T01:28Z,401866461,2026,2,11,2026-11-12T00:30Z,Ball State,Buffalo,False,points,56.36,51.5,51.5,4.86,over,strong,51.5,35.0,L,L,0.0,2026-11-01,,4.86,,,,,L,0.0,
+2026-11-08T01:28Z,401866461,2026,2,11,2026-11-12T00:30Z,Ball State,Buffalo,False,anchored,52.47,51.5,51.5,0.97,over,small,51.5,35.0,L,L,0.0,2026-11-01,,0.97,,,,,L,0.0,
+2026-11-08T01:28Z,401866462,2026,2,11,2026-11-12T00:30Z,Central Michigan,Sacramento State,False,points,41.34,44.5,44.5,3.16,under,strong,42.5,35.0,W,W,2.0,2026-11-01,,3.16,,,,,W,2.0,
+2026-11-08T01:28Z,401866462,2026,2,11,2026-11-12T00:30Z,Central Michigan,Sacramento State,False,anchored,43.87,44.5,44.5,0.63,under,small,42.5,35.0,W,W,2.0,2026-11-01,,0.63,,,,,W,2.0,
+2026-11-08T01:28Z,401866463,2026,2,11,2026-11-12T00:30Z,Toledo,Massachusetts,False,points,54.54,53.5,53.5,1.04,over,small,52.5,24.0,L,L,-1.0,2026-11-01,,1.04,,,,,L,-1.0,
+2026-11-08T01:28Z,401866463,2026,2,11,2026-11-12T00:30Z,Toledo,Massachusetts,False,anchored,53.71,53.5,53.5,0.21,over,small,52.5,24.0,L,L,-1.0,2026-11-01,,0.21,,,,,L,-1.0,
+2026-11-08T09:06Z,401862824,2026,2,11,2026-11-13T01:00Z,South Florida,Memphis,False,points,51.67,49.5,49.5,2.17,over,lean,49.5,93.0,W,W,0.0,2026-11-01,,2.17,,,,,W,0.0,
+2026-11-08T09:06Z,401862824,2026,2,11,2026-11-13T01:00Z,South Florida,Memphis,False,anchored,49.93,49.5,49.5,0.43,over,small,49.5,93.0,W,W,0.0,2026-11-01,,0.43,,,,,W,0.0,
+2026-11-08T09:06Z,401869969,2026,2,11,2026-11-13T02:00Z,UL Monroe,Louisiana,False,points,49.07,48.5,48.5,0.57,over,small,47.5,63.0,W,W,-1.0,2026-11-01,,0.57,,,,,W,-1.0,
+2026-11-08T09:06Z,401869969,2026,2,11,2026-11-13T02:00Z,UL Monroe,Louisiana,False,anchored,48.61,48.5,48.5,0.11,over,small,47.5,63.0,W,W,-1.0,2026-11-01,,0.11,,,,,W,-1.0,
+2026-11-08T09:06Z,401858293,2026,2,11,2026-11-14T00:00Z,Pittsburgh,Florida State,False,points,54.42,53.5,53.5,0.92,over,small,52.5,26.0,L,L,-1.0,2026-11-01,,0.92,,,,,L,-1.0,
+2026-11-08T09:06Z,401858293,2026,2,11,2026-11-14T00:00Z,Pittsburgh,Florida State,False,anchored,53.68,53.5,53.5,0.18,over,small,52.5,26.0,L,L,-1.0,2026-11-01,,0.18,,,,,L,-1.0,
+2026-11-08T09:06Z,401856860,2026,2,11,2026-11-14T03:15Z,Colorado,Houston,False,points,45.7,48.5,47.5,2.8,under,lean,51.5,74.0,L,L,-3.0,2026-11-01,,1.8,,,,,L,-4.0,
+2026-11-08T09:06Z,401856860,2026,2,11,2026-11-14T03:15Z,Colorado,Houston,False,anchored,47.94,48.5,47.5,0.56,under,small,51.5,74.0,L,L,-3.0,2026-11-01,,-0.44,,,,,L,-4.0,
+2026-11-08T09:06Z,401856887,2026,2,11,2026-11-14T05:00Z,Oklahoma,Ole Miss,False,points,48.53,50.5,53.5,1.97,under,lean,48.5,41.0,W,W,2.0,2026-11-01,,4.97,,,,,W,5.0,
+2026-11-08T09:06Z,401856887,2026,2,11,2026-11-14T05:00Z,Oklahoma,Ole Miss,False,anchored,50.11,50.5,53.5,0.39,under,small,48.5,41.0,W,W,2.0,2026-11-01,,3.39,,,,,W,5.0,
+2026-11-08T09:06Z,401856888,2026,2,11,2026-11-14T05:00Z,Texas A&M,Tennessee,False,points,39.64,43.5,55.5,3.86,under,strong,43.5,29.0,W,W,-0.0,2026-11-01,,15.86,,,,,W,12.0,
+2026-11-08T09:06Z,401856888,2026,2,11,2026-11-14T05:00Z,Texas A&M,Tennessee,False,anchored,42.73,43.5,55.5,0.77,under,small,43.5,29.0,W,W,-0.0,2026-11-01,,12.77,,,,,W,12.0,
+2026-11-08T09:06Z,401858296,2026,2,11,2026-11-14T17:00Z,Miami,Duke,False,points,57.87,54.5,55.5,3.37,over,strong,54.5,61.0,W,W,0.0,2026-11-01,,2.37,,,,,W,-1.0,
+2026-11-08T09:06Z,401858296,2026,2,11,2026-11-14T17:00Z,Miami,Duke,False,anchored,55.17,54.5,55.5,0.67,over,small,54.5,61.0,W,W,0.0,2026-11-01,,-0.33,,,,,W,-1.0,
+2026-11-08T09:06Z,401856889,2026,2,11,2026-11-14T17:45Z,Vanderbilt,Alabama,False,points,54.95,54.5,54.5,0.45,over,small,48.5,27.0,L,L,-6.0,2026-11-01,,0.45,,,,,L,-6.0,
+2026-11-08T09:06Z,401856889,2026,2,11,2026-11-14T17:45Z,Vanderbilt,Alabama,False,anchored,54.59,54.5,54.5,0.09,over,small,48.5,27.0,L,L,-6.0,2026-11-01,,0.09,,,,,L,-6.0,
+2026-11-08T09:06Z,401858294,2026,2,11,2026-11-14T20:30Z,Notre Dame,Boston College,False,points,48.06,52.5,52.5,4.44,under,strong,51.5,48.0,W,W,1.0,2026-11-01,,4.44,,,,,W,1.0,
+2026-11-08T09:06Z,401858294,2026,2,11,2026-11-14T20:30Z,Notre Dame,Boston College,False,anchored,51.61,52.5,52.5,0.89,under,small,51.5,48.0,W,W,1.0,2026-11-01,,0.89,,,,,W,1.0,
+2026-11-08T09:06Z,401858524,2026,2,11,2026-11-15T00:00Z,Penn State,Minnesota,False,points,46.76,43.5,43.5,3.26,over,strong,42.5,56.0,W,W,-1.0,2026-11-01,,3.26,,,,,W,-1.0,
+2026-11-08T09:06Z,401858524,2026,2,11,2026-11-15T00:00Z,Penn State,Minnesota,False,anchored,44.15,43.5,43.5,0.65,over,small,42.5,56.0,W,W,-1.0,2026-11-01,,0.65,,,,,W,-1.0,
+2026-11-08T09:06Z,401856882,2026,2,11,2026-11-15T00:45Z,Arkansas,South Carolina,False,points,54.75,51.5,51.5,3.25,over,strong,51.5,40.0,L,L,0.0,2026-11-01,,3.25,,,,,L,0.0,
+2026-11-08T09:06Z,401856882,2026,2,11,2026-11-15T00:45Z,Arkansas,South Carolina,False,anchored,52.15,51.5,51.5,0.65,over,small,51.5,40.0,L,L,0.0,2026-11-01,,0.65,,,,,L,0.0,
+2026-11-08T16:43Z,401856857,2026,2,11,2026-11-14T05:00Z,UCF,Arizona State,False,points,58.98,52.5,52.5,6.48,over,strong,46.5,39.0,L,L,-6.0,2026-11-01,,6.48,,,,,L,-6.0,
+2026-11-08T16:43Z,401856857,2026,2,11,2026-11-14T05:00Z,UCF,Arizona State,False,anchored,53.8,52.5,52.5,1.3,over,small,46.5,39.0,L,L,-6.0,2026-11-01,,1.3,,,,,L,-6.0,
+2026-11-08T16:43Z,401856859,2026,2,11,2026-11-14T05:00Z,Iowa State,Cincinnati,False,points,61.39,60.5,60.5,0.89,over,small,57.5,54.0,L,L,-3.0,2026-11-01,,0.89,,,,,L,-3.0,
+2026-11-08T16:43Z,401856859,2026,2,11,2026-11-14T05:00Z,Iowa State,Cincinnati,False,anchored,60.68,60.5,60.5,0.18,over,small,57.5,54.0,L,L,-3.0,2026-11-01,,0.18,,,,,L,-3.0,
+2026-11-08T16:43Z,401856861,2026,2,11,2026-11-14T05:00Z,West Virginia,Kansas,False,points,68.28,64.5,64.5,3.78,over,strong,68.5,51.0,L,L,4.0,2026-11-01,,3.78,,,,,L,4.0,
+2026-11-08T16:43Z,401856861,2026,2,11,2026-11-14T05:00Z,West Virginia,Kansas,False,anchored,65.26,64.5,64.5,0.76,over,small,68.5,51.0,L,L,4.0,2026-11-01,,0.76,,,,,L,4.0,
+2026-11-08T16:43Z,401856862,2026,2,11,2026-11-14T05:00Z,TCU,Kansas State,False,points,44.22,45.5,45.5,1.28,under,small,44.5,30.0,W,W,1.0,2026-11-01,,1.28,,,,,W,1.0,
+2026-11-08T16:43Z,401856862,2026,2,11,2026-11-14T05:00Z,TCU,Kansas State,False,anchored,45.24,45.5,45.5,0.26,under,small,44.5,30.0,W,W,1.0,2026-11-01,,0.26,,,,,W,1.0,
+2026-11-08T16:43Z,401856886,2026,2,11,2026-11-14T17:00Z,Mississippi State,Auburn,False,points,52.54,50.5,51.5,2.04,over,lean,51.5,50.0,L,L,1.0,2026-11-01,,1.04,,,,,L,0.0,
+2026-11-08T16:43Z,401856886,2026,2,11,2026-11-14T17:00Z,Mississippi State,Auburn,False,anchored,50.91,50.5,51.5,0.41,over,small,51.5,50.0,L,L,1.0,2026-11-01,,-0.59,,,,,L,0.0,
+2026-11-08T16:43Z,401858300,2026,2,11,2026-11-14T17:00Z,NC State,Syracuse,False,points,57.03,56.5,56.5,0.53,over,small,54.5,65.0,W,W,-2.0,2026-11-01,,0.53,,,,,W,-2.0,
+2026-11-08T16:43Z,401858300,2026,2,11,2026-11-14T17:00Z,NC State,Syracuse,False,anchored,56.61,56.5,56.5,0.11,over,small,54.5,65.0,W,W,-2.0,2026-11-01,,0.11,,,,,W,-2.0,
+2026-11-08T16:43Z,401858520,2026,2,11,2026-11-14T17:00Z,Maryland,Wisconsin,False,points,46.53,43.5,43.5,3.03,over,strong,41.5,45.0,W,W,-2.0,2026-11-01,,3.03,,,,,W,-2.0,
+2026-11-08T16:43Z,401858520,2026,2,11,2026-11-14T17:00Z,Maryland,Wisconsin,False,anchored,44.11,43.5,43.5,0.61,over,small,41.5,45.0,W,W,-2.0,2026-11-01,,0.61,,,,,W,-2.0,
+2026-11-08T16:43Z,401861967,2026,2,11,2026-11-14T17:00Z,UConn,James Madison,False,points,63.7,56.5,56.5,7.2,over,strong,57.5,68.0,W,W,1.0,2026-11-01,,7.2,,,,,W,1.0,
+2026-11-08T16:43Z,401861967,2026,2,11,2026-11-14T17:00Z,UConn,James Madison,False,anchored,57.94,56.5,56.5,1.44,over,small,57.5,68.0,W,W,1.0,2026-11-01,,1.44,,,,,W,1.0,
+2026-11-08T16:43Z,401858297,2026,2,11,2026-11-14T17:30Z,Clemson,Georgia Tech,False,points,46.19,49.5,49.5,3.31,under,strong,47.5,26.0,W,W,2.0,2026-11-01,,3.31,,,,,W,2.0,
+2026-11-08T16:43Z,401858297,2026,2,11,2026-11-14T17:30Z,Clemson,Georgia Tech,False,anchored,48.84,49.5,49.5,0.66,under,small,47.5,26.0,W,W,2.0,2026-11-01,,0.66,,,,,W,2.0,
+2026-11-08T16:43Z,401858525,2026,2,11,2026-11-14T17:30Z,Rutgers,Nebraska,False,points,55.89,54.5,54.5,1.39,over,small,51.5,31.0,L,L,-3.0,2026-11-01,,1.39,,,,,L,-3.0,
+2026-11-08T16:43Z,401858525,2026,2,11,2026-11-14T17:30Z,Rutgers,Nebraska,False,anchored,54.78,54.5,54.5,0.28,over,small,51.5,31.0,L,L,-3.0,2026-11-01,,0.28,,,,,L,-3.0,
+2026-11-08T16:43Z,401862825,2026,2,11,2026-11-14T18:00Z,Charlotte,East Carolina,False,points,51.73,45.5,47.5,6.23,over,strong,45.5,33.0,L,L,0.0,2026-11-01,,4.23,,,,,L,-2.0,
+2026-11-08T16:43Z,401862825,2026,2,11,2026-11-14T18:00Z,Charlotte,East Carolina,False,anchored,46.75,45.5,47.5,1.25,over,small,45.5,33.0,L,L,0.0,2026-11-01,,-0.75,,,,,L,-2.0,
+2026-11-08T16:43Z,401862829,2026,2,11,2026-11-14T18:00Z,Temple,UAB,False,points,46.37,51.5,51.5,5.13,under,strong,47.5,46.0,W,W,4.0,2026-11-01,,5.13,,,,,W,4.0,
+2026-11-08T16:43Z,401862829,2026,2,11,2026-11-14T18:00Z,Temple,UAB,False,anchored,50.47,51.5,51.5,1.03,under,small,47.5,46.0,W,W,4.0,2026-11-01,,1.03,,,,,W,4.0,
+2026-11-08T16:43Z,401869937,2026,2,11,2026-11-14T18:00Z,Coastal Carolina,Arkansas State,False,points,48.16,50.5,50.5,2.34,under,lean,53.5,49.0,W,W,-3.0,2026-11-01,,2.34,,,,,W,-3.0,
+2026-11-08T16:43Z,401869937,2026,2,11,2026-11-14T18:00Z,Coastal Carolina,Arkansas State,False,anchored,50.03,50.5,50.5,0.47,under,small,53.5,49.0,W,W,-3.0,2026-11-01,,0.47,,,,,W,-3.0,
+2026-11-08T16:43Z,401862828,2026,2,11,2026-11-14T19:00Z,Rice,Tulane,False,points,47.1,46.5,46.5,0.6,over,small,49.5,37.0,L,L,3.0,2026-11-01,,0.6,,,,,L,3.0,
+2026-11-08T16:43Z,401862828,2026,2,11,2026-11-14T19:00Z,Rice,Tulane,False,anchored,46.62,46.5,46.5,0.12,over,small,49.5,37.0,L,L,3.0,2026-11-01,,0.12,,,,,L,3.0,
+2026-11-08T16:43Z,401870769,2026,2,11,2026-11-14T19:00Z,Sam Houston,Kennesaw State,False,points,44.44,44.5,44.5,0.06,under,small,45.5,33.0,W,W,-1.0,2026-11-01,,0.06,,,,,W,-1.0,
+2026-11-08T16:43Z,401870769,2026,2,11,2026-11-14T19:00Z,Sam Houston,Kennesaw State,False,anchored,44.49,44.5,44.5,0.01,under,small,45.5,33.0,W,W,-1.0,2026-11-01,,0.01,,,,,W,-1.0,
+2026-11-08T16:43Z,401870796,2026,2,11,2026-11-14T20:00Z,Missouri State,New Mexico State,False,points,51.06,50.5,50.5,0.56,over,small,49.5,48.0,L,L,-1.0,2026-11-01,,0.56,,,,,L,-1.0,
+2026-11-08T16:43Z,401870796,2026,2,11,2026-11-14T20:00Z,Missouri State,New Mexico State,False,anchored,50.61,50.5,50.5,0.11,over,small,49.5,48.0,L,L,-1.0,2026-11-01,,0.11,,,,,L,-1.0,
+2026-11-08T16:43Z,401858295,2026,2,11,2026-11-14T20:30Z,Virginia,California,False,points,46.27,47.5,47.5,1.23,under,small,46.5,43.0,W,W,1.0,2026-11-01,,1.23,,,,,W,1.0,
+2026-11-08T16:43Z,401858295,2026,2,11,2026-11-14T20:30Z,Virginia,California,False,anchored,47.25,47.5,47.5,0.25,under,small,46.5,43.0,W,W,1.0,2026-11-01,,0.25,,,,,W,1.0,
+2026-11-08T16:43Z,401862826,2026,2,11,2026-11-14T20:30Z,Tulsa,Florida Atlantic,False,points,69.63,70.5,66.5,0.87,under,small,73.5,59.0,W,W,-3.0,2026-11-01,,-3.13,,,,,W,-7.0,
+2026-11-08T16:43Z,401862826,2026,2,11,2026-11-14T20:30Z,Tulsa,Florida Atlantic,False,anchored,70.33,70.5,66.5,0.17,under,small,73.5,59.0,W,W,-3.0,2026-11-01,,-3.83,,,,,W,-7.0,
+2026-11-08T16:43Z,401864536,2026,2,11,2026-11-14T20:30Z,Northern Illinois,Nevada,False,points,49.13,46.5,46.5,2.63,over,lean,47.5,35.0,L,L,1.0,2026-11-01,,2.63,,,,,L,1.0,
+2026-11-08T16:43Z,401864536,2026,2,11,2026-11-14T20:30Z,Northern Illinois,Nevada,False,anchored,47.03,46.5,46.5,0.53,over,small,47.5,35.0,L,L,1.0,2026-11-01,,0.53,,,,,L,1.0,
+2026-11-08T16:43Z,401869952,2026,2,11,2026-11-14T20:30Z,Georgia State,Georgia Southern,False,points,55.44,55.5,55.5,0.06,under,small,55.5,51.0,W,W,-0.0,2026-11-01,,0.06,,,,,W,-0.0,
+2026-11-08T16:43Z,401869952,2026,2,11,2026-11-14T20:30Z,Georgia State,Georgia Southern,False,anchored,55.49,55.5,55.5,0.01,under,small,55.5,51.0,W,W,-0.0,2026-11-01,,0.01,,,,,W,-0.0,
+2026-11-08T16:43Z,401870752,2026,2,11,2026-11-14T20:30Z,Western Kentucky,Jacksonville State,False,points,55.54,52.5,52.5,3.04,over,strong,54.5,58.0,W,W,2.0,2026-11-01,,3.04,,,,,W,2.0,
+2026-11-08T16:43Z,401870752,2026,2,11,2026-11-14T20:30Z,Western Kentucky,Jacksonville State,False,anchored,53.11,52.5,52.5,0.61,over,small,54.5,58.0,W,W,2.0,2026-11-01,,0.61,,,,,W,2.0,
+2026-11-08T16:43Z,401871061,2026,2,11,2026-11-14T20:30Z,Liberty,Middle Tennessee,False,points,53.13,54.5,54.5,1.37,under,small,53.5,51.0,W,W,1.0,2026-11-01,,1.37,,,,,W,1.0,
+2026-11-08T16:43Z,401871061,2026,2,11,2026-11-14T20:30Z,Liberty,Middle Tennessee,False,anchored,54.23,54.5,54.5,0.27,under,small,53.5,51.0,W,W,1.0,2026-11-01,,0.27,,,,,W,1.0,
+2026-11-08T16:43Z,401860916,2026,2,11,2026-11-14T21:00Z,Texas State,Fresno State,False,points,58.78,58.5,58.5,0.28,over,small,60.5,72.0,W,W,2.0,2026-11-01,,0.28,,,,,W,2.0,
+2026-11-08T16:43Z,401860916,2026,2,11,2026-11-14T21:00Z,Texas State,Fresno State,False,anchored,58.56,58.5,58.5,0.06,over,small,60.5,72.0,W,W,2.0,2026-11-01,,0.06,,,,,W,2.0,
+2026-11-08T16:43Z,401858521,2026,2,11,2026-11-14T21:15Z,Michigan State,Washington,False,points,45.26,45.5,45.5,0.24,under,small,44.5,35.0,W,W,1.0,2026-11-01,,0.24,,,,,W,1.0,
+2026-11-08T16:43Z,401858521,2026,2,11,2026-11-14T21:15Z,Michigan State,Washington,False,anchored,45.45,45.5,45.5,0.05,under,small,44.5,35.0,W,W,1.0,2026-11-01,,0.05,,,,,W,1.0,
+2026-11-08T16:43Z,401871099,2026,2,11,2026-11-14T22:00Z,Louisiana Tech,Southern Miss,False,points,59.52,54.5,54.5,5.02,over,strong,56.5,94.0,W,W,2.0,2026-11-01,,5.02,,,,,W,2.0,
+2026-11-08T16:43Z,401871099,2026,2,11,2026-11-14T22:00Z,Louisiana Tech,Southern Miss,False,anchored,55.5,54.5,54.5,1.0,over,small,56.5,94.0,W,W,2.0,2026-11-01,,1.0,,,,,W,2.0,
+2026-11-08T16:43Z,401869928,2026,2,11,2026-11-14T23:00Z,Marshall,App State,False,points,51.58,53.5,53.5,1.92,under,lean,54.5,36.0,W,W,-1.0,2026-11-01,,1.92,,,,,W,-1.0,
+2026-11-08T16:43Z,401869928,2026,2,11,2026-11-14T23:00Z,Marshall,App State,False,anchored,53.12,53.5,53.5,0.38,under,small,54.5,36.0,W,W,-1.0,2026-11-01,,0.38,,,,,W,-1.0,
+2026-11-08T16:43Z,401871100,2026,2,11,2026-11-15T00:00Z,South Alabama,Troy,False,points,60.13,56.5,56.5,3.63,over,strong,55.5,41.0,L,L,-1.0,2026-11-01,,3.63,,,,,L,-1.0,
+2026-11-08T16:43Z,401871100,2026,2,11,2026-11-15T00:00Z,South Alabama,Troy,False,anchored,57.23,56.5,56.5,0.73,over,small,55.5,41.0,L,L,-1.0,2026-11-01,,0.73,,,,,L,-1.0,
+2026-11-08T16:43Z,401858519,2026,2,11,2026-11-15T00:30Z,Iowa,Purdue,False,points,50.92,45.5,45.5,5.42,over,strong,47.5,35.0,L,L,2.0,2026-11-01,,5.42,,,,,L,2.0,
+2026-11-08T16:43Z,401858519,2026,2,11,2026-11-15T00:30Z,Iowa,Purdue,False,anchored,46.58,45.5,45.5,1.08,over,small,47.5,35.0,L,L,2.0,2026-11-01,,1.08,,,,,L,2.0,
+2026-11-08T16:43Z,401858299,2026,2,11,2026-11-14T05:00Z,Virginia Tech,Stanford,False,points,60.37,59.5,59.5,0.87,over,small,57.5,62.0,W,W,-2.0,2026-11-01,,0.87,,,,,W,-2.0,
+2026-11-08T16:43Z,401858299,2026,2,11,2026-11-14T05:00Z,Virginia Tech,Stanford,False,anchored,59.67,59.5,59.5,0.17,over,small,57.5,62.0,W,W,-2.0,2026-11-01,,0.17,,,,,W,-2.0,
+2026-11-08T16:43Z,401864539,2026,2,11,2026-11-15T00:30Z,New Mexico,UNLV,False,points,49.84,47.5,47.5,2.34,over,lean,46.5,38.0,L,L,-1.0,2026-11-01,,2.34,,,,,L,-1.0,
+2026-11-08T16:43Z,401864539,2026,2,11,2026-11-15T00:30Z,New Mexico,UNLV,False,anchored,47.97,47.5,47.5,0.47,over,small,46.5,38.0,L,L,-1.0,2026-11-01,,0.47,,,,,L,-1.0,
+2026-11-08T16:43Z,401862827,2026,2,11,2026-11-15T02:00Z,UTSA,North Texas,False,points,73.87,75.5,75.5,1.63,under,lean,75.5,51.0,W,W,-0.0,2026-11-01,,1.63,,,,,W,-0.0,
+2026-11-08T16:43Z,401862827,2026,2,11,2026-11-15T02:00Z,UTSA,North Texas,False,anchored,75.17,75.5,75.5,0.33,under,small,75.5,51.0,W,W,-0.0,2026-11-01,,0.33,,,,,W,-0.0,
+2026-11-08T16:43Z,401860915,2026,2,11,2026-11-15T02:30Z,San Diego State,Utah State,False,points,39.85,44.5,44.5,4.65,under,strong,43.5,43.0,W,W,1.0,2026-11-01,,4.65,,,,,W,1.0,
+2026-11-08T16:43Z,401860915,2026,2,11,2026-11-15T02:30Z,San Diego State,Utah State,False,anchored,43.57,44.5,44.5,0.93,under,small,43.5,43.0,W,W,1.0,2026-11-01,,0.93,,,,,W,1.0,
+2026-11-08T16:43Z,401864540,2026,2,11,2026-11-15T03:00Z,UTEP,Wyoming,False,points,45.48,43.5,43.5,1.98,over,lean,40.5,42.0,L,W,-3.0,2026-11-01,,1.98,,,,,L,-3.0,
+2026-11-08T16:43Z,401864540,2026,2,11,2026-11-15T03:00Z,UTEP,Wyoming,False,anchored,43.9,43.5,43.5,0.4,over,small,40.5,42.0,L,W,-3.0,2026-11-01,,0.4,,,,,L,-3.0,
+2026-11-08T16:43Z,401860917,2026,2,11,2026-11-15T03:30Z,Washington State,Colorado State,False,points,69.03,62.5,62.5,6.53,over,strong,64.5,80.0,W,W,2.0,2026-11-01,,6.53,,,,,W,2.0,
+2026-11-08T16:43Z,401860917,2026,2,11,2026-11-15T03:30Z,Washington State,Colorado State,False,anchored,63.81,62.5,62.5,1.31,over,small,64.5,80.0,W,W,2.0,2026-11-01,,1.31,,,,,W,2.0,
+2026-11-08T22:13Z,401871060,2026,2,11,2026-11-14T20:00Z,Delaware,Florida International,False,points,47.0,53.5,50.5,6.5,under,strong,54.5,40.0,W,W,-1.0,2026-11-01,,3.5,,,,,W,-4.0,
+2026-11-08T22:13Z,401871060,2026,2,11,2026-11-14T20:00Z,Delaware,Florida International,False,anchored,52.2,53.5,50.5,1.3,under,small,54.5,40.0,W,W,-1.0,2026-11-01,,-1.7,,,,,W,-4.0,
+2026-11-08T22:13Z,401864538,2026,2,11,2026-11-15T00:00Z,Air Force,San José State,False,points,44.31,47.5,49.5,3.19,under,strong,48.5,27.0,W,W,-1.0,2026-11-01,,5.19,,,,,W,1.0,
+2026-11-08T22:13Z,401864538,2026,2,11,2026-11-15T00:00Z,Air Force,San José State,False,anchored,46.86,47.5,49.5,0.64,under,small,48.5,27.0,W,W,-1.0,2026-11-01,,2.64,,,,,W,1.0,
+2026-11-08T22:13Z,401864537,2026,2,11,2026-11-15T04:00Z,Hawai'i,North Dakota State,False,points,37.71,39.5,42.5,1.79,under,lean,39.5,34.0,W,W,-0.0,2026-11-01,,4.79,,,,,W,3.0,
+2026-11-08T22:13Z,401864537,2026,2,11,2026-11-15T04:00Z,Hawai'i,North Dakota State,False,anchored,39.14,39.5,42.5,0.36,under,small,39.5,34.0,W,W,-0.0,2026-11-01,,3.36,,,,,W,3.0,
+2026-11-12T00:48Z,401856872,2026,2,12,2026-11-21T05:00Z,TCU,Utah,False,points,43.26,44.5,44.5,1.24,under,small,46.5,55.0,L,L,-2.0,2026-11-10,,1.24,,,,,L,-2.0,
+2026-11-12T00:48Z,401856872,2026,2,12,2026-11-21T05:00Z,TCU,Utah,False,anchored,44.25,44.5,44.5,0.25,under,small,46.5,55.0,L,L,-2.0,2026-11-10,,0.25,,,,,L,-2.0,
+2026-11-12T00:48Z,401858528,2026,2,12,2026-11-21T05:00Z,Michigan,UCLA,False,points,38.99,42.5,42.5,3.51,under,strong,35.5,34.0,W,W,7.0,2026-11-10,,3.51,,,,,W,7.0,
+2026-11-12T00:48Z,401858528,2026,2,12,2026-11-21T05:00Z,Michigan,UCLA,False,anchored,41.8,42.5,42.5,0.7,under,small,35.5,34.0,W,W,7.0,2026-11-10,,0.7,,,,,W,7.0,
+2026-11-12T00:48Z,401858302,2026,2,12,2026-11-21T05:00Z,Miami,Virginia Tech,False,points,68.31,61.5,56.5,6.81,over,strong,61.5,48.0,L,L,0.0,2026-11-10,,11.81,,,,,L,5.0,
+2026-11-12T00:48Z,401858302,2026,2,12,2026-11-21T05:00Z,Miami,Virginia Tech,False,anchored,62.86,61.5,56.5,1.36,over,small,61.5,48.0,L,L,0.0,2026-11-10,,6.36,,,,,L,5.0,
+2026-11-12T00:48Z,401856871,2026,2,12,2026-11-21T05:00Z,Baylor,Texas Tech,False,points,55.46,55.5,55.5,0.04,under,small,57.5,30.0,W,W,-2.0,2026-11-10,,0.04,,,,,W,-2.0,
+2026-11-12T00:48Z,401856871,2026,2,12,2026-11-21T05:00Z,Baylor,Texas Tech,False,anchored,55.49,55.5,55.5,0.01,under,small,57.5,30.0,W,W,-2.0,2026-11-10,,0.01,,,,,W,-2.0,
+2026-11-12T00:48Z,401858531,2026,2,12,2026-11-21T05:00Z,Nebraska,Ohio State,False,points,51.25,47.5,47.5,3.75,over,strong,41.5,59.0,W,W,-6.0,2026-11-10,,3.75,,,,,W,-6.0,
+2026-11-12T00:48Z,401858531,2026,2,12,2026-11-21T05:00Z,Nebraska,Ohio State,False,anchored,48.25,47.5,47.5,0.75,over,small,41.5,59.0,W,W,-6.0,2026-11-10,,0.75,,,,,W,-6.0,
+2026-11-12T00:48Z,401858527,2026,2,12,2026-11-21T19:30Z,Illinois,Iowa,False,points,42.69,43.5,43.5,0.81,under,small,40.5,51.0,L,L,3.0,2026-11-10,,0.81,,,,,L,3.0,
+2026-11-12T00:48Z,401858527,2026,2,12,2026-11-21T19:30Z,Illinois,Iowa,False,anchored,43.34,43.5,43.5,0.16,under,small,40.5,51.0,L,L,3.0,2026-11-10,,0.16,,,,,L,3.0,
+2026-11-12T00:48Z,401856754,2026,2,12,2026-11-21T20:30Z,Tennessee,LSU,False,points,49.62,48.5,57.5,1.12,over,small,45.5,40.0,L,L,-3.0,2026-11-10,,-7.88,,,,,L,-12.0,
+2026-11-12T00:48Z,401856754,2026,2,12,2026-11-21T20:30Z,Tennessee,LSU,False,anchored,48.72,48.5,57.5,0.22,over,small,45.5,40.0,L,L,-3.0,2026-11-10,,-8.78,,,,,L,-12.0,
+2026-11-12T00:48Z,401856753,2026,2,12,2026-11-22T00:30Z,South Carolina,Georgia,False,points,59.49,50.5,50.5,8.99,over,strong,51.5,40.0,L,L,1.0,2026-11-10,,8.99,,,,,L,1.0,
+2026-11-12T00:48Z,401856753,2026,2,12,2026-11-22T00:30Z,South Carolina,Georgia,False,anchored,52.3,50.5,50.5,1.8,over,lean,51.5,40.0,L,L,1.0,2026-11-10,,1.8,,,,,L,1.0,
+2026-11-12T00:48Z,401858307,2026,2,12,2026-11-22T00:30Z,Notre Dame,SMU,False,points,58.21,57.5,56.5,0.71,over,small,55.5,27.0,L,L,-2.0,2026-11-10,,1.71,,,,,L,-1.0,
+2026-11-12T00:48Z,401858307,2026,2,12,2026-11-22T00:30Z,Notre Dame,SMU,False,anchored,57.64,57.5,56.5,0.14,over,small,55.5,27.0,L,L,-2.0,2026-11-10,,1.14,,,,,L,-1.0,
+2026-11-12T00:48Z,401856751,2026,2,12,2026-11-22T00:30Z,Missouri,Kentucky,False,points,53.2,49.5,49.5,3.7,over,strong,49.5,42.0,L,L,0.0,2026-11-10,,3.7,,,,,L,0.0,
+2026-11-12T00:48Z,401856751,2026,2,12,2026-11-22T00:30Z,Missouri,Kentucky,False,anchored,50.24,49.5,49.5,0.74,over,small,49.5,42.0,L,L,0.0,2026-11-10,,0.74,,,,,L,0.0,
+2026-11-15T09:34Z,401866465,2026,2,12,2026-11-17T23:00Z,Western Michigan,Eastern Michigan,False,points,46.14,47.5,47.5,1.36,under,small,46.5,61.0,L,L,1.0,2026-11-14,,1.36,46.5,,3.0,,L,1.0,L
+2026-11-15T09:34Z,401866465,2026,2,12,2026-11-17T23:00Z,Western Michigan,Eastern Michigan,False,anchored,47.23,47.5,47.5,0.27,under,small,46.5,61.0,L,L,1.0,2026-11-14,,0.27,46.5,,3.0,,L,1.0,L
+2026-11-15T09:34Z,401866464,2026,2,12,2026-11-18T00:00Z,Ohio,Ball State,False,points,55.83,50.5,50.5,5.33,over,strong,50.5,63.0,W,W,0.0,2026-11-14,,5.33,49.5,,3.0,,W,0.0,W
+2026-11-15T09:34Z,401866464,2026,2,12,2026-11-18T00:00Z,Ohio,Ball State,False,anchored,51.57,50.5,50.5,1.07,over,small,50.5,63.0,W,W,0.0,2026-11-14,,1.07,49.5,,3.0,,W,0.0,W
+2026-11-15T09:34Z,401866466,2026,2,12,2026-11-18T00:00Z,Kent State,Miami (OH),False,points,49.32,45.5,45.5,3.82,over,strong,45.5,23.0,L,L,0.0,2026-11-14,,3.82,46.5,,3.0,,L,0.0,L
+2026-11-15T09:34Z,401866466,2026,2,12,2026-11-18T00:00Z,Kent State,Miami (OH),False,anchored,46.26,45.5,45.5,0.76,over,small,45.5,23.0,L,L,0.0,2026-11-14,,0.76,46.5,,3.0,,L,0.0,L
+2026-11-15T09:34Z,401866467,2026,2,12,2026-11-19T00:00Z,Massachusetts,Akron,False,points,46.43,45.5,47.5,0.93,over,small,47.5,67.0,W,W,2.0,2026-11-14,,-1.07,44.5,,2.0,,W,0.0,W
+2026-11-15T09:34Z,401866467,2026,2,12,2026-11-19T00:00Z,Massachusetts,Akron,False,anchored,45.69,45.5,47.5,0.19,over,small,47.5,67.0,W,W,2.0,2026-11-14,,-1.81,44.5,,2.0,,W,0.0,W
+2026-11-15T09:34Z,401866469,2026,2,12,2026-11-19T00:30Z,Buffalo,Central Michigan,False,points,41.68,43.5,43.5,1.82,under,lean,47.5,61.0,L,L,-4.0,2026-11-14,,1.82,42.5,,2.0,,L,-4.0,L
+2026-11-15T09:34Z,401866469,2026,2,12,2026-11-19T00:30Z,Buffalo,Central Michigan,False,anchored,43.14,43.5,43.5,0.36,under,small,47.5,61.0,L,L,-4.0,2026-11-14,,0.36,42.5,,2.0,,L,-4.0,L
+2026-11-15T09:34Z,401856869,2026,2,12,2026-11-20T23:00Z,UCF,Iowa State,False,points,56.22,54.5,54.5,1.72,over,lean,50.5,65.0,W,W,-4.0,2026-11-14,,1.72,,,,,W,-4.0,
+2026-11-15T09:34Z,401856869,2026,2,12,2026-11-20T23:00Z,UCF,Iowa State,False,anchored,54.84,54.5,54.5,0.34,over,small,50.5,65.0,W,W,-4.0,2026-11-14,,0.34,,,,,W,-4.0,
+2026-11-15T09:34Z,401858303,2026,2,12,2026-11-21T00:30Z,Duke,Clemson,False,points,37.22,44.5,44.5,7.28,under,strong,41.5,30.0,W,W,3.0,2026-11-14,,7.28,45.5,,2.0,,W,3.0,W
+2026-11-15T09:34Z,401858303,2026,2,12,2026-11-21T00:30Z,Duke,Clemson,False,anchored,43.04,44.5,44.5,1.46,under,small,41.5,30.0,W,W,3.0,2026-11-14,,1.46,45.5,,2.0,,W,3.0,W
+2026-11-15T09:34Z,401858529,2026,2,12,2026-11-21T01:00Z,Michigan State,Oregon,False,points,47.01,44.5,45.5,2.51,over,lean,42.5,52.0,W,W,-2.0,2026-11-14,,1.51,,,,,W,-3.0,
+2026-11-15T09:34Z,401858529,2026,2,12,2026-11-21T01:00Z,Michigan State,Oregon,False,anchored,45.0,44.5,45.5,0.5,over,small,42.5,52.0,W,W,-2.0,2026-11-14,,-0.5,,,,,W,-3.0,
+2026-11-15T09:34Z,401856866,2026,2,12,2026-11-21T05:00Z,Kansas,BYU,False,points,47.26,50.5,50.5,3.24,under,strong,46.5,60.0,L,L,4.0,2026-11-14,,3.24,,,,,L,4.0,
+2026-11-15T09:34Z,401856866,2026,2,12,2026-11-21T05:00Z,Kansas,BYU,False,anchored,49.85,50.5,50.5,0.65,under,small,46.5,60.0,L,L,4.0,2026-11-14,,0.65,,,,,L,4.0,
+2026-11-15T09:34Z,401858310,2026,2,12,2026-11-21T05:00Z,Georgia Tech,Wake Forest,False,points,56.75,56.5,56.5,0.25,over,small,55.5,79.0,W,W,-1.0,2026-11-14,,0.25,57.5,,1.0,,W,-1.0,W
+2026-11-15T09:34Z,401858310,2026,2,12,2026-11-21T05:00Z,Georgia Tech,Wake Forest,False,anchored,56.55,56.5,56.5,0.05,over,small,55.5,79.0,W,W,-1.0,2026-11-14,,0.05,57.5,,1.0,,W,-1.0,W
+2026-11-15T09:34Z,401856755,2026,2,12,2026-11-21T20:30Z,Texas,Arkansas,False,points,42.94,48.5,48.5,5.56,under,strong,46.5,48.0,W,L,2.0,2026-11-14,,5.56,,,,,W,2.0,
+2026-11-15T09:34Z,401856755,2026,2,12,2026-11-21T20:30Z,Texas,Arkansas,False,anchored,47.39,48.5,48.5,1.11,under,small,46.5,48.0,W,L,2.0,2026-11-14,,1.11,,,,,W,2.0,
+2026-11-15T09:34Z,401858535,2026,2,12,2026-11-21T20:30Z,Washington,Indiana,False,points,42.29,43.5,43.5,1.21,under,small,44.5,51.0,L,L,-1.0,2026-11-14,,1.21,,,,,L,-1.0,
+2026-11-15T09:34Z,401858535,2026,2,12,2026-11-21T20:30Z,Washington,Indiana,False,anchored,43.26,43.5,43.5,0.24,under,small,44.5,51.0,L,L,-1.0,2026-11-14,,0.24,,,,,L,-1.0,
+2026-11-15T17:14Z,401862830,2026,2,12,2026-11-20T00:30Z,Temple,Rice,False,points,51.03,47.5,47.5,3.53,over,strong,51.5,58.0,W,W,4.0,2026-11-14,,3.53,,,,,W,4.0,
+2026-11-15T17:14Z,401862830,2026,2,12,2026-11-20T00:30Z,Temple,Rice,False,anchored,48.21,47.5,47.5,0.71,over,small,51.5,58.0,W,W,4.0,2026-11-14,,0.71,,,,,W,4.0,
+2026-11-15T17:14Z,401866468,2026,2,12,2026-11-21T00:30Z,Toledo,Bowling Green,False,points,54.46,47.5,47.5,6.96,over,strong,45.5,19.0,L,L,-2.0,2026-11-14,,6.96,,,,,L,-2.0,
+2026-11-15T17:14Z,401866468,2026,2,12,2026-11-21T00:30Z,Toledo,Bowling Green,False,anchored,48.89,47.5,47.5,1.39,over,small,45.5,19.0,L,L,-2.0,2026-11-14,,1.39,,,,,L,-2.0,
+2026-11-15T17:14Z,401864545,2026,2,12,2026-11-21T01:00Z,Air Force,UTEP,False,points,49.75,46.5,46.5,3.25,over,strong,48.5,55.0,W,W,2.0,2026-11-14,,3.25,,,,,W,2.0,
+2026-11-15T17:14Z,401864545,2026,2,12,2026-11-21T01:00Z,Air Force,UTEP,False,anchored,47.15,46.5,46.5,0.65,over,small,48.5,55.0,W,W,2.0,2026-11-14,,0.65,,,,,W,2.0,
+2026-11-15T17:14Z,401864542,2026,2,12,2026-11-21T02:00Z,Wyoming,New Mexico,False,points,42.75,38.5,38.5,4.25,over,strong,37.5,41.0,W,W,-1.0,2026-11-14,,4.25,,,,,W,-1.0,
+2026-11-15T17:14Z,401864542,2026,2,12,2026-11-21T02:00Z,Wyoming,New Mexico,False,anchored,39.35,38.5,38.5,0.85,over,small,37.5,41.0,W,W,-1.0,2026-11-14,,0.85,,,,,W,-1.0,
+2026-11-15T17:14Z,401862835,2026,2,12,2026-11-21T05:00Z,Tulane,North Texas,False,points,61.87,60.5,60.5,1.37,over,small,55.5,52.0,L,L,-5.0,2026-11-14,,1.37,,,,,L,-5.0,
+2026-11-15T17:14Z,401862835,2026,2,12,2026-11-21T05:00Z,Tulane,North Texas,False,anchored,60.77,60.5,60.5,0.27,over,small,55.5,52.0,L,L,-5.0,2026-11-14,,0.27,,,,,L,-5.0,
+2026-11-15T17:14Z,401856748,2026,2,12,2026-11-21T17:00Z,Florida,Vanderbilt,False,points,50.98,48.5,48.5,2.48,over,lean,46.5,61.0,W,W,-2.0,2026-11-14,,2.48,,,,,W,-2.0,
+2026-11-15T17:14Z,401856748,2026,2,12,2026-11-21T17:00Z,Florida,Vanderbilt,False,anchored,49.0,48.5,48.5,0.5,over,small,46.5,61.0,W,W,-2.0,2026-11-14,,0.5,,,,,W,-2.0,
+2026-11-15T17:14Z,401856867,2026,2,12,2026-11-21T17:00Z,Cincinnati,Colorado,False,points,52.97,60.5,59.5,7.53,under,strong,57.5,63.0,L,L,3.0,2026-11-14,,6.53,,,,,L,2.0,
+2026-11-15T17:14Z,401856867,2026,2,12,2026-11-21T17:00Z,Cincinnati,Colorado,False,anchored,58.99,60.5,59.5,1.51,under,lean,57.5,63.0,L,L,3.0,2026-11-14,,0.51,,,,,L,2.0,
+2026-11-15T17:14Z,401858309,2026,2,12,2026-11-21T17:00Z,Boston College,Syracuse,False,points,50.4,50.5,50.5,0.1,under,small,52.5,42.0,W,W,-2.0,2026-11-14,,0.1,,,,,W,-2.0,
+2026-11-15T17:14Z,401858309,2026,2,12,2026-11-21T17:00Z,Boston College,Syracuse,False,anchored,50.48,50.5,50.5,0.02,under,small,52.5,42.0,W,W,-2.0,2026-11-14,,0.02,,,,,W,-2.0,
+2026-11-15T17:14Z,401858530,2026,2,12,2026-11-21T17:00Z,Minnesota,Northwestern,False,points,49.33,43.5,43.5,5.83,over,strong,41.5,37.0,L,L,-2.0,2026-11-14,,5.83,,,,,L,-2.0,
+2026-11-15T17:14Z,401858530,2026,2,12,2026-11-21T17:00Z,Minnesota,Northwestern,False,anchored,44.67,43.5,43.5,1.17,over,small,41.5,37.0,L,L,-2.0,2026-11-14,,1.17,,,,,L,-2.0,
+2026-11-15T17:14Z,401858533,2026,2,12,2026-11-21T17:00Z,Purdue,Wisconsin,False,points,49.75,44.5,44.5,5.25,over,strong,46.5,52.0,W,W,2.0,2026-11-14,,5.25,,,,,W,2.0,
+2026-11-15T17:14Z,401858533,2026,2,12,2026-11-21T17:00Z,Purdue,Wisconsin,False,anchored,45.55,44.5,44.5,1.05,over,small,46.5,52.0,W,W,2.0,2026-11-14,,1.05,,,,,W,2.0,
+2026-11-15T17:14Z,401862831,2026,2,12,2026-11-21T17:00Z,Army,East Carolina,False,points,49.14,42.5,42.5,6.64,over,strong,46.5,16.0,L,L,4.0,2026-11-14,,6.64,,,,,L,4.0,
+2026-11-15T17:14Z,401862831,2026,2,12,2026-11-21T17:00Z,Army,East Carolina,False,anchored,43.83,42.5,42.5,1.33,over,small,46.5,16.0,L,L,4.0,2026-11-14,,1.33,,,,,L,4.0,
+2026-11-15T17:14Z,401862834,2026,2,12,2026-11-21T17:00Z,Navy,Memphis,False,points,65.96,64.5,64.5,1.46,over,small,67.5,72.0,W,W,3.0,2026-11-14,,1.46,,,,,W,3.0,
+2026-11-15T17:14Z,401862834,2026,2,12,2026-11-21T17:00Z,Navy,Memphis,False,anchored,64.79,64.5,64.5,0.29,over,small,67.5,72.0,W,W,3.0,2026-11-14,,0.29,,,,,W,3.0,
+2026-11-15T17:14Z,401856868,2026,2,12,2026-11-21T18:00Z,West Virginia,Houston,False,points,67.84,71.5,71.5,3.66,under,strong,70.5,65.0,W,W,1.0,2026-11-14,,3.66,,,,,W,1.0,
+2026-11-15T17:14Z,401856868,2026,2,12,2026-11-21T18:00Z,West Virginia,Houston,False,anchored,70.77,71.5,71.5,0.73,under,small,70.5,65.0,W,W,1.0,2026-11-14,,0.73,,,,,W,1.0,
+2026-11-15T17:14Z,401871080,2026,2,12,2026-11-21T18:00Z,Liberty,Western Kentucky,False,points,52.61,52.5,52.5,0.11,over,small,53.5,59.0,W,W,1.0,2026-11-14,,0.11,,,,,W,1.0,
+2026-11-15T17:14Z,401871080,2026,2,12,2026-11-21T18:00Z,Liberty,Western Kentucky,False,anchored,52.52,52.5,52.5,0.02,over,small,53.5,59.0,W,W,1.0,2026-11-14,,0.02,,,,,W,1.0,
+2026-11-15T17:14Z,401862832,2026,2,12,2026-11-21T19:00Z,Tulsa,Charlotte,False,points,53.88,52.5,52.5,1.38,over,small,51.5,56.0,W,W,-1.0,2026-11-14,,1.38,,,,,W,-1.0,
+2026-11-15T17:14Z,401862832,2026,2,12,2026-11-21T19:00Z,Tulsa,Charlotte,False,anchored,52.78,52.5,52.5,0.28,over,small,51.5,56.0,W,W,-1.0,2026-11-14,,0.28,,,,,W,-1.0,
+2026-11-15T17:14Z,401871079,2026,2,12,2026-11-21T19:00Z,Jacksonville State,Missouri State,False,points,53.81,53.5,53.5,0.31,over,small,52.5,45.0,L,L,-1.0,2026-11-14,,0.31,,,,,L,-1.0,
+2026-11-15T17:14Z,401871079,2026,2,12,2026-11-21T19:00Z,Jacksonville State,Missouri State,False,anchored,53.56,53.5,53.5,0.06,over,small,52.5,45.0,L,L,-1.0,2026-11-14,,0.06,,,,,L,-1.0,
+2026-11-15T17:14Z,401871081,2026,2,12,2026-11-21T19:00Z,Sam Houston,Middle Tennessee,False,points,50.13,49.5,49.5,0.63,over,small,48.5,59.0,W,W,-1.0,2026-11-14,,0.63,,,,,W,-1.0,
+2026-11-15T17:14Z,401871081,2026,2,12,2026-11-21T19:00Z,Sam Houston,Middle Tennessee,False,anchored,49.63,49.5,49.5,0.13,over,small,48.5,59.0,W,W,-1.0,2026-11-14,,0.13,,,,,W,-1.0,
+2026-11-15T17:14Z,401862833,2026,2,12,2026-11-21T19:30Z,Florida Atlantic,South Florida,False,points,64.39,68.5,69.5,4.11,under,strong,63.5,49.0,W,W,5.0,2026-11-14,,5.11,,,,,W,6.0,
+2026-11-15T17:14Z,401862833,2026,2,12,2026-11-21T19:30Z,Florida Atlantic,South Florida,False,anchored,67.68,68.5,69.5,0.82,under,small,63.5,49.0,W,W,5.0,2026-11-14,,1.82,,,,,W,6.0,
+2026-11-15T17:14Z,401869929,2026,2,12,2026-11-21T19:30Z,App State,UL Monroe,False,points,49.89,50.5,50.5,0.61,under,small,50.5,33.0,W,W,-0.0,2026-11-14,,0.61,,,,,W,-0.0,
+2026-11-15T17:14Z,401869929,2026,2,12,2026-11-21T19:30Z,App State,UL Monroe,False,anchored,50.38,50.5,50.5,0.12,under,small,50.5,33.0,W,W,-0.0,2026-11-14,,0.12,,,,,W,-0.0,
+2026-11-15T17:14Z,401869946,2026,2,12,2026-11-21T20:00Z,Louisiana,Coastal Carolina,False,points,47.72,50.5,50.5,2.78,under,lean,49.5,62.0,L,L,1.0,2026-11-14,,2.78,,,,,L,1.0,
+2026-11-15T17:14Z,401869946,2026,2,12,2026-11-21T20:00Z,Louisiana,Coastal Carolina,False,anchored,49.94,50.5,50.5,0.56,under,small,49.5,62.0,L,L,1.0,2026-11-14,,0.56,,,,,L,1.0,
+2026-11-15T17:14Z,401871077,2026,2,12,2026-11-21T20:00Z,New Mexico State,Delaware,False,points,54.72,53.5,53.5,1.22,over,small,53.5,72.0,W,W,0.0,2026-11-14,,1.22,,,,,W,0.0,
+2026-11-15T17:14Z,401871077,2026,2,12,2026-11-21T20:00Z,New Mexico State,Delaware,False,anchored,53.74,53.5,53.5,0.24,over,small,53.5,72.0,W,W,0.0,2026-11-14,,0.24,,,,,W,0.0,
+2026-11-15T17:14Z,401871078,2026,2,12,2026-11-21T20:00Z,Kennesaw State,Florida International,False,points,37.88,43.5,42.5,5.62,under,strong,44.5,59.0,L,L,-1.0,2026-11-14,,4.62,,,,,L,-2.0,
+2026-11-15T17:14Z,401871078,2026,2,12,2026-11-21T20:00Z,Kennesaw State,Florida International,False,anchored,42.38,43.5,42.5,1.12,under,small,44.5,59.0,L,L,-1.0,2026-11-14,,0.12,,,,,L,-2.0,
+2026-11-15T17:14Z,401858304,2026,2,12,2026-11-21T20:30Z,Florida State,NC State,False,points,59.13,54.5,54.5,4.63,over,strong,56.5,38.0,L,L,2.0,2026-11-14,,4.63,,,,,L,2.0,
+2026-11-15T17:14Z,401858304,2026,2,12,2026-11-21T20:30Z,Florida State,NC State,False,anchored,55.43,54.5,54.5,0.93,over,small,56.5,38.0,L,L,2.0,2026-11-14,,0.93,,,,,L,2.0,
+2026-11-15T17:14Z,401858532,2026,2,12,2026-11-21T20:30Z,Penn State,Rutgers,False,points,56.43,49.5,49.5,6.93,over,strong,48.5,49.0,L,W,-1.0,2026-11-14,,6.93,,,,,L,-1.0,
+2026-11-15T17:14Z,401858532,2026,2,12,2026-11-21T20:30Z,Penn State,Rutgers,False,anchored,50.89,49.5,49.5,1.39,over,small,48.5,49.0,L,W,-1.0,2026-11-14,,1.39,,,,,L,-1.0,
+2026-11-15T17:14Z,401861968,2026,2,12,2026-11-21T20:30Z,UConn,Old Dominion,False,points,48.58,48.5,48.5,0.08,over,small,47.5,50.0,W,W,-1.0,2026-11-14,,0.08,,,,,W,-1.0,
+2026-11-15T17:14Z,401861968,2026,2,12,2026-11-21T20:30Z,UConn,Old Dominion,False,anchored,48.52,48.5,48.5,0.02,over,small,47.5,50.0,W,W,-1.0,2026-11-14,,0.02,,,,,W,-1.0,
+2026-11-15T17:14Z,401864543,2026,2,12,2026-11-21T21:00Z,North Dakota State,Northern Illinois,False,points,45.38,47.5,48.5,2.12,under,lean,46.5,56.0,L,L,1.0,2026-11-14,,3.12,,,,,L,2.0,
+2026-11-15T17:14Z,401864543,2026,2,12,2026-11-21T21:00Z,North Dakota State,Northern Illinois,False,anchored,47.08,47.5,48.5,0.42,under,small,46.5,56.0,L,L,1.0,2026-11-14,,1.42,,,,,L,2.0,
+2026-11-15T17:14Z,401869953,2026,2,12,2026-11-21T21:00Z,Troy,Georgia Southern,False,points,43.64,47.5,47.5,3.86,under,strong,47.5,52.0,L,L,-0.0,2026-11-14,,3.86,,,,,L,-0.0,
+2026-11-15T17:14Z,401869953,2026,2,12,2026-11-21T21:00Z,Troy,Georgia Southern,False,anchored,46.73,47.5,47.5,0.77,under,small,47.5,52.0,L,L,-0.0,2026-11-14,,0.77,,,,,L,-0.0,
+2026-11-15T17:14Z,401869958,2026,2,12,2026-11-21T21:00Z,Marshall,Georgia State,False,points,58.64,57.5,57.5,1.14,over,small,56.5,55.0,L,L,-1.0,2026-11-14,,1.14,,,,,L,-1.0,
+2026-11-15T17:14Z,401869958,2026,2,12,2026-11-21T21:00Z,Marshall,Georgia State,False,anchored,57.73,57.5,57.5,0.23,over,small,56.5,55.0,L,L,-1.0,2026-11-14,,0.23,,,,,L,-1.0,
+2026-11-15T17:14Z,401871101,2026,2,12,2026-11-21T21:00Z,Southern Miss,South Alabama,False,points,69.46,62.5,62.5,6.96,over,strong,65.5,75.0,W,W,3.0,2026-11-14,,6.96,,,,,W,3.0,
+2026-11-15T17:14Z,401871101,2026,2,12,2026-11-21T21:00Z,Southern Miss,South Alabama,False,anchored,63.89,62.5,62.5,1.39,over,small,65.5,75.0,W,W,3.0,2026-11-14,,1.39,,,,,W,3.0,
+2026-11-15T17:14Z,401860920,2026,2,12,2026-11-21T23:00Z,Texas State,Washington State,False,points,58.26,57.5,57.5,0.76,over,small,61.5,56.0,L,L,4.0,2026-11-14,,0.76,,,,,L,4.0,
+2026-11-15T17:14Z,401860920,2026,2,12,2026-11-21T23:00Z,Texas State,Washington State,False,anchored,57.65,57.5,57.5,0.15,over,small,61.5,56.0,L,L,4.0,2026-11-14,,0.15,,,,,L,4.0,
+2026-11-15T17:14Z,401858534,2026,2,12,2026-11-21T23:15Z,USC,Maryland,False,points,59.98,56.5,56.5,3.48,over,strong,56.5,56.0,L,L,0.0,2026-11-14,,3.48,,,,,L,0.0,
+2026-11-15T17:14Z,401858534,2026,2,12,2026-11-21T23:15Z,USC,Maryland,False,anchored,57.2,56.5,56.5,0.7,over,small,56.5,56.0,L,L,0.0,2026-11-14,,0.7,,,,,L,0.0,
+2026-11-15T17:14Z,401856865,2026,2,12,2026-11-22T00:00Z,Kansas State,Arizona,False,points,56.97,50.5,50.5,6.47,over,strong,53.5,63.0,W,W,3.0,2026-11-14,,6.47,,,,,W,3.0,
+2026-11-15T17:14Z,401856865,2026,2,12,2026-11-22T00:00Z,Kansas State,Arizona,False,anchored,51.79,50.5,50.5,1.29,over,small,53.5,63.0,W,W,3.0,2026-11-14,,1.29,,,,,W,3.0,
+2026-11-15T17:14Z,401864544,2026,2,12,2026-11-22T00:00Z,San José State,UNLV,False,points,42.9,49.5,49.5,6.6,under,strong,47.5,46.0,W,W,2.0,2026-11-14,,6.6,,,,,W,2.0,
+2026-11-15T17:14Z,401864544,2026,2,12,2026-11-22T00:00Z,San José State,UNLV,False,anchored,48.18,49.5,49.5,1.32,under,small,47.5,46.0,W,W,2.0,2026-11-14,,1.32,,,,,W,2.0,
+2026-11-15T17:14Z,401869938,2026,2,12,2026-11-22T00:00Z,Louisiana Tech,Arkansas State,False,points,55.57,50.5,50.5,5.07,over,strong,54.5,51.0,W,L,4.0,2026-11-14,,5.07,,,,,W,4.0,
+2026-11-15T17:14Z,401869938,2026,2,12,2026-11-22T00:00Z,Louisiana Tech,Arkansas State,False,anchored,51.51,50.5,50.5,1.01,over,small,54.5,51.0,W,L,4.0,2026-11-14,,1.01,,,,,W,4.0,
+2026-11-15T17:14Z,401858308,2026,2,12,2026-11-22T00:30Z,California,Stanford,False,points,54.64,54.5,55.5,0.14,over,small,55.5,72.0,W,W,1.0,2026-11-14,,-0.86,,,,,W,0.0,
+2026-11-15T17:14Z,401858308,2026,2,12,2026-11-22T00:30Z,California,Stanford,False,anchored,54.53,54.5,55.5,0.03,over,small,55.5,72.0,W,W,1.0,2026-11-14,,-0.97,,,,,W,0.0,
+2026-11-15T17:14Z,401860918,2026,2,12,2026-11-22T00:30Z,Fresno State,Colorado State,False,points,73.02,61.5,61.5,11.52,over,strong,66.5,91.0,W,W,5.0,2026-11-14,,11.52,,,,,W,5.0,
+2026-11-15T17:14Z,401860918,2026,2,12,2026-11-22T00:30Z,Fresno State,Colorado State,False,anchored,63.8,61.5,61.5,2.3,over,lean,66.5,91.0,W,W,5.0,2026-11-14,,2.3,,,,,W,5.0,
+2026-11-15T17:14Z,401862836,2026,2,12,2026-11-22T01:00Z,UAB,UTSA,False,points,49.02,53.5,53.5,4.48,under,strong,49.5,36.0,W,W,4.0,2026-11-14,,4.48,,,,,W,4.0,
+2026-11-15T17:14Z,401862836,2026,2,12,2026-11-22T01:00Z,UAB,UTSA,False,anchored,52.6,53.5,53.5,0.9,under,small,49.5,36.0,W,W,4.0,2026-11-14,,0.9,,,,,W,4.0,
+2026-11-15T17:14Z,401860925,2026,2,12,2026-11-22T02:30Z,Boise State,San Diego State,False,points,64.46,62.5,62.5,1.96,over,lean,60.5,42.0,L,L,-2.0,2026-11-14,,1.96,,,,,L,-2.0,
+2026-11-15T17:14Z,401860925,2026,2,12,2026-11-22T02:30Z,Boise State,San Diego State,False,anchored,62.89,62.5,62.5,0.39,over,small,60.5,42.0,L,L,-2.0,2026-11-14,,0.39,,,,,L,-2.0,
+2026-11-15T17:14Z,401856870,2026,2,12,2026-11-22T03:15Z,Arizona State,Oklahoma State,False,points,68.73,62.5,62.5,6.23,over,strong,59.5,57.0,L,L,-3.0,2026-11-14,,6.23,,,,,L,-3.0,
+2026-11-15T17:14Z,401856870,2026,2,12,2026-11-22T03:15Z,Arizona State,Oklahoma State,False,anchored,63.75,62.5,62.5,1.25,over,small,59.5,57.0,L,L,-3.0,2026-11-14,,1.25,,,,,L,-3.0,
+2026-11-15T17:14Z,401860919,2026,2,12,2026-11-22T03:30Z,Oregon State,Utah State,False,points,44.94,49.5,49.5,4.56,under,strong,51.5,55.0,L,L,-2.0,2026-11-14,,4.56,,,,,L,-2.0,
+2026-11-15T17:14Z,401860919,2026,2,12,2026-11-22T03:30Z,Oregon State,Utah State,False,anchored,48.59,49.5,49.5,0.91,under,small,51.5,55.0,L,L,-2.0,2026-11-14,,0.91,,,,,L,-2.0,
+2026-11-15T17:14Z,401864541,2026,2,12,2026-11-22T03:30Z,Nevada,Hawai'i,False,points,39.7,42.5,42.5,2.8,under,lean,40.5,24.0,W,W,2.0,2026-11-14,,2.8,,,,,W,2.0,
+2026-11-15T17:14Z,401864541,2026,2,12,2026-11-22T03:30Z,Nevada,Hawai'i,False,anchored,41.94,42.5,42.5,0.56,under,small,40.5,24.0,W,W,2.0,2026-11-14,,0.56,,,,,W,2.0,
+2026-11-15T21:42Z,401858306,2026,2,12,2026-11-21T05:00Z,Louisville,Pittsburgh,False,points,54.21,51.5,51.5,2.71,over,lean,50.5,52.0,W,W,-1.0,2026-11-14,,2.71,51.5,,4.0,,W,-1.0,W
+2026-11-15T21:42Z,401858306,2026,2,12,2026-11-21T05:00Z,Louisville,Pittsburgh,False,anchored,52.04,51.5,51.5,0.54,over,small,50.5,52.0,W,W,-1.0,2026-11-14,,0.54,51.5,,4.0,,W,-1.0,W
+2026-11-15T21:42Z,401856752,2026,2,12,2026-11-21T17:00Z,Oklahoma,Texas A&M,False,points,34.56,38.5,51.5,3.94,under,strong,36.5,35.0,W,W,2.0,2026-11-14,,16.94,,,,,W,15.0,
+2026-11-15T21:42Z,401856752,2026,2,12,2026-11-21T17:00Z,Oklahoma,Texas A&M,False,anchored,37.71,38.5,51.5,0.79,under,small,36.5,35.0,W,W,2.0,2026-11-14,,13.79,,,,,W,15.0,
+2026-11-15T21:42Z,401858305,2026,2,12,2026-11-21T17:30Z,Virginia,North Carolina,False,points,42.32,43.5,43.5,1.18,under,small,41.5,65.0,L,L,2.0,2026-11-14,,1.18,43.5,,4.0,,L,2.0,L
+2026-11-15T21:42Z,401858305,2026,2,12,2026-11-21T17:30Z,Virginia,North Carolina,False,anchored,43.26,43.5,43.5,0.24,under,small,41.5,65.0,L,L,2.0,2026-11-14,,0.24,43.5,,4.0,,L,2.0,L
+2026-11-16T06:08Z,401858313,2026,2,13,2026-11-28T05:00Z,North Carolina,NC State,False,points,52.58,55.5,55.5,2.92,under,lean,53.5,,,,,2026-11-14,,2.92,,,,,,,
+2026-11-16T06:08Z,401858313,2026,2,13,2026-11-28T05:00Z,North Carolina,NC State,False,anchored,54.92,55.5,55.5,0.58,under,small,53.5,,,,,2026-11-14,,0.58,,,,,,,
+2026-11-19T00:28Z,401856879,2026,2,13,2026-11-27T01:00Z,Texas Tech,TCU,False,points,45.8,47.5,55.5,1.7,under,lean,46.5,75.0,L,L,1.0,2026-11-14,,9.7,,,,,L,9.0,
+2026-11-19T00:28Z,401856879,2026,2,13,2026-11-27T01:00Z,Texas Tech,TCU,False,anchored,47.16,47.5,55.5,0.34,under,small,46.5,75.0,L,L,1.0,2026-11-14,,8.34,,,,,L,9.0,
+2026-11-19T00:28Z,401858536,2026,2,13,2026-11-27T17:00Z,Iowa,Nebraska,False,points,36.69,38.5,38.5,1.81,under,lean,40.5,38.0,W,W,-2.0,2026-11-14,,1.81,,,,,W,-2.0,
+2026-11-19T00:28Z,401858536,2026,2,13,2026-11-27T17:00Z,Iowa,Nebraska,False,anchored,38.14,38.5,38.5,0.36,under,small,40.5,38.0,W,W,-2.0,2026-11-14,,0.36,,,,,W,-2.0,
+2026-11-19T00:28Z,401856756,2026,2,13,2026-11-28T00:30Z,Texas A&M,Texas,False,points,39.14,41.5,53.5,2.36,under,lean,41.5,22.0,W,W,-0.0,2026-11-14,,14.36,,,,,W,12.0,
+2026-11-19T00:28Z,401856756,2026,2,13,2026-11-28T00:30Z,Texas A&M,Texas,False,anchored,41.03,41.5,53.5,0.47,under,small,41.5,22.0,W,W,-0.0,2026-11-14,,12.47,,,,,W,12.0,
+2026-11-19T00:28Z,401856757,2026,2,13,2026-11-28T05:00Z,Alabama,Auburn,False,points,52.88,50.5,52.5,2.38,over,lean,51.5,,,,,2026-11-14,,0.38,,,,,,,
+2026-11-19T00:28Z,401856757,2026,2,13,2026-11-28T05:00Z,Alabama,Auburn,False,anchored,50.98,50.5,52.5,0.48,over,small,51.5,,,,,2026-11-14,,-1.52,,,,,,,
+2026-11-19T00:28Z,401858312,2026,2,13,2026-11-28T05:00Z,Wake Forest,Duke,False,points,50.73,52.5,52.5,1.77,under,lean,55.5,,,,,2026-11-14,,1.77,,,,,,,
+2026-11-19T00:28Z,401858312,2026,2,13,2026-11-28T05:00Z,Wake Forest,Duke,False,anchored,52.15,52.5,52.5,0.35,under,small,55.5,,,,,2026-11-14,,0.35,,,,,,,
+2026-11-19T00:28Z,401858541,2026,2,13,2026-11-28T05:00Z,Oregon,Washington,False,points,51.03,48.5,54.5,2.53,over,lean,51.5,,,,,2026-11-14,,-3.47,,,,,,,
+2026-11-19T00:28Z,401858541,2026,2,13,2026-11-28T05:00Z,Oregon,Washington,False,anchored,49.01,48.5,54.5,0.51,over,small,51.5,,,,,2026-11-14,,-5.49,,,,,,,
+2026-11-19T00:28Z,401856761,2026,2,13,2026-11-28T05:00Z,Kentucky,Louisville,False,points,60.14,54.5,54.5,5.64,over,strong,53.5,,,,,2026-11-14,,5.64,,,,,,,
+2026-11-19T00:28Z,401856761,2026,2,13,2026-11-28T05:00Z,Kentucky,Louisville,False,anchored,55.63,54.5,54.5,1.13,over,small,53.5,,,,,2026-11-14,,1.13,,,,,,,
+2026-11-19T00:28Z,401858314,2026,2,13,2026-11-28T17:00Z,Syracuse,Notre Dame,False,points,56.61,54.5,54.5,2.11,over,lean,53.5,,,,,2026-11-14,,2.11,,,,,,,
+2026-11-19T00:28Z,401858314,2026,2,13,2026-11-28T17:00Z,Syracuse,Notre Dame,False,anchored,54.92,54.5,54.5,0.42,over,small,53.5,,,,,2026-11-14,,0.42,,,,,,,
+2026-11-19T00:28Z,401858540,2026,2,13,2026-11-28T17:00Z,Ohio State,Michigan,False,points,43.98,41.5,46.5,2.48,over,lean,37.5,,,,,2026-11-14,,-2.52,,,,,,,
+2026-11-19T00:28Z,401858540,2026,2,13,2026-11-28T17:00Z,Ohio State,Michigan,False,anchored,42.0,41.5,46.5,0.5,over,small,37.5,,,,,2026-11-14,,-4.5,,,,,,,
+2026-11-19T00:28Z,401858543,2026,2,13,2026-11-28T20:30Z,UCLA,USC,False,points,52.65,52.5,55.5,0.15,over,small,45.5,,,,,2026-11-14,,-2.85,,,,,,,
+2026-11-19T00:28Z,401858543,2026,2,13,2026-11-28T20:30Z,UCLA,USC,False,anchored,52.53,52.5,55.5,0.03,over,small,45.5,,,,,2026-11-14,,-2.97,,,,,,,
+2026-11-19T00:28Z,401856763,2026,2,13,2026-11-28T21:15Z,Missouri,Oklahoma,False,points,43.3,42.5,42.5,0.8,over,small,41.5,,,,,2026-11-14,,0.8,,,,,,,
+2026-11-19T00:28Z,401856763,2026,2,13,2026-11-28T21:15Z,Missouri,Oklahoma,False,anchored,42.66,42.5,42.5,0.16,over,small,41.5,,,,,2026-11-14,,0.16,,,,,,,
+2026-11-22T02:18Z,401866470,2026,2,13,2026-11-25T00:00Z,Eastern Michigan,Kent State,False,points,43.98,46.5,46.5,2.52,under,lean,46.5,29.0,W,W,-0.0,2026-11-14,,2.52,45.5,,1.0,,W,-0.0,W
+2026-11-22T02:18Z,401866470,2026,2,13,2026-11-25T00:00Z,Eastern Michigan,Kent State,False,anchored,46.0,46.5,46.5,0.5,under,small,46.5,29.0,W,W,-0.0,2026-11-14,,0.5,45.5,,1.0,,W,-0.0,W
+2026-11-22T02:18Z,401866471,2026,2,13,2026-11-25T00:00Z,Western Michigan,Miami (OH),False,points,49.39,46.5,46.5,2.89,over,lean,45.5,52.0,W,W,-1.0,2026-11-14,,2.89,47.5,,1.0,,W,-1.0,W
+2026-11-22T02:18Z,401866471,2026,2,13,2026-11-25T00:00Z,Western Michigan,Miami (OH),False,anchored,47.08,46.5,46.5,0.58,over,small,45.5,52.0,W,W,-1.0,2026-11-14,,0.58,47.5,,1.0,,W,-1.0,W
+2026-11-22T02:18Z,401856762,2026,2,13,2026-11-27T17:00Z,Ole Miss,Mississippi State,False,points,59.65,57.5,57.5,2.15,over,lean,56.5,58.0,W,W,-1.0,2026-11-14,,2.15,,,,,W,-1.0,
+2026-11-22T02:18Z,401856762,2026,2,13,2026-11-27T17:00Z,Ole Miss,Mississippi State,False,anchored,57.93,57.5,57.5,0.43,over,small,56.5,58.0,W,W,-1.0,2026-11-14,,0.43,,,,,W,-1.0,
+2026-11-22T02:18Z,401866472,2026,2,13,2026-11-27T17:00Z,Akron,Buffalo,False,points,53.36,49.5,49.5,3.86,over,strong,48.5,26.0,L,L,-1.0,2026-11-14,,3.86,48.5,,1.0,,L,-1.0,L
+2026-11-22T02:18Z,401866472,2026,2,13,2026-11-27T17:00Z,Akron,Buffalo,False,anchored,50.27,49.5,49.5,0.77,over,small,48.5,26.0,L,L,-1.0,2026-11-14,,0.77,48.5,,1.0,,L,-1.0,L
+2026-11-22T02:18Z,401858537,2026,2,13,2026-11-28T17:30Z,Northwestern,Illinois,False,points,49.57,47.5,52.5,2.07,over,lean,48.5,,,,,2026-11-14,,-2.93,,,,,,,
+2026-11-22T02:18Z,401858537,2026,2,13,2026-11-28T17:30Z,Northwestern,Illinois,False,anchored,47.91,47.5,52.5,0.41,over,small,48.5,,,,,2026-11-14,,-4.59,,,,,,,
+2026-11-22T12:39Z,401856759,2026,2,13,2026-11-27T20:30Z,Florida State,Florida,False,points,57.34,54.5,52.5,2.84,over,lean,54.5,36.0,L,L,0.0,2026-11-14,,4.84,,,,,L,2.0,
+2026-11-22T12:39Z,401856759,2026,2,13,2026-11-27T20:30Z,Florida State,Florida,False,anchored,55.07,54.5,52.5,0.57,over,small,54.5,36.0,L,L,0.0,2026-11-14,,2.57,,,,,L,2.0,
+2026-11-22T12:39Z,401856764,2026,2,13,2026-11-28T20:00Z,Clemson,South Carolina,False,points,44.59,42.5,53.5,2.09,over,lean,42.5,,,,,2026-11-14,,-8.91,,,,,,,
+2026-11-22T12:39Z,401856764,2026,2,13,2026-11-28T20:00Z,Clemson,South Carolina,False,anchored,42.92,42.5,53.5,0.42,over,small,42.5,,,,,2026-11-14,,-10.58,,,,,,,
+2026-11-22T12:39Z,401858317,2026,2,13,2026-11-28T20:00Z,Virginia Tech,Virginia,False,points,52.34,53.5,53.5,1.16,under,small,50.5,,,,,2026-11-14,,1.16,,,,,,,
+2026-11-22T12:39Z,401858317,2026,2,13,2026-11-28T20:00Z,Virginia Tech,Virginia,False,anchored,53.27,53.5,53.5,0.23,under,small,50.5,,,,,2026-11-14,,0.23,,,,,,,
+2026-11-22T12:39Z,401856765,2026,2,13,2026-11-29T00:00Z,Vanderbilt,Tennessee,False,points,43.34,44.5,57.5,1.16,under,small,42.5,,,,,2026-11-14,,14.16,,,,,,,
+2026-11-22T12:39Z,401856765,2026,2,13,2026-11-29T00:00Z,Vanderbilt,Tennessee,False,anchored,44.27,44.5,57.5,0.23,under,small,42.5,,,,,2026-11-14,,13.23,,,,,,,
+2026-11-22T20:45Z,401862840,2026,2,13,2026-11-27T17:00Z,UTSA,Tulsa,False,points,54.85,58.5,58.5,3.65,under,strong,57.5,50.0,W,W,1.0,2026-11-14,,3.65,,,,,W,1.0,
+2026-11-22T20:45Z,401862840,2026,2,13,2026-11-27T17:00Z,UTSA,Tulsa,False,anchored,57.77,58.5,58.5,0.73,under,small,57.5,50.0,W,W,1.0,2026-11-14,,0.73,,,,,W,1.0,
+2026-11-22T20:45Z,401866473,2026,2,13,2026-11-27T17:00Z,Ohio,Toledo,False,points,54.1,49.5,48.5,4.6,over,strong,44.5,65.0,W,W,-5.0,2026-11-14,,5.6,,,,,W,-4.0,
+2026-11-22T20:45Z,401866473,2026,2,13,2026-11-27T17:00Z,Ohio,Toledo,False,anchored,50.42,49.5,48.5,0.92,over,small,44.5,65.0,W,W,-5.0,2026-11-14,,1.92,,,,,W,-4.0,
+2026-11-22T20:45Z,401869930,2026,2,13,2026-11-27T20:00Z,South Alabama,App State,False,points,57.69,56.5,55.5,1.19,over,small,56.5,33.0,L,L,0.0,2026-11-14,,2.19,,,,,L,1.0,
+2026-11-22T20:45Z,401869930,2026,2,13,2026-11-27T20:00Z,South Alabama,App State,False,anchored,56.74,56.5,55.5,0.24,over,small,56.5,33.0,L,L,0.0,2026-11-14,,1.24,,,,,L,1.0,
+2026-11-22T20:45Z,401862838,2026,2,13,2026-11-27T20:30Z,Memphis,Temple,False,points,64.94,64.5,64.5,0.44,over,small,66.5,66.0,W,L,2.0,2026-11-14,,0.44,,,,,W,2.0,
+2026-11-22T20:45Z,401862838,2026,2,13,2026-11-27T20:30Z,Memphis,Temple,False,anchored,64.59,64.5,64.5,0.09,over,small,66.5,66.0,W,L,2.0,2026-11-14,,0.09,,,,,W,2.0,
+2026-11-22T20:45Z,401864549,2026,2,13,2026-11-27T20:30Z,San José State,North Dakota State,False,points,37.25,39.5,39.5,2.25,under,lean,41.5,69.0,L,L,-2.0,2026-11-14,,2.25,,,,,L,-2.0,
+2026-11-22T20:45Z,401864549,2026,2,13,2026-11-27T20:30Z,San José State,North Dakota State,False,anchored,39.05,39.5,39.5,0.45,under,small,41.5,69.0,L,L,-2.0,2026-11-14,,0.45,,,,,L,-2.0,
+2026-11-22T20:45Z,401864546,2026,2,13,2026-11-27T21:30Z,New Mexico,Air Force,False,points,47.49,41.5,41.5,5.99,over,strong,42.5,61.0,W,W,1.0,2026-11-14,,5.99,,,,,W,1.0,
+2026-11-22T20:45Z,401864546,2026,2,13,2026-11-27T21:30Z,New Mexico,Air Force,False,anchored,42.7,41.5,41.5,1.2,over,small,42.5,61.0,W,W,1.0,2026-11-14,,1.2,,,,,W,1.0,
+2026-11-22T20:45Z,401858544,2026,2,13,2026-11-28T00:30Z,Wisconsin,Minnesota,False,points,40.67,36.5,38.5,4.17,over,strong,37.5,33.0,L,L,1.0,2026-11-14,,2.17,36.5,,2.0,,L,-1.0,L
+2026-11-22T20:45Z,401858544,2026,2,13,2026-11-28T00:30Z,Wisconsin,Minnesota,False,anchored,37.33,36.5,38.5,0.83,over,small,37.5,33.0,L,L,1.0,2026-11-14,,-1.17,36.5,,2.0,,L,-1.0,L
+2026-11-22T20:45Z,401856880,2026,2,13,2026-11-28T02:00Z,Utah,West Virginia,False,points,70.15,68.5,68.5,1.65,over,lean,65.5,80.0,W,W,-3.0,2026-11-14,,1.65,69.5,,2.0,,W,-3.0,W
+2026-11-22T20:45Z,401856880,2026,2,13,2026-11-28T02:00Z,Utah,West Virginia,False,anchored,68.83,68.5,68.5,0.33,over,small,65.5,80.0,W,W,-3.0,2026-11-14,,0.33,69.5,,2.0,,W,-3.0,W
+2026-11-22T20:45Z,401858311,2026,2,13,2026-11-28T17:00Z,Miami,Boston College,False,points,56.83,53.5,53.5,3.33,over,strong,55.5,,,,,2026-11-14,,3.33,53.5,,2.0,,,,
+2026-11-22T20:45Z,401858311,2026,2,13,2026-11-28T17:00Z,Miami,Boston College,False,anchored,54.17,53.5,53.5,0.67,over,small,55.5,,,,,2026-11-14,,0.67,53.5,,2.0,,,,
+2026-11-22T20:45Z,401861969,2026,2,13,2026-11-28T17:00Z,Wyoming,UConn,False,points,50.13,48.5,49.5,1.63,over,lean,44.5,,,,,2026-11-14,,0.63,,,,,,,
+2026-11-22T20:45Z,401861969,2026,2,13,2026-11-28T17:00Z,Wyoming,UConn,False,anchored,48.83,48.5,49.5,0.33,over,small,44.5,,,,,2026-11-14,,-0.67,,,,,,,
+2026-11-22T20:45Z,401862842,2026,2,13,2026-11-28T17:00Z,Charlotte,Navy,False,points,57.94,56.5,53.5,1.44,over,small,53.5,,,,,2026-11-14,,4.44,,,,,,,
+2026-11-22T20:45Z,401862842,2026,2,13,2026-11-28T17:00Z,Charlotte,Navy,False,anchored,56.79,56.5,53.5,0.29,over,small,53.5,,,,,2026-11-14,,3.29,,,,,,,
+2026-11-22T20:45Z,401866474,2026,2,13,2026-11-28T17:00Z,Ball State,Central Michigan,False,points,50.48,46.5,46.5,3.98,over,strong,50.5,,,,,2026-11-14,,3.98,,,,,,,
+2026-11-22T20:45Z,401866474,2026,2,13,2026-11-28T17:00Z,Ball State,Central Michigan,False,anchored,47.3,46.5,46.5,0.8,over,small,50.5,,,,,2026-11-14,,0.8,,,,,,,
+2026-11-22T20:45Z,401869954,2026,2,13,2026-11-28T17:00Z,Georgia Southern,Louisiana Tech,False,points,53.08,52.5,50.5,0.58,over,small,52.5,,,,,2026-11-14,,2.58,,,,,,,
+2026-11-22T20:45Z,401869954,2026,2,13,2026-11-28T17:00Z,Georgia Southern,Louisiana Tech,False,anchored,52.62,52.5,50.5,0.12,over,small,52.5,,,,,2026-11-14,,2.12,,,,,,,
+2026-11-22T20:45Z,401856758,2026,2,13,2026-11-28T17:45Z,Arkansas,LSU,False,points,49.0,47.5,47.5,1.5,over,lean,49.5,,,,,2026-11-14,,1.5,47.5,,1.0,,,,
+2026-11-22T20:45Z,401856758,2026,2,13,2026-11-28T17:45Z,Arkansas,LSU,False,anchored,47.8,47.5,47.5,0.3,over,small,49.5,,,,,2026-11-14,,0.3,47.5,,1.0,,,,
+2026-11-22T20:45Z,401862837,2026,2,13,2026-11-28T18:00Z,East Carolina,Florida Atlantic,False,points,59.75,55.5,55.5,4.25,over,strong,58.5,,,,,2026-11-14,,4.25,,,,,,,
+2026-11-22T20:45Z,401862837,2026,2,13,2026-11-28T18:00Z,East Carolina,Florida Atlantic,False,anchored,56.35,55.5,55.5,0.85,over,small,58.5,,,,,2026-11-14,,0.85,,,,,,,
+2026-11-22T20:45Z,401870804,2026,2,13,2026-11-28T18:00Z,Western Kentucky,Kennesaw State,False,points,56.62,54.5,53.5,2.12,over,lean,53.5,,,,,2026-11-14,,3.12,,,,,,,
+2026-11-22T20:45Z,401870804,2026,2,13,2026-11-28T18:00Z,Western Kentucky,Kennesaw State,False,anchored,54.92,54.5,53.5,0.42,over,small,53.5,,,,,2026-11-14,,1.42,,,,,,,
+2026-11-22T20:45Z,401871102,2026,2,13,2026-11-28T18:00Z,UL Monroe,Marshall,False,points,50.56,50.5,49.5,0.06,over,small,51.5,,,,,2026-11-14,,1.06,,,,,,,
+2026-11-22T20:45Z,401871102,2026,2,13,2026-11-28T18:00Z,UL Monroe,Marshall,False,anchored,50.51,50.5,49.5,0.01,over,small,51.5,,,,,2026-11-14,,1.01,,,,,,,
+2026-11-22T20:45Z,401871103,2026,2,13,2026-11-28T18:00Z,Old Dominion,Southern Miss,False,points,52.51,50.5,50.5,2.01,over,lean,48.5,,,,,2026-11-14,,2.01,,,,,,,
+2026-11-22T20:45Z,401871103,2026,2,13,2026-11-28T18:00Z,Old Dominion,Southern Miss,False,anchored,50.9,50.5,50.5,0.4,over,small,48.5,,,,,2026-11-14,,0.4,,,,,,,
+2026-11-22T20:45Z,401856875,2026,2,13,2026-11-28T19:00Z,Colorado,UCF,False,points,51.37,51.5,50.5,0.13,under,small,45.5,,,,,2026-11-14,,-0.87,51.5,,1.0,,,,
+2026-11-22T20:45Z,401856875,2026,2,13,2026-11-28T19:00Z,Colorado,UCF,False,anchored,51.47,51.5,50.5,0.03,under,small,45.5,,,,,2026-11-14,,-0.97,51.5,,1.0,,,,
+2026-11-22T20:45Z,401856878,2026,2,13,2026-11-28T19:00Z,Iowa State,Kansas State,False,points,58.5,54.5,54.5,4.0,over,strong,51.5,,,,,2026-11-14,,4.0,53.5,,1.0,,,,
+2026-11-22T20:45Z,401856878,2026,2,13,2026-11-28T19:00Z,Iowa State,Kansas State,False,anchored,55.3,54.5,54.5,0.8,over,small,51.5,,,,,2026-11-14,,0.8,53.5,,1.0,,,,
+2026-11-22T20:45Z,401862841,2026,2,13,2026-11-28T19:00Z,Rice,Army,False,points,51.6,48.5,50.5,3.1,over,strong,45.5,,,,,2026-11-14,,1.1,,,,,,,
+2026-11-22T20:45Z,401862841,2026,2,13,2026-11-28T19:00Z,Rice,Army,False,anchored,49.12,48.5,50.5,0.62,over,small,45.5,,,,,2026-11-14,,-1.38,,,,,,,
+2026-11-22T20:45Z,401869947,2026,2,13,2026-11-28T19:00Z,James Madison,Coastal Carolina,False,points,57.02,55.5,55.5,1.52,over,lean,54.5,,,,,2026-11-14,,1.52,,,,,,,
+2026-11-22T20:45Z,401869947,2026,2,13,2026-11-28T19:00Z,James Madison,Coastal Carolina,False,anchored,55.8,55.5,55.5,0.3,over,small,54.5,,,,,2026-11-14,,0.3,,,,,,,
+2026-11-22T20:45Z,401869959,2026,2,13,2026-11-28T19:00Z,Georgia State,Louisiana,False,points,58.42,56.5,56.5,1.92,over,lean,54.5,,,,,2026-11-14,,1.92,,,,,,,
+2026-11-22T20:45Z,401869959,2026,2,13,2026-11-28T19:00Z,Georgia State,Louisiana,False,anchored,56.88,56.5,56.5,0.38,over,small,54.5,,,,,2026-11-14,,0.38,,,,,,,
+2026-11-22T20:45Z,401871063,2026,2,13,2026-11-28T19:00Z,Missouri State,Liberty,False,points,49.19,51.5,51.5,2.31,under,lean,52.5,,,,,2026-11-14,,2.31,,,,,,,
+2026-11-22T20:45Z,401871063,2026,2,13,2026-11-28T19:00Z,Missouri State,Liberty,False,anchored,51.04,51.5,51.5,0.46,under,small,52.5,,,,,2026-11-14,,0.46,,,,,,,
+2026-11-22T20:45Z,401871082,2026,2,13,2026-11-28T19:00Z,Florida International,Sam Houston,False,points,35.07,41.5,39.5,6.43,under,strong,41.5,,,,,2026-11-14,,4.43,,,,,,,
+2026-11-22T20:45Z,401871082,2026,2,13,2026-11-28T19:00Z,Florida International,Sam Houston,False,anchored,40.21,41.5,39.5,1.29,under,small,41.5,,,,,2026-11-14,,-0.71,,,,,,,
+2026-11-22T20:45Z,401871083,2026,2,13,2026-11-28T19:00Z,Middle Tennessee,New Mexico State,False,points,56.05,52.5,52.5,3.55,over,strong,51.5,,,,,2026-11-14,,3.55,,,,,,,
+2026-11-22T20:45Z,401871083,2026,2,13,2026-11-28T19:00Z,Middle Tennessee,New Mexico State,False,anchored,53.21,52.5,52.5,0.71,over,small,51.5,,,,,2026-11-14,,0.71,,,,,,,
+2026-11-22T20:45Z,401869939,2026,2,13,2026-11-28T20:00Z,Arkansas State,Troy,False,points,46.65,46.5,46.5,0.15,over,small,47.5,,,,,2026-11-14,,0.15,,,,,,,
+2026-11-22T20:45Z,401869939,2026,2,13,2026-11-28T20:00Z,Arkansas State,Troy,False,anchored,46.53,46.5,46.5,0.03,over,small,47.5,,,,,2026-11-14,,0.03,,,,,,,
+2026-11-22T20:45Z,401856760,2026,2,13,2026-11-28T20:30Z,Georgia,Georgia Tech,False,points,57.47,55.5,55.5,1.97,over,lean,55.5,,,,,2026-11-14,,1.97,54.5,,1.0,,,,
+2026-11-22T20:45Z,401856760,2026,2,13,2026-11-28T20:30Z,Georgia,Georgia Tech,False,anchored,55.89,55.5,55.5,0.39,over,small,55.5,,,,,2026-11-14,,0.39,54.5,,1.0,,,,
+2026-11-22T20:45Z,401856876,2026,2,13,2026-11-28T20:30Z,BYU,Cincinnati,False,points,54.24,55.5,56.5,1.26,under,small,53.5,,,,,2026-11-14,,2.26,54.5,,1.0,,,,
+2026-11-22T20:45Z,401856876,2026,2,13,2026-11-28T20:30Z,BYU,Cincinnati,False,anchored,55.25,55.5,56.5,0.25,under,small,53.5,,,,,2026-11-14,,1.25,54.5,,1.0,,,,
+2026-11-22T20:45Z,401858316,2026,2,13,2026-11-28T20:30Z,Stanford,SMU,False,points,58.96,60.5,60.5,1.54,under,lean,60.5,,,,,2026-11-14,,1.54,60.5,,1.0,,,,
+2026-11-22T20:45Z,401858316,2026,2,13,2026-11-28T20:30Z,Stanford,SMU,False,anchored,60.19,60.5,60.5,0.31,under,small,60.5,,,,,2026-11-14,,0.31,60.5,,1.0,,,,
+2026-11-22T20:45Z,401858539,2026,2,13,2026-11-28T20:30Z,Maryland,Penn State,False,points,53.72,50.5,49.5,3.22,over,strong,47.5,,,,,2026-11-14,,4.22,50.5,,1.0,,,,
+2026-11-22T20:45Z,401858539,2026,2,13,2026-11-28T20:30Z,Maryland,Penn State,False,anchored,51.14,50.5,49.5,0.64,over,small,47.5,,,,,2026-11-14,,1.64,50.5,,1.0,,,,
+2026-11-22T20:45Z,401862839,2026,2,13,2026-11-28T20:30Z,South Florida,Tulane,False,points,41.59,42.5,45.5,0.91,under,small,44.5,,,,,2026-11-14,,3.91,,,,,,,
+2026-11-22T20:45Z,401862839,2026,2,13,2026-11-28T20:30Z,South Florida,Tulane,False,anchored,42.32,42.5,45.5,0.18,under,small,44.5,,,,,2026-11-14,,3.18,,,,,,,
+2026-11-22T20:45Z,401864550,2026,2,13,2026-11-28T20:30Z,Northern Illinois,UTEP,False,points,55.38,48.5,49.5,6.88,over,strong,51.5,,,,,2026-11-14,,5.88,,,,,,,
+2026-11-22T20:45Z,401864550,2026,2,13,2026-11-28T20:30Z,Northern Illinois,UTEP,False,anchored,49.88,48.5,49.5,1.38,over,small,51.5,,,,,2026-11-14,,0.38,,,,,,,
+2026-11-22T20:45Z,401866475,2026,2,13,2026-11-28T20:30Z,Bowling Green,Massachusetts,False,points,42.47,43.5,43.5,1.03,under,small,41.5,,,,,2026-11-14,,1.03,,,,,,,
+2026-11-22T20:45Z,401866475,2026,2,13,2026-11-28T20:30Z,Bowling Green,Massachusetts,False,anchored,43.29,43.5,43.5,0.21,under,small,41.5,,,,,2026-11-14,,0.21,,,,,,,
+2026-11-22T20:45Z,401871062,2026,2,13,2026-11-28T20:30Z,Delaware,Jacksonville State,False,points,56.81,57.5,57.5,0.69,under,small,58.5,,,,,2026-11-14,,0.69,,,,,,,
+2026-11-22T20:45Z,401871062,2026,2,13,2026-11-28T20:30Z,Delaware,Jacksonville State,False,anchored,57.36,57.5,57.5,0.14,under,small,58.5,,,,,2026-11-14,,0.14,,,,,,,
+2026-11-22T20:45Z,401862843,2026,2,13,2026-11-28T21:00Z,North Texas,UAB,False,points,59.19,48.5,48.5,10.69,over,strong,44.5,,,,,2026-11-14,,10.69,,,,,,,
+2026-11-22T20:45Z,401862843,2026,2,13,2026-11-28T21:00Z,North Texas,UAB,False,anchored,50.64,48.5,48.5,2.14,over,lean,44.5,,,,,2026-11-14,,2.14,,,,,,,
+2026-11-22T20:45Z,401858542,2026,2,13,2026-11-28T21:15Z,Rutgers,Michigan State,False,points,51.77,48.5,48.5,3.27,over,strong,45.5,,,,,2026-11-14,,3.27,47.5,,1.0,,,,
+2026-11-22T20:45Z,401858542,2026,2,13,2026-11-28T21:15Z,Rutgers,Michigan State,False,anchored,49.15,48.5,48.5,0.65,over,small,45.5,,,,,2026-11-14,,0.65,47.5,,1.0,,,,
+2026-11-22T20:45Z,401860926,2026,2,13,2026-11-28T23:00Z,Colorado State,Boise State,False,points,83.78,75.5,75.5,8.28,over,strong,76.5,,,,,2026-11-14,,8.28,,,,,,,
+2026-11-22T20:45Z,401860926,2026,2,13,2026-11-28T23:00Z,Colorado State,Boise State,False,anchored,77.16,75.5,75.5,1.66,over,lean,76.5,,,,,2026-11-14,,1.66,,,,,,,
+2026-11-22T20:45Z,401856877,2026,2,13,2026-11-28T23:15Z,Oklahoma State,Kansas,False,points,66.06,66.5,67.5,0.44,under,small,65.5,,,,,2026-11-14,,1.44,68.5,,1.0,,,,
+2026-11-22T20:45Z,401856877,2026,2,13,2026-11-28T23:15Z,Oklahoma State,Kansas,False,anchored,66.41,66.5,67.5,0.09,under,small,65.5,,,,,2026-11-14,,1.09,68.5,,1.0,,,,
+2026-11-22T20:45Z,401860929,2026,2,13,2026-11-28T23:30Z,Washington State,San Diego State,False,points,48.45,45.5,46.5,2.95,over,lean,46.5,,,,,2026-11-14,,1.95,,,,,,,
+2026-11-22T20:45Z,401860929,2026,2,13,2026-11-28T23:30Z,Washington State,San Diego State,False,anchored,46.09,45.5,46.5,0.59,over,small,46.5,,,,,2026-11-14,,-0.41,,,,,,,
+2026-11-22T20:45Z,401858538,2026,2,13,2026-11-29T00:00Z,Indiana,Purdue,False,points,51.75,52.5,52.5,0.75,under,small,52.5,,,,,2026-11-14,,0.75,51.5,,1.0,,,,
+2026-11-22T20:45Z,401858538,2026,2,13,2026-11-29T00:00Z,Indiana,Purdue,False,anchored,52.35,52.5,52.5,0.15,under,small,52.5,,,,,2026-11-14,,0.15,51.5,,1.0,,,,
+2026-11-22T20:45Z,401858315,2026,2,13,2026-11-29T00:30Z,California,Pittsburgh,False,points,49.04,47.5,47.5,1.54,over,lean,47.5,,,,,2026-11-14,,1.54,47.5,,1.0,,,,
+2026-11-22T20:45Z,401858315,2026,2,13,2026-11-29T00:30Z,California,Pittsburgh,False,anchored,47.81,47.5,47.5,0.31,over,small,47.5,,,,,2026-11-14,,0.31,47.5,,1.0,,,,
+2026-11-22T20:45Z,401856873,2026,2,13,2026-11-29T02:00Z,Arizona,Arizona State,False,points,56.61,54.5,52.5,2.11,over,lean,53.5,,,,,2026-11-14,,4.11,54.5,,1.0,,,,
+2026-11-22T20:45Z,401856873,2026,2,13,2026-11-29T02:00Z,Arizona,Arizona State,False,anchored,54.92,54.5,52.5,0.42,over,small,53.5,,,,,2026-11-14,,2.42,54.5,,1.0,,,,
+2026-11-22T20:45Z,401864548,2026,2,13,2026-11-29T02:00Z,UNLV,Nevada,False,points,42.58,43.5,45.5,0.92,under,small,44.5,,,,,2026-11-14,,2.92,,,,,,,
+2026-11-22T20:45Z,401864548,2026,2,13,2026-11-29T02:00Z,UNLV,Nevada,False,anchored,43.32,43.5,45.5,0.18,under,small,44.5,,,,,2026-11-14,,2.18,,,,,,,
+2026-11-22T20:45Z,401856874,2026,2,13,2026-11-29T02:30Z,Houston,Baylor,False,points,48.38,55.5,54.5,7.12,under,strong,56.5,,,,,2026-11-14,,6.12,55.5,,1.0,,,,
+2026-11-22T20:45Z,401856874,2026,2,13,2026-11-29T02:30Z,Houston,Baylor,False,anchored,54.08,55.5,54.5,1.42,under,small,56.5,,,,,2026-11-14,,0.42,55.5,,1.0,,,,
+2026-11-22T20:45Z,401860928,2026,2,13,2026-11-29T02:30Z,Utah State,Texas State,False,points,48.28,52.5,53.5,4.22,under,strong,53.5,,,,,2026-11-14,,5.22,,,,,,,
+2026-11-22T20:45Z,401860928,2026,2,13,2026-11-29T02:30Z,Utah State,Texas State,False,anchored,51.66,52.5,53.5,0.84,under,small,53.5,,,,,2026-11-14,,1.84,,,,,,,
+2026-11-22T20:45Z,401860927,2026,2,13,2026-11-29T03:00Z,Fresno State,Oregon State,False,points,60.5,56.5,56.5,4.0,over,strong,59.5,,,,,2026-11-14,,4.0,,,,,,,
+2026-11-22T20:45Z,401860927,2026,2,13,2026-11-29T03:00Z,Fresno State,Oregon State,False,anchored,57.3,56.5,56.5,0.8,over,small,59.5,,,,,2026-11-14,,0.8,,,,,,,
+2026-11-22T20:45Z,401864547,2026,2,13,2026-11-29T04:00Z,Hawai'i,Sacramento State,False,points,40.59,38.5,44.5,2.09,over,lean,39.5,,,,,2026-11-14,,-3.91,,,,,,,
+2026-11-22T20:45Z,401864547,2026,2,13,2026-11-29T04:00Z,Hawai'i,Sacramento State,False,anchored,38.92,38.5,44.5,0.42,over,small,39.5,,,,,2026-11-14,,-5.58,,,,,,,
+2026-11-23T07:21Z,401869542,2026,2,14,2026-12-05T01:00Z,Boise State,San Diego State,False,points,60.64,57.5,57.5,3.14,over,strong,58.5,,,,,2026-11-14,,3.14,,,,,,,
+2026-11-23T07:21Z,401869542,2026,2,14,2026-12-05T01:00Z,Boise State,San Diego State,False,anchored,58.13,57.5,57.5,0.63,over,small,58.5,,,,,2026-11-14,,0.63,,,,,,,
+2026-11-23T07:21Z,401858318,2026,2,14,2026-12-05T17:00Z,Miami,Wake Forest,True,points,65.91,56.5,56.5,9.41,over,strong,57.5,,,,,2026-11-14,,9.41,,,,,,,
+2026-11-23T07:21Z,401858318,2026,2,14,2026-12-05T17:00Z,Miami,Wake Forest,True,anchored,58.38,56.5,56.5,1.88,over,lean,57.5,,,,,2026-11-14,,1.88,,,,,,,
+2026-11-27T08:44Z,401869533,2026,2,14,2026-12-05T01:00Z,Utah,Texas Tech,True,points,63.22,56.5,56.5,6.72,over,strong,59.5,,,,,2026-11-14,,6.72,,,,,,,
+2026-11-27T08:44Z,401869533,2026,2,14,2026-12-05T01:00Z,Utah,Texas Tech,True,anchored,57.84,56.5,56.5,1.34,over,small,59.5,,,,,2026-11-14,,1.34,,,,,,,
+2026-11-28T02:45Z,401869536,2026,2,14,2026-12-05T17:00Z,Buffalo,Toledo,True,points,51.49,49.5,49.5,1.99,over,lean,49.5,,,,,2026-11-14,,1.99,,,,,,,
+2026-11-28T02:45Z,401869536,2026,2,14,2026-12-05T17:00Z,Buffalo,Toledo,True,anchored,49.9,49.5,49.5,0.4,over,small,49.5,,,,,2026-11-14,,0.4,,,,,,,

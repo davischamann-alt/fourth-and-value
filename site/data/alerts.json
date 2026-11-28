@@ -1,9 +1,41 @@
 {
- "updated": "2026-11-28T13:11:51Z",
+ "updated": "2026-11-28T18:13:57Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401858316:2026-11-28T18:13Z",
+   "at": "2026-11-28T18:13:57Z",
+   "kind": "key",
+   "game_id": "401858316",
+   "title": "Line onto 7: SMU @ Stanford",
+   "text": "The line moved from Stanford +7.5 to Stanford +7, onto 7, away from the model's pick (SMU). Sat Nov 28, 3:30 PM ET."
+  },
+  {
+   "key": "key:401860927:2026-11-28T18:13Z",
+   "at": "2026-11-28T18:13:57Z",
+   "kind": "key",
+   "game_id": "401860927",
+   "title": "Line off 3: Oregon State @ Fresno State",
+   "text": "The line moved from Fresno State -3 to Fresno State -2.5, off 3, toward the model's pick (Oregon State). Sat Nov 28, 10:00 PM ET."
+  },
+  {
+   "key": "key:401866475:2026-11-28T18:13Z",
+   "at": "2026-11-28T18:13:57Z",
+   "kind": "key",
+   "game_id": "401866475",
+   "title": "Line off 3: Massachusetts @ Bowling Green",
+   "text": "The line moved from Bowling Green -3 to Bowling Green -3.5, off 3, away from the model's pick (Massachusetts). Sat Nov 28, 3:30 PM ET."
+  },
+  {
+   "key": "key:401871062:2026-11-28T18:13Z",
+   "at": "2026-11-28T18:13:57Z",
+   "kind": "key",
+   "game_id": "401871062",
+   "title": "Line onto 3: Jacksonville State @ Delaware",
+   "text": "The line moved from Delaware -2.5 to Delaware -3, onto 3, away from the model's pick (Jacksonville State). Sat Nov 28, 3:30 PM ET."
+  },
   {
    "key": "key:401858317:2026-11-28T13:10Z",
    "at": "2026-11-28T13:11:51Z",
@@ -211,38 +243,6 @@
    "game_id": "401866471",
    "title": "Line off 7: Miami (OH) @ Western Michigan",
    "text": "The line moved from Western Michigan -7 to Western Michigan -7.5, off 7, away from the model's pick (Miami (OH)). Tue Nov 24, 7:00 PM ET."
-  },
-  {
-   "key": "key:401866475:2026-11-22T22:26Z",
-   "at": "2026-11-22T22:26:28Z",
-   "kind": "key",
-   "game_id": "401866475",
-   "title": "Line onto 3: Massachusetts @ Bowling Green",
-   "text": "The line moved from Bowling Green -2.5 to Bowling Green -3, onto 3, away from the model's pick (Massachusetts). Sat Nov 28, 3:30 PM ET."
-  },
-  {
-   "key": "pick:401866473",
-   "at": "2026-11-22T20:45:48Z",
-   "kind": "pick",
-   "game_id": "401866473",
-   "title": "New pick: Ohio +4",
-   "text": "Toledo @ Ohio, Fri Nov 27, 12:00 PM ET. Blend takes Ohio +4, a 4.0-point edge, logged when the line first appeared. Worth a bet at Ohio +4.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401869930",
-   "at": "2026-11-22T20:45:48Z",
-   "kind": "pick",
-   "game_id": "401869930",
-   "title": "New pick: App State +3",
-   "text": "App State @ South Alabama, Fri Nov 27, 3:00 PM ET. Blend takes App State +3, a 2.0-point edge, logged when the line first appeared. QB change: Bishop Davenport led South Alabama's passing in the last 3 games; Jared Hollins led it in 6 of 11 games. The ratings mostly reflect Jared Hollins's games. Worth a bet at App State +4 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401862838",
-   "at": "2026-11-22T20:45:48Z",
-   "kind": "pick",
-   "game_id": "401862838",
-   "title": "New pick: Memphis -17.5",
-   "text": "Temple @ Memphis, Fri Nov 27, 3:30 PM ET. Blend takes Memphis -17.5, a 3.9-point edge, logged when the line first appeared. QB change: Jaxon Smolik led Temple's passing in the last game; Ajani Sheppard led it in 8 of 11 games. The ratings mostly reflect Ajani Sheppard's games. The pick includes the QB adjustment: 2 points off Temple. Worth a bet at Memphis -17 or better at -110; the site shows the best number on offer."
   }
  ]
 }

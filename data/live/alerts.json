@@ -39,6 +39,7 @@
   "key:401858301:2026-11-08T09:06Z",
   "key:401858316:2026-11-26T23:03Z",
   "key:401858316:2026-11-27T19:30Z",
+  "key:401858316:2026-11-28T18:13Z",
   "key:401858317:2026-11-22T20:45Z",
   "key:401858317:2026-11-23T02:53Z",
   "key:401858317:2026-11-28T13:10Z",
@@ -66,6 +67,7 @@
   "key:401860916:2026-11-08T22:13Z",
   "key:401860917:2026-11-08T22:13Z",
   "key:401860927:2026-11-23T02:53Z",
+  "key:401860927:2026-11-28T18:13Z",
   "key:401860929:2026-11-28T02:45Z",
   "key:401861967:2026-11-08T22:13Z",
   "key:401862827:2026-11-15T01:58Z",
@@ -93,6 +95,7 @@
   "key:401866471:2026-11-24T02:56Z",
   "key:401866473:2026-11-24T02:56Z",
   "key:401866475:2026-11-22T22:26Z",
+  "key:401866475:2026-11-28T18:13Z",
   "key:401869930:2026-11-23T14:49Z",
   "key:401869930:2026-11-24T02:56Z",
   "key:401869930:2026-11-27T19:30Z",
@@ -102,6 +105,7 @@
   "key:401870752:2026-11-09T01:46Z",
   "key:401870769:2026-11-12T18:23Z",
   "key:401870769:2026-11-14T15:09Z",
+  "key:401871062:2026-11-28T18:13Z",
   "key:401871078:2026-11-20T13:03Z",
   "key:401871078:2026-11-20T21:52Z",
   "key:401871095:2026-10-26T15:15Z",
@@ -319,6 +323,38 @@
   "total:401871098"
  ],
  "items": [
+  {
+   "key": "key:401858316:2026-11-28T18:13Z",
+   "at": "2026-11-28T18:13:57Z",
+   "kind": "key",
+   "game_id": "401858316",
+   "title": "Line onto 7: SMU @ Stanford",
+   "text": "The line moved from Stanford +7.5 to Stanford +7, onto 7, away from the model's pick (SMU). Sat Nov 28, 3:30 PM ET."
+  },
+  {
+   "key": "key:401860927:2026-11-28T18:13Z",
+   "at": "2026-11-28T18:13:57Z",
+   "kind": "key",
+   "game_id": "401860927",
+   "title": "Line off 3: Oregon State @ Fresno State",
+   "text": "The line moved from Fresno State -3 to Fresno State -2.5, off 3, toward the model's pick (Oregon State). Sat Nov 28, 10:00 PM ET."
+  },
+  {
+   "key": "key:401866475:2026-11-28T18:13Z",
+   "at": "2026-11-28T18:13:57Z",
+   "kind": "key",
+   "game_id": "401866475",
+   "title": "Line off 3: Massachusetts @ Bowling Green",
+   "text": "The line moved from Bowling Green -3 to Bowling Green -3.5, off 3, away from the model's pick (Massachusetts). Sat Nov 28, 3:30 PM ET."
+  },
+  {
+   "key": "key:401871062:2026-11-28T18:13Z",
+   "at": "2026-11-28T18:13:57Z",
+   "kind": "key",
+   "game_id": "401871062",
+   "title": "Line onto 3: Jacksonville State @ Delaware",
+   "text": "The line moved from Delaware -2.5 to Delaware -3, onto 3, away from the model's pick (Jacksonville State). Sat Nov 28, 3:30 PM ET."
+  },
   {
    "key": "key:401858317:2026-11-28T13:10Z",
    "at": "2026-11-28T13:11:51Z",
@@ -1886,38 +1922,6 @@
    "game_id": "401866457",
    "title": "Lean: Over 51.5",
    "text": "Toledo @ Sacramento State, Wed Nov 4, 7:00 PM ET. Market-anchored takes the over 51.5 (projects 53.2), a 1.7-point edge, logged when the total first appeared."
-  },
-  {
-   "key": "total:401862817",
-   "at": "2026-11-01T06:17:55Z",
-   "kind": "total",
-   "game_id": "401862817",
-   "title": "Lean: Under 71.5",
-   "text": "UTSA @ Florida Atlantic, Thu Nov 5, 7:30 PM ET. Market-anchored takes the under 71.5 (projects 68.7), a 2.8-point edge, logged when the total first appeared."
-  },
-  {
-   "key": "total:401862818",
-   "at": "2026-11-01T06:17:55Z",
-   "kind": "total",
-   "game_id": "401862818",
-   "title": "Check the news: Over 45.5",
-   "text": "South Florida @ East Carolina, Fri Nov 6, 7:30 PM ET. Market-anchored takes the over 45.5 (projects 47.3), a 1.8-point edge, logged when the total first appeared. QB change: Luke Kromenhoek led South Florida's passing in the last game; Michael Van Buren Jr. led it in 7 of 8 games. The ratings mostly reflect Michael Van Buren Jr.'s games."
-  },
-  {
-   "key": "total:401858510",
-   "at": "2026-11-01T06:17:55Z",
-   "kind": "total",
-   "game_id": "401858510",
-   "title": "Lean: Over 48.5",
-   "text": "Nebraska @ Illinois, Fri Nov 6, 8:00 PM ET. Market-anchored takes the over 48.5 (projects 50.2), a 1.7-point edge, logged when the total first appeared."
-  },
-  {
-   "key": "total:401864533",
-   "at": "2026-11-01T06:17:55Z",
-   "kind": "total",
-   "game_id": "401864533",
-   "title": "Check the news: Over 43.5",
-   "text": "New Mexico @ Nevada, Fri Nov 6, 9:00 PM ET. Market-anchored takes the over 43.5 (projects 46.3), a 2.8-point edge, logged when the total first appeared. QB change: AJ Bianco led Nevada's passing in the last game; Carter Jones led it in 4 of 8 games. The ratings mostly reflect Carter Jones's games."
   }
  ]
 }
