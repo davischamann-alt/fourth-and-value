@@ -5,7 +5,28 @@
   <id>https://davischamann-alt.github.io/fourth-and-value/alerts.xml</id>
   <link rel="self" href="https://davischamann-alt.github.io/fourth-and-value/alerts.xml"/>
   <link href="https://davischamann-alt.github.io/fourth-and-value/"/>
-  <updated>2026-11-28T02:47:04Z</updated>
+  <updated>2026-11-28T13:11:51Z</updated>
+  <entry>
+    <id>tag:fourth-and-value,2026-11-28:key:401858317:2026-11-28T13:10Z</id>
+    <title>Line off 3: Virginia @ Virginia Tech</title>
+    <updated>2026-11-28T13:11:51Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401858317"/>
+    <summary>The line moved from Virginia Tech -3 to Virginia Tech -2.5, off 3, toward the model's pick (Virginia). Sat Nov 28, 3:00 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-11-28:key:401858537:2026-11-28T13:10Z</id>
+    <title>Line off 3: Illinois @ Northwestern</title>
+    <updated>2026-11-28T13:11:51Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401858537"/>
+    <summary>The line moved from Northwestern -3 to Northwestern -3.5, off 3, toward the model's pick (Northwestern). Sat Nov 28, 12:30 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-11-28:key:401862839:2026-11-28T13:10Z</id>
+    <title>Line onto 7: Tulane @ South Florida</title>
+    <updated>2026-11-28T13:11:51Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401862839"/>
+    <summary>The line moved from South Florida -6.5 to South Florida -7, onto 7, toward the model's pick (South Florida). Sat Nov 28, 3:30 PM ET.</summary>
+  </entry>
   <entry>
     <id>tag:fourth-and-value,2026-11-28:pick:401869536</id>
     <title>New pick: Toledo -7</title>
@@ -334,26 +355,5 @@
     <updated>2026-11-22T20:45:48Z</updated>
     <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401858315"/>
     <summary>Pittsburgh @ California, Sat Nov 28, 7:30 PM ET. Blend takes Pittsburgh -8.5, a 1.9-point edge, logged when the line first appeared. QB change: Holden Geriner led Pittsburgh's passing in the last game; Mason Heintschel led it in 5 of 11 games. The ratings mostly reflect Mason Heintschel's games. The pick includes the QB adjustment: 2 points off Pittsburgh. Worth a bet at Pittsburgh -7.5 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-11-22:pick:401856873</id>
-    <title>New pick: Arizona -7.5</title>
-    <updated>2026-11-22T20:45:48Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401856873"/>
-    <summary>Arizona State @ Arizona, Sat Nov 28, 9:00 PM ET. Blend takes Arizona -7.5, a 2.1-point edge, logged when the line first appeared. Worth a bet at Arizona -6.5 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-11-22:pick:401856874</id>
-    <title>New pick: Baylor +5.5</title>
-    <updated>2026-11-22T20:45:48Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401856874"/>
-    <summary>Baylor @ Houston, Sat Nov 28, 9:30 PM ET. Blend takes Baylor +5.5, a 2.3-point edge, logged when the line first appeared. QB change: Keisean Henderson led Houston's passing in the last game; Conner Weigman led it in 10 of 11 games. The ratings mostly reflect Conner Weigman's games. The pick includes the QB adjustment: 2 points off Houston. Worth a bet at Baylor +6.5 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-11-22:pick:401860927</id>
-    <title>Check the news: Oregon State +2.5</title>
-    <updated>2026-11-22T20:45:48Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401860927"/>
-    <summary>Oregon State @ Fresno State, Sat Nov 28, 10:00 PM ET. Blend takes Oregon State +2.5, a 6.5-point edge, logged when the line first appeared. QB change: Maalik Murphy led Oregon State's passing in the last 2 games; Braden Atkinson led it in 9 of 11 games. The ratings mostly reflect Braden Atkinson's games. Worth a bet at Oregon State +3 or better at -110; the site shows the best number on offer.</summary>
   </entry>
 </feed>

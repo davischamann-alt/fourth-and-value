@@ -41,6 +41,7 @@
   "key:401858316:2026-11-27T19:30Z",
   "key:401858317:2026-11-22T20:45Z",
   "key:401858317:2026-11-23T02:53Z",
+  "key:401858317:2026-11-28T13:10Z",
   "key:401858509:2026-10-22T20:12Z",
   "key:401858509:2026-10-25T07:39Z",
   "key:401858509:2026-10-27T01:31Z",
@@ -59,6 +60,7 @@
   "key:401858537:2026-11-22T20:45Z",
   "key:401858537:2026-11-26T04:12Z",
   "key:401858537:2026-11-28T02:45Z",
+  "key:401858537:2026-11-28T13:10Z",
   "key:401858544:2026-11-23T02:53Z",
   "key:401860914:2026-11-08T16:43Z",
   "key:401860916:2026-11-08T22:13Z",
@@ -70,6 +72,7 @@
   "key:401862828:2026-11-09T01:46Z",
   "key:401862828:2026-11-09T20:48Z",
   "key:401862828:2026-11-14T06:37Z",
+  "key:401862839:2026-11-28T13:10Z",
   "key:401862843:2026-11-25T18:00Z",
   "key:401862843:2026-11-27T08:44Z",
   "key:401864535:2026-11-01T23:21Z",
@@ -316,6 +319,30 @@
   "total:401871098"
  ],
  "items": [
+  {
+   "key": "key:401858317:2026-11-28T13:10Z",
+   "at": "2026-11-28T13:11:51Z",
+   "kind": "key",
+   "game_id": "401858317",
+   "title": "Line off 3: Virginia @ Virginia Tech",
+   "text": "The line moved from Virginia Tech -3 to Virginia Tech -2.5, off 3, toward the model's pick (Virginia). Sat Nov 28, 3:00 PM ET."
+  },
+  {
+   "key": "key:401858537:2026-11-28T13:10Z",
+   "at": "2026-11-28T13:11:51Z",
+   "kind": "key",
+   "game_id": "401858537",
+   "title": "Line off 3: Illinois @ Northwestern",
+   "text": "The line moved from Northwestern -3 to Northwestern -3.5, off 3, toward the model's pick (Northwestern). Sat Nov 28, 12:30 PM ET."
+  },
+  {
+   "key": "key:401862839:2026-11-28T13:10Z",
+   "at": "2026-11-28T13:11:51Z",
+   "kind": "key",
+   "game_id": "401862839",
+   "title": "Line onto 7: Tulane @ South Florida",
+   "text": "The line moved from South Florida -6.5 to South Florida -7, onto 7, toward the model's pick (South Florida). Sat Nov 28, 3:30 PM ET."
+  },
   {
    "key": "pick:401869536",
    "at": "2026-11-28T02:47:04Z",
@@ -1891,30 +1918,6 @@
    "game_id": "401864533",
    "title": "Check the news: Over 43.5",
    "text": "New Mexico @ Nevada, Fri Nov 6, 9:00 PM ET. Market-anchored takes the over 43.5 (projects 46.3), a 2.8-point edge, logged when the total first appeared. QB change: AJ Bianco led Nevada's passing in the last game; Carter Jones led it in 4 of 8 games. The ratings mostly reflect Carter Jones's games."
-  },
-  {
-   "key": "total:401856855",
-   "at": "2026-11-01T06:17:55Z",
-   "kind": "total",
-   "game_id": "401856855",
-   "title": "Lean: Over 44.5",
-   "text": "TCU @ Arizona, Fri Nov 6, 10:15 PM ET. Market-anchored takes the over 44.5 (projects 46.2), a 1.8-point edge, logged when the total first appeared."
-  },
-  {
-   "key": "pick:401866455",
-   "at": "2026-10-31T23:26:41Z",
-   "kind": "pick",
-   "game_id": "401866455",
-   "title": "Lean: Massachusetts -4.5",
-   "text": "Ball State @ Massachusetts, Wed Nov 4, 7:00 PM ET. Market-anchored takes Massachusetts -4.5, a 1.7-point edge, logged when the line first appeared."
-  },
-  {
-   "key": "total:401866453",
-   "at": "2026-10-31T23:26:41Z",
-   "kind": "total",
-   "game_id": "401866453",
-   "title": "Lean: Over 49.5",
-   "text": "Ohio @ Akron, Tue Nov 3, 7:00 PM ET. Market-anchored takes the over 49.5 (projects 51.3), a 1.8-point edge, logged when the total first appeared."
   }
  ]
 }

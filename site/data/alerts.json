@@ -1,9 +1,33 @@
 {
- "updated": "2026-11-28T02:47:04Z",
+ "updated": "2026-11-28T13:11:51Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401858317:2026-11-28T13:10Z",
+   "at": "2026-11-28T13:11:51Z",
+   "kind": "key",
+   "game_id": "401858317",
+   "title": "Line off 3: Virginia @ Virginia Tech",
+   "text": "The line moved from Virginia Tech -3 to Virginia Tech -2.5, off 3, toward the model's pick (Virginia). Sat Nov 28, 3:00 PM ET."
+  },
+  {
+   "key": "key:401858537:2026-11-28T13:10Z",
+   "at": "2026-11-28T13:11:51Z",
+   "kind": "key",
+   "game_id": "401858537",
+   "title": "Line off 3: Illinois @ Northwestern",
+   "text": "The line moved from Northwestern -3 to Northwestern -3.5, off 3, toward the model's pick (Northwestern). Sat Nov 28, 12:30 PM ET."
+  },
+  {
+   "key": "key:401862839:2026-11-28T13:10Z",
+   "at": "2026-11-28T13:11:51Z",
+   "kind": "key",
+   "game_id": "401862839",
+   "title": "Line onto 7: Tulane @ South Florida",
+   "text": "The line moved from South Florida -6.5 to South Florida -7, onto 7, toward the model's pick (South Florida). Sat Nov 28, 3:30 PM ET."
+  },
   {
    "key": "pick:401869536",
    "at": "2026-11-28T02:47:04Z",
@@ -219,30 +243,6 @@
    "game_id": "401862838",
    "title": "New pick: Memphis -17.5",
    "text": "Temple @ Memphis, Fri Nov 27, 3:30 PM ET. Blend takes Memphis -17.5, a 3.9-point edge, logged when the line first appeared. QB change: Jaxon Smolik led Temple's passing in the last game; Ajani Sheppard led it in 8 of 11 games. The ratings mostly reflect Ajani Sheppard's games. The pick includes the QB adjustment: 2 points off Temple. Worth a bet at Memphis -17 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401864546",
-   "at": "2026-11-22T20:45:48Z",
-   "kind": "pick",
-   "game_id": "401864546",
-   "title": "New pick: New Mexico -6.5",
-   "text": "Air Force @ New Mexico, Fri Nov 27, 4:30 PM ET. Blend takes New Mexico -6.5, a 2.4-point edge, logged when the line first appeared. QB change: Luke Moga led New Mexico's passing in the last game; Toa Fa'avae led it in 8 of 11 games. The ratings mostly reflect Toa Fa'avae's games. The pick includes the QB adjustment: 2 points off New Mexico and 2 points off Air Force. Worth a bet at New Mexico -5.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401858544",
-   "at": "2026-11-22T20:45:48Z",
-   "kind": "pick",
-   "game_id": "401858544",
-   "title": "New pick: Wisconsin -7",
-   "text": "Minnesota @ Wisconsin, Fri Nov 27, 7:30 PM ET. Blend takes Wisconsin -7, a 3.1-point edge, logged when the line first appeared. Worth a bet at Wisconsin -6 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401858311",
-   "at": "2026-11-22T20:45:48Z",
-   "kind": "pick",
-   "game_id": "401858311",
-   "title": "New pick: Miami -25.5",
-   "text": "Boston College @ Miami, Sat Nov 28, 12:00 PM ET. Blend takes Miami -25.5, a 2.9-point edge, logged when the line first appeared. Worth a bet at Miami -24.5 or better at -110; the site shows the best number on offer."
   }
  ]
 }
