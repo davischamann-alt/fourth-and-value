@@ -1,12 +1,4 @@
 {
- "127": {
-  "game_id": "401858542",
-  "note": "Kayd Coffman led Michigan State's passing in its last game in place of Alessio Milivojevic.",
-  "player": "Alessio Milivojevic",
-  "points": 2.0,
-  "team": "Michigan State",
-  "why": "change"
- },
  "2": {
   "game_id": "401856757",
   "note": "Tristan Ti'a led Auburn's passing in its last game in place of Byrum Brown.",
@@ -23,14 +15,6 @@
   "team": "Pittsburgh",
   "why": "change"
  },
- "228": {
-  "game_id": "401856764",
-  "note": "Trent Pearman led Clemson's passing in its last game in place of Tait Reynolds.",
-  "player": "Tait Reynolds",
-  "points": 2.0,
-  "team": "Clemson",
-  "why": "change"
- },
  "248": {
   "game_id": "401856874",
   "note": "Keisean Henderson led Houston's passing in its last game in place of Conner Weigman.",
@@ -40,19 +24,11 @@
   "why": "change"
  },
  "249": {
-  "game_id": "401862843",
-  "note": "Chris Jimerson Jr. led North Texas's passing in its last game in place of Tayven Jackson.",
+  "game_id": "401869532",
+  "note": "James Tyre led North Texas's passing in its last game in place of Tayven Jackson.",
   "player": "Tayven Jackson",
   "points": 2.0,
   "team": "North Texas",
-  "why": "change"
- },
- "2534": {
-  "game_id": "401871082",
-  "note": "Mason Holtzclaw led Sam Houston's passing in its last game in place of Landyn Locke.",
-  "player": "Landyn Locke",
-  "points": 2.0,
-  "team": "Sam Houston",
   "why": "change"
  },
  "333": {
