@@ -1,9 +1,25 @@
 {
- "updated": "2026-11-29T13:30:09Z",
+ "updated": "2026-11-29T21:48:38Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "pick:401874049",
+   "at": "2026-11-29T21:48:38Z",
+   "kind": "pick",
+   "game_id": "401874049",
+   "title": "New pick: New Mexico -7",
+   "text": "North Dakota State @ New Mexico, Fri Dec 4, 9:00 PM ET. Blend takes New Mexico -7, a 3.2-point edge, logged when the line first appeared. QB change: Luke Moga led New Mexico's passing in the last 2 games; Toa Fa'avae led it in 8 of 12 games. The ratings mostly reflect Toa Fa'avae's games. Worth a bet at New Mexico -6 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "key:401869536:2026-11-29T21:48Z",
+   "at": "2026-11-29T21:48:38Z",
+   "kind": "key",
+   "game_id": "401869536",
+   "title": "Line off 7: Toledo @ Buffalo",
+   "text": "The line moved from Buffalo +7 to Buffalo +7.5, off 7, toward the model's pick (Toledo). Sat Dec 5, 12:00 PM ET."
+  },
   {
    "key": "pick:401869534",
    "at": "2026-11-29T13:30:09Z",
@@ -227,22 +243,6 @@
    "game_id": "401866471",
    "title": "Line onto 7: Miami (OH) @ Western Michigan",
    "text": "The line moved from Western Michigan -7.5 to Western Michigan -7, onto 7, toward the model's pick (Miami (OH)). Tue Nov 24, 7:00 PM ET."
-  },
-  {
-   "key": "key:401869930:2026-11-23T14:49Z",
-   "at": "2026-11-23T14:50:02Z",
-   "kind": "key",
-   "game_id": "401869930",
-   "title": "Line off 3: App State @ South Alabama",
-   "text": "The line moved from South Alabama -3 to South Alabama -2.5, off 3, toward the model's pick (App State). Fri Nov 27, 3:00 PM ET."
-  },
-  {
-   "key": "pick:401869542",
-   "at": "2026-11-23T07:21:09Z",
-   "kind": "pick",
-   "game_id": "401869542",
-   "title": "New pick: Boise State -15.5",
-   "text": "San Diego State @ Boise State, Fri Dec 4, 8:00 PM ET. Blend takes Boise State -15.5, a 2.5-point edge, logged when the line first appeared. Worth a bet at Boise State -14.5 or better at -110; the site shows the best number on offer."
   }
  ]
 }
