@@ -246,6 +246,7 @@
   "pick:401866475",
   "pick:401869532",
   "pick:401869533",
+  "pick:401869534",
   "pick:401869535",
   "pick:401869536",
   "pick:401869542",
@@ -328,6 +329,14 @@
   "total:401871098"
  ],
  "items": [
+  {
+   "key": "pick:401869534",
+   "at": "2026-11-29T13:30:09Z",
+   "kind": "pick",
+   "game_id": "401869534",
+   "title": "Check the news: UCLA +13.5",
+   "text": "Indiana @ UCLA, Sat Dec 5, 8:00 PM ET. Blend takes UCLA +13.5, a 8.0-point edge, logged when the line first appeared. Worth a bet at this number at -110."
+  },
   {
    "key": "pick:401869535",
    "at": "2026-11-29T03:06:33Z",
@@ -1919,14 +1928,6 @@
    "game_id": "401856742",
    "title": "Check the news: Over 47.5",
    "text": "Vanderbilt @ Mississippi State, Sat Nov 7, 4:15 PM ET. Market-anchored takes the over 47.5 (projects 49.8), a 2.3-point edge, logged when the total first appeared. QB change: AJ Swann led Mississippi State's passing in the last game; Kamario Taylor led it in 5 of 8 games. The ratings mostly reflect Kamario Taylor's games."
-  },
-  {
-   "key": "total:401858517",
-   "at": "2026-11-01T20:34:49Z",
-   "kind": "total",
-   "game_id": "401858517",
-   "title": "Check the news: Over 46.5",
-   "text": "Rutgers @ Wisconsin, Sat Nov 7, 4:15 PM ET. Market-anchored takes the over 46.5 (projects 49.0), a 2.5-point edge, logged when the total first appeared. QB change: AJ Surace led Rutgers's passing in the last 2 games; Dylan Lonergan led it in 5 of 8 games. The ratings mostly reflect Dylan Lonergan's games."
   }
  ]
 }

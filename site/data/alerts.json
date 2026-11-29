@@ -1,9 +1,17 @@
 {
- "updated": "2026-11-29T03:06:33Z",
+ "updated": "2026-11-29T13:30:09Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "pick:401869534",
+   "at": "2026-11-29T13:30:09Z",
+   "kind": "pick",
+   "game_id": "401869534",
+   "title": "Check the news: UCLA +13.5",
+   "text": "Indiana @ UCLA, Sat Dec 5, 8:00 PM ET. Blend takes UCLA +13.5, a 8.0-point edge, logged when the line first appeared. Worth a bet at this number at -110."
+  },
   {
    "key": "pick:401869535",
    "at": "2026-11-29T03:06:33Z",
@@ -235,14 +243,6 @@
    "game_id": "401869542",
    "title": "New pick: Boise State -15.5",
    "text": "San Diego State @ Boise State, Fri Dec 4, 8:00 PM ET. Blend takes Boise State -15.5, a 2.5-point edge, logged when the line first appeared. Worth a bet at Boise State -14.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401858318",
-   "at": "2026-11-23T07:21:09Z",
-   "kind": "pick",
-   "game_id": "401858318",
-   "title": "New pick: Wake Forest +2.5",
-   "text": "Wake Forest @ Miami, Sat Dec 5, 12:00 PM ET. Blend takes Wake Forest +2.5, a 4.9-point edge, logged when the line first appeared. Worth a bet at Wake Forest +3 or better at -110; the site shows the best number on offer."
   }
  ]
 }

@@ -1,42 +1,10 @@
 {
- "2": {
-  "game_id": "401856757",
-  "note": "Tristan Ti'a led Auburn's passing in its last game in place of Byrum Brown.",
-  "player": "Byrum Brown",
-  "points": 2.0,
-  "team": "Auburn",
-  "why": "change"
- },
- "221": {
-  "game_id": "401858315",
-  "note": "Holden Geriner led Pittsburgh's passing in its last game in place of Mason Heintschel.",
-  "player": "Mason Heintschel",
-  "points": 2.0,
-  "team": "Pittsburgh",
-  "why": "change"
- },
- "248": {
-  "game_id": "401856874",
-  "note": "Keisean Henderson led Houston's passing in its last game in place of Conner Weigman.",
-  "player": "Conner Weigman",
-  "points": 2.0,
-  "team": "Houston",
-  "why": "change"
- },
  "249": {
   "game_id": "401869532",
   "note": "James Tyre led North Texas's passing in its last game in place of Tayven Jackson.",
   "player": "Tayven Jackson",
   "points": 2.0,
   "team": "North Texas",
-  "why": "change"
- },
- "333": {
-  "game_id": "401856757",
-  "note": "Austin Mack led Alabama's passing in its last game in place of Keelon Russell.",
-  "player": "Keelon Russell",
-  "points": 2.0,
-  "team": "Alabama",
   "why": "change"
  }
 }
