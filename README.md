@@ -403,6 +403,8 @@ Every two hours, the GitHub job runs `record.py`, which:
 
 **What the measurement found (November 28, 2026, 311 games with a real opener):** 51% of games were first seen at ESPN's opener. For Blend's picks made at the opener, the line moved **+0.53 points** toward them by the close, and **+0.41** of that before the job first saw the line, so catching the opener would keep most of the line value the logged picks lose. But those opener picks still went **150–160 (48.4%)**, and **89–114 (43.8%)** on 1.5+ edges. The backtest did about the same on those games (47.9%, and 49.1% on 1.5+ edges): weeks 8–13 of 2026 were a poor stretch for the model, not for the pipeline. Earlier capture alone wouldn't have made 2026 a winning season.
 
+**Experiments** (from November 29, 2026): each model idea is registered in [`research/registry.md`](research/registry.md) before it's run, then graded by `python research/scorecard.py --variant NAME` against today's model on 2023–2024 (choose), 2025 (validate) and 2026 (holdout), with 95% margins of error and the offseason plan's ship rule. `python research/scorecard.py` on its own prints the baseline for every projection.
+
 **Home-field audit** (November 29, 2026, experiment E-001 in [`research/registry.md`](research/registry.md)): the home edge in 2023–2025 games was +2.81 ±0.70 points, and picks barely change between 2.0 and 4.0, so home field stays at 3.0.
 
 The full **2026 review** is in [`docs/review-2026.md`](docs/review-2026.md): on the same games, the forward test matched the backtest (48.4% against 47.9% for picks made at the opener); 2026 was strong in weeks 3–7 and poor from week 11 on, while the line kept moving toward the picks. `research/review_2026.py` reproduces its numbers.
@@ -597,6 +599,9 @@ fourth-and-value/
 ├── weather.py                # kickoff forecasts for this week's games (Open-Meteo), for wind flags on totals
 ├── odds.py                   # line shopping: the best spread and total across sportsbooks (The Odds API)
 ├── nfl_lines.py              # records NFL lines and results for a possible NFL version (not on the site yet)
+├── research/scorecard.py     # the walk-forward scorecard: grades the model or a variant on 2023-2026 (see research/registry.md)
+├── research/registry.md      # every model experiment: registered before it runs, with its result and decision
+├── research/hfa_audit.py     # experiment E-001, home field
 ├── research/review_2026.py   # reproduces the numbers in docs/review-2026.md (the 2026 review)
 ├── docs/review-2026.md       # the 2026 review
 ├── health.py                 # forward-test health: checks the pick logs before each commit, and reports capture and four-point grading

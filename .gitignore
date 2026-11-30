@@ -20,3 +20,5 @@ site/data/qb.json
 site/data/weather.json
 site/data/odds.json
 site/data/health.json
+# the scorecard's cached backtest (research/scorecard.py)
+data/research/

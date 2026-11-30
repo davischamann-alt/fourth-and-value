@@ -8,6 +8,17 @@ Every model experiment, registered before its results are seen, with the result 
 - Record failures. Don't retest an idea without a new reason.
 - No mid-season model changes: anything adopted goes into the 2027 model, frozen July 1, 2027.
 
+## How to run an experiment
+
+1. **Register it here first.** Add a row and a section with the hypothesis, the change, the primary metric and the decision rule. Commit it before running anything, so git shows the rule came first.
+2. **Add the change as a variant** in `research/scorecard.py` (the `VARIANTS` list): a function that takes the backtest rows and returns its projection for each game.
+3. **Run** `python research/scorecard.py --variant NAME`. It grades the variant against the baseline on every split, gives each difference a 95% margin of error (by resampling games, paired, so both are graded on the same games), and checks the plan's ship rule.
+4. **Record the result and the decision here**, pass or fail.
+
+`python research/scorecard.py` on its own prints the baseline: every projection, spreads and totals, by split. The backtest is replayed once a day (under a minute when the saved copies are fresh) and cached in `data/research/`.
+
+## Experiments
+
 | ID | Registered | Hypothesis | Change tested | Primary metric | Result | Decision |
 | --- | --- | --- | --- | --- | --- | --- |
 | E-001 | 2026-11-29 | The fixed 3.0-point home field is miscalibrated | Home field 2.0, 2.5, 3.0, 3.5, 4.0 | CLV, opener to close, of Blend's 1.5+ picks made at the opener | Home edge 2023–2025: +2.81 ±0.70 points. Picks barely move with home field; 2.0 had the most line value on 2023–2024 but was worse on both guardrails | **Keep 3.0** (failed rules 1, 2 and 4) |
@@ -69,3 +80,13 @@ The CLV margin of error is about ±0.13 for 2023–2024 and ±0.21 for each late
 4. **Fails.** The 2023–2025 home edge, +2.81 ±0.70, includes 3.0.
 
 **Decision: keep home field at 3.0.** Don't retest without a new reason, such as a full season showing a home edge outside 2.1–3.5, or a per-conference or per-stadium model.
+
+**Re-run on the scorecard** (November 29, `--variant hfa2.0`). Compared game by game, 2.0's CLV gain on 2023–2025 is +0.05 points (margin +0.00 to +0.09), just clear of zero. RMSE is worse (+0.03), and on 2026 CLV and hit rate are lower. The decision stands.
+
+---
+
+## Observations (not experiments)
+
+Things seen while building or checking the tools. They weren't registered first, and the holdout has already been looked at, so none of them can be adopted on this evidence. Each needs its own registered test with a new reason, or new data such as the 2027 season.
+
+- **Blend without Success rate** (November 29, 2026, `--variant blend_fpi_eff`, run as a demo of the scorecard). Blend as it was before November 10 (FPI and Efficiency) missed by less than today's Blend: RMSE −0.10 on 2023–2025 (margin −0.19 to −0.01) and −0.13 on 2026. CLV and hit rates showed no clear difference. Success rate was added on November 10 on hit rates at the opener and the close; it may be costing accuracy.
