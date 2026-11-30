@@ -5,7 +5,14 @@
   <id>https://davischamann-alt.github.io/fourth-and-value/alerts.xml</id>
   <link rel="self" href="https://davischamann-alt.github.io/fourth-and-value/alerts.xml"/>
   <link href="https://davischamann-alt.github.io/fourth-and-value/"/>
-  <updated>2026-11-30T07:55:03Z</updated>
+  <updated>2026-11-30T15:39:18Z</updated>
+  <entry>
+    <id>tag:fourth-and-value,2026-11-30:key:401858318:2026-11-30T15:38Z</id>
+    <title>Line off 3: Wake Forest @ Miami</title>
+    <updated>2026-11-30T15:39:18Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401858318"/>
+    <summary>The line moved from Miami -3 to Miami -3.5, off 3, away from the model's pick (Wake Forest). Sat Dec 5, 12:00 PM ET.</summary>
+  </entry>
   <entry>
     <id>tag:fourth-and-value,2026-11-30:pick:401862844</id>
     <title>New pick: Navy +1.5</title>
@@ -348,12 +355,5 @@
     <updated>2026-11-22T20:45:48Z</updated>
     <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401856758"/>
     <summary>LSU @ Arkansas, Sat Nov 28, 12:45 PM ET. Blend takes LSU -13.5, a 5.0-point edge, logged when the line first appeared. Worth a bet at LSU -13 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-11-22:pick:401862837</id>
-    <title>New pick: East Carolina -1.5</title>
-    <updated>2026-11-22T20:45:48Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401862837"/>
-    <summary>Florida Atlantic @ East Carolina, Sat Nov 28, 1:00 PM ET. Blend takes East Carolina -1.5, a 2.1-point edge, logged when the line first appeared. Worth a bet at East Carolina -0.5 or better at -110; the site shows the best number on offer.</summary>
   </entry>
 </feed>
