@@ -1,9 +1,25 @@
 {
- "updated": "2026-11-30T04:10:24Z",
+ "updated": "2026-11-30T07:55:03Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "pick:401862844",
+   "at": "2026-11-30T07:55:03Z",
+   "kind": "pick",
+   "game_id": "401862844",
+   "title": "New pick: Navy +1.5",
+   "text": "Navy @ Army, Sat Dec 12, 3:00 PM ET. Blend takes Navy +1.5, a 3.0-point edge, logged when the line first appeared. Worth a bet at Navy +2.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "total:401862844",
+   "at": "2026-11-30T07:55:03Z",
+   "kind": "total",
+   "game_id": "401862844",
+   "title": "New pick: Over 40.5",
+   "text": "Navy @ Army, Sat Dec 12, 3:00 PM ET. Market-anchored takes the over 40.5 (projects 43.5), a 3.0-point edge, logged when the total first appeared. Worth a bet at Over 39.5 or better at -110; the site shows the best number on offer."
+  },
   {
    "key": "pick:401874049",
    "at": "2026-11-29T21:48:38Z",
@@ -227,22 +243,6 @@
    "game_id": "401866473",
    "title": "Line onto 3: Toledo @ Ohio",
    "text": "The line moved from Ohio +3.5 to Ohio +3, onto 3, toward the model's pick (Ohio). Fri Nov 27, 12:00 PM ET."
-  },
-  {
-   "key": "key:401869930:2026-11-24T02:56Z",
-   "at": "2026-11-24T02:57:54Z",
-   "kind": "key",
-   "game_id": "401869930",
-   "title": "Line through 3: App State @ South Alabama",
-   "text": "The line moved from South Alabama -2.5 to South Alabama -3.5, through 3, away from the model's pick (App State). Fri Nov 27, 3:00 PM ET."
-  },
-  {
-   "key": "key:401866471:2026-11-23T14:49Z",
-   "at": "2026-11-23T14:50:02Z",
-   "kind": "key",
-   "game_id": "401866471",
-   "title": "Line onto 7: Miami (OH) @ Western Michigan",
-   "text": "The line moved from Western Michigan -7.5 to Western Michigan -7, onto 7, toward the model's pick (Miami (OH)). Tue Nov 24, 7:00 PM ET."
   }
  ]
 }

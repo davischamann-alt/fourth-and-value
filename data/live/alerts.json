@@ -217,6 +217,7 @@
   "pick:401862838",
   "pick:401862839",
   "pick:401862843",
+  "pick:401862844",
   "pick:401864529",
   "pick:401864531",
   "pick:401864535",
@@ -314,6 +315,7 @@
   "total:401862818",
   "total:401862819",
   "total:401862843",
+  "total:401862844",
   "total:401864529",
   "total:401864531",
   "total:401864533",
@@ -331,6 +333,22 @@
   "total:401871098"
  ],
  "items": [
+  {
+   "key": "pick:401862844",
+   "at": "2026-11-30T07:55:03Z",
+   "kind": "pick",
+   "game_id": "401862844",
+   "title": "New pick: Navy +1.5",
+   "text": "Navy @ Army, Sat Dec 12, 3:00 PM ET. Blend takes Navy +1.5, a 3.0-point edge, logged when the line first appeared. Worth a bet at Navy +2.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "total:401862844",
+   "at": "2026-11-30T07:55:03Z",
+   "kind": "total",
+   "game_id": "401862844",
+   "title": "New pick: Over 40.5",
+   "text": "Navy @ Army, Sat Dec 12, 3:00 PM ET. Market-anchored takes the over 40.5 (projects 43.5), a 3.0-point edge, logged when the total first appeared. Worth a bet at Over 39.5 or better at -110; the site shows the best number on offer."
+  },
   {
    "key": "pick:401874049",
    "at": "2026-11-29T21:48:38Z",
@@ -1914,22 +1932,6 @@
    "game_id": "401858516",
    "title": "Check the news: Over 43.5",
    "text": "Penn State @ Washington, Sat Nov 7, 3:30 PM ET. Market-anchored takes the over 43.5 (projects 46.4), a 2.9-point edge, logged when the total first appeared. QB change: Elijah Brown led Washington's passing in the last 3 games; Demond Williams Jr. led it in 5 of 8 games. The ratings mostly reflect Demond Williams Jr.'s games."
-  },
-  {
-   "key": "total:401862819",
-   "at": "2026-11-01T20:34:49Z",
-   "kind": "total",
-   "game_id": "401862819",
-   "title": "Check the news: Over 49.5",
-   "text": "Charlotte @ UAB, Sat Nov 7, 3:30 PM ET. Market-anchored takes the over 49.5 (projects 51.2), a 1.7-point edge, logged when the total first appeared. QB change: Conner Harrell led Charlotte's passing in the last 3 games; Cole Gonzales led it in 5 of 8 games. The ratings mostly reflect Cole Gonzales's games."
-  },
-  {
-   "key": "total:401856850",
-   "at": "2026-11-01T20:34:49Z",
-   "kind": "total",
-   "game_id": "401856850",
-   "title": "Check the news: Over 48.5",
-   "text": "UCF @ Kansas, Sat Nov 7, 3:45 PM ET. Market-anchored takes the over 48.5 (projects 50.7), a 2.2-point edge, logged when the total first appeared. QB change: Cole Ballard led Kansas's passing in the last game; Isaiah Marshall led it in 7 of 8 games. The ratings mostly reflect Isaiah Marshall's games."
   }
  ]
 }
