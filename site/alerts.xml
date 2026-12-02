@@ -5,7 +5,21 @@
   <id>https://davischamann-alt.github.io/fourth-and-value/alerts.xml</id>
   <link rel="self" href="https://davischamann-alt.github.io/fourth-and-value/alerts.xml"/>
   <link href="https://davischamann-alt.github.io/fourth-and-value/"/>
-  <updated>2026-11-30T15:39:18Z</updated>
+  <updated>2026-12-02T05:53:31Z</updated>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-02:key:401869532:2026-12-02T05:52Z</id>
+    <title>Line onto 7: North Texas @ UTSA</title>
+    <updated>2026-12-02T05:53:31Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401869532"/>
+    <summary>The line moved from UTSA -7.5 to UTSA -7, onto 7, toward the model's pick (North Texas). Sat Dec 5, 8:00 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-02:key:401869534:2026-12-02T05:52Z</id>
+    <title>Line through 7: Indiana @ UCLA</title>
+    <updated>2026-12-02T05:53:31Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401869534"/>
+    <summary>The line moved from UCLA +14 to UCLA -14, through 7, toward the model's pick (UCLA). Sat Dec 5, 8:00 PM ET.</summary>
+  </entry>
   <entry>
     <id>tag:fourth-and-value,2026-11-30:key:401858318:2026-11-30T15:38Z</id>
     <title>Line off 3: Wake Forest @ Miami</title>
@@ -341,19 +355,5 @@
     <updated>2026-11-22T20:45:48Z</updated>
     <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401858311"/>
     <summary>Boston College @ Miami, Sat Nov 28, 12:00 PM ET. Blend takes Miami -25.5, a 2.9-point edge, logged when the line first appeared. Worth a bet at Miami -24.5 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-11-22:pick:401866474</id>
-    <title>Check the news: Ball State +4.5</title>
-    <updated>2026-11-22T20:45:48Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401866474"/>
-    <summary>Central Michigan @ Ball State, Sat Nov 28, 12:00 PM ET. Blend takes Ball State +4.5, a 5.2-point edge, logged when the line first appeared. Worth a bet at Ball State +5 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-11-22:pick:401856758</id>
-    <title>Check the news: LSU -13.5</title>
-    <updated>2026-11-22T20:45:48Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401856758"/>
-    <summary>LSU @ Arkansas, Sat Nov 28, 12:45 PM ET. Blend takes LSU -13.5, a 5.0-point edge, logged when the line first appeared. Worth a bet at LSU -13 or better at -110; the site shows the best number on offer.</summary>
   </entry>
 </feed>
