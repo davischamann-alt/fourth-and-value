@@ -45,6 +45,7 @@
   "key:401858317:2026-11-28T13:10Z",
   "key:401858318:2026-11-29T03:05Z",
   "key:401858318:2026-11-30T15:38Z",
+  "key:401858318:2026-12-03T07:41Z",
   "key:401858509:2026-10-22T20:12Z",
   "key:401858509:2026-10-25T07:39Z",
   "key:401858509:2026-10-27T01:31Z",
@@ -100,6 +101,7 @@
   "key:401866475:2026-11-22T22:26Z",
   "key:401866475:2026-11-28T18:13Z",
   "key:401869532:2026-12-02T05:52Z",
+  "key:401869532:2026-12-03T07:41Z",
   "key:401869534:2026-12-02T05:52Z",
   "key:401869536:2026-11-29T21:48Z",
   "key:401869930:2026-11-23T14:49Z",
@@ -336,6 +338,22 @@
   "total:401871098"
  ],
  "items": [
+  {
+   "key": "key:401858318:2026-12-03T07:41Z",
+   "at": "2026-12-03T07:42:50Z",
+   "kind": "key",
+   "game_id": "401858318",
+   "title": "Line onto 3: Wake Forest @ Miami",
+   "text": "The line moved from Miami -3.5 to Miami -3, onto 3, toward the model's pick (Wake Forest). Sat Dec 5, 12:00 PM ET."
+  },
+  {
+   "key": "key:401869532:2026-12-03T07:41Z",
+   "at": "2026-12-03T07:42:50Z",
+   "kind": "key",
+   "game_id": "401869532",
+   "title": "Line off 7: North Texas @ UTSA",
+   "text": "The line moved from UTSA -7 to UTSA -6.5, off 7, toward the model's pick (North Texas). Sat Dec 5, 8:00 PM ET."
+  },
   {
    "key": "key:401869532:2026-12-02T05:52Z",
    "at": "2026-12-02T05:53:31Z",
@@ -1919,22 +1937,6 @@
    "game_id": "401869951",
    "title": "Lean: Georgia Southern -9.5",
    "text": "Marshall @ Georgia Southern, Sat Nov 7, 3:30 PM ET. Market-anchored takes Georgia Southern -9.5, a 1.9-point edge, logged when the line first appeared."
-  },
-  {
-   "key": "pick:401862821",
-   "at": "2026-11-01T20:34:49Z",
-   "kind": "pick",
-   "game_id": "401862821",
-   "title": "Check the news: North Texas -16.5",
-   "text": "Rice @ North Texas, Sat Nov 7, 4:00 PM ET. Market-anchored takes North Texas -16.5, a 1.9-point edge, logged when the line first appeared. QB change: Gael Ochoa led Rice's passing in the last game; Jacurri Brown led it in 7 of 8 games. The ratings mostly reflect Jacurri Brown's games."
-  },
-  {
-   "key": "pick:401856742",
-   "at": "2026-11-01T20:34:49Z",
-   "kind": "pick",
-   "game_id": "401856742",
-   "title": "Check the news: Mississippi State -2.5",
-   "text": "Vanderbilt @ Mississippi State, Sat Nov 7, 4:15 PM ET. Market-anchored takes Mississippi State -2.5, a 3.2-point edge, logged when the line first appeared. QB change: AJ Swann led Mississippi State's passing in the last game; Kamario Taylor led it in 5 of 8 games. The ratings mostly reflect Kamario Taylor's games."
   }
  ]
 }
