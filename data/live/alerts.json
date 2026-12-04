@@ -119,6 +119,7 @@
   "key:401871095:2026-10-26T15:15Z",
   "key:401871096:2026-10-26T15:15Z",
   "key:401871096:2026-10-29T05:55Z",
+  "key:401874049:2026-12-04T06:51Z",
   "pick:401856742",
   "pick:401856751",
   "pick:401856752",
@@ -338,6 +339,14 @@
   "total:401871098"
  ],
  "items": [
+  {
+   "key": "key:401874049:2026-12-04T06:51Z",
+   "at": "2026-12-04T06:53:07Z",
+   "kind": "key",
+   "game_id": "401874049",
+   "title": "Line off 7: North Dakota State @ New Mexico",
+   "text": "The line moved from New Mexico -7 to New Mexico -9.5, off 7, toward the model's pick (New Mexico). Fri Dec 4, 9:00 PM ET."
+  },
   {
    "key": "key:401858318:2026-12-03T07:41Z",
    "at": "2026-12-03T07:42:50Z",
@@ -1929,14 +1938,6 @@
    "game_id": "401856851",
    "title": "Lean: Houston -10.5",
    "text": "Cincinnati @ Houston, Sat Nov 7, 3:30 PM ET. Market-anchored takes Houston -10.5, a 1.6-point edge, logged when the line first appeared."
-  },
-  {
-   "key": "pick:401869951",
-   "at": "2026-11-01T20:34:49Z",
-   "kind": "pick",
-   "game_id": "401869951",
-   "title": "Lean: Georgia Southern -9.5",
-   "text": "Marshall @ Georgia Southern, Sat Nov 7, 3:30 PM ET. Market-anchored takes Georgia Southern -9.5, a 1.9-point edge, logged when the line first appeared."
   }
  ]
 }

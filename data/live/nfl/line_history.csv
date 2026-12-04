@@ -147,3 +147,12 @@ seen_at,id,season,seasontype,week,kickoff,home,away,home_id,away_id,line,open_li
 2026-12-03T07:42Z,401873107,2026,2,13,2026-12-07T01:20Z,Pittsburgh Steelers,Houston Texans,23,34,2.5,1.5,38.5,41.5
 2026-12-03T07:42Z,401873109,2026,2,14,2026-12-11T01:15Z,New England Patriots,Minnesota Vikings,17,16,6.5,-4.5,39.5,43.5
 2026-12-03T07:42Z,401873117,2026,2,14,2026-12-13T18:00Z,Detroit Lions,Tennessee Titans,8,10,-12.5,-7.5,55.5,47.5
+2026-12-04T06:53Z,401873098,2026,2,13,2026-12-06T18:00Z,Atlanta Falcons,Detroit Lions,1,8,5.5,3.5,54.5,47.5
+2026-12-04T06:53Z,401873100,2026,2,13,2026-12-06T18:00Z,Chicago Bears,Jacksonville Jaguars,3,30,-3.0,-2.5,44.5,47.5
+2026-12-04T06:53Z,401873102,2026,2,13,2026-12-06T18:00Z,Tennessee Titans,Washington Commanders,10,28,3.5,1.5,43.5,46.5
+2026-12-04T06:53Z,401873101,2026,2,13,2026-12-06T18:00Z,Tampa Bay Buccaneers,Los Angeles Chargers,27,24,-6.0,1.5,41.5,46.5
+2026-12-04T06:53Z,401873105,2026,2,13,2026-12-06T21:25Z,New England Patriots,Buffalo Bills,17,2,8.5,-1.5,44.5,48.5
+2026-12-04T06:53Z,401873107,2026,2,13,2026-12-07T01:20Z,Pittsburgh Steelers,Houston Texans,23,34,2.5,1.5,37.5,41.5
+2026-12-04T06:53Z,401873109,2026,2,14,2026-12-11T01:15Z,New England Patriots,Minnesota Vikings,17,16,6.0,-4.5,39.5,43.5
+2026-12-04T06:53Z,401873119,2026,2,14,2026-12-13T18:00Z,Cincinnati Bengals,Kansas City Chiefs,4,12,1.5,-1.5,48.5,48.5
+2026-12-04T06:53Z,401873120,2026,2,14,2026-12-13T21:25Z,San Francisco 49ers,Los Angeles Rams,25,14,-3.5,1.5,,49.5

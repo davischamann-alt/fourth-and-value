@@ -5,7 +5,14 @@
   <id>https://davischamann-alt.github.io/fourth-and-value/alerts.xml</id>
   <link rel="self" href="https://davischamann-alt.github.io/fourth-and-value/alerts.xml"/>
   <link href="https://davischamann-alt.github.io/fourth-and-value/"/>
-  <updated>2026-12-03T07:42:50Z</updated>
+  <updated>2026-12-04T06:53:07Z</updated>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-04:key:401874049:2026-12-04T06:51Z</id>
+    <title>Line off 7: North Dakota State @ New Mexico</title>
+    <updated>2026-12-04T06:53:07Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874049"/>
+    <summary>The line moved from New Mexico -7 to New Mexico -9.5, off 7, toward the model's pick (New Mexico). Fri Dec 4, 9:00 PM ET.</summary>
+  </entry>
   <entry>
     <id>tag:fourth-and-value,2026-12-03:key:401858318:2026-12-03T07:41Z</id>
     <title>Line onto 3: Wake Forest @ Miami</title>
@@ -348,12 +355,5 @@
     <updated>2026-11-22T20:45:48Z</updated>
     <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401862838"/>
     <summary>Temple @ Memphis, Fri Nov 27, 3:30 PM ET. Blend takes Memphis -17.5, a 3.9-point edge, logged when the line first appeared. QB change: Jaxon Smolik led Temple's passing in the last game; Ajani Sheppard led it in 8 of 11 games. The ratings mostly reflect Ajani Sheppard's games. The pick includes the QB adjustment: 2 points off Temple. Worth a bet at Memphis -17 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-11-22:pick:401864546</id>
-    <title>New pick: New Mexico -6.5</title>
-    <updated>2026-11-22T20:45:48Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401864546"/>
-    <summary>Air Force @ New Mexico, Fri Nov 27, 4:30 PM ET. Blend takes New Mexico -6.5, a 2.4-point edge, logged when the line first appeared. QB change: Luke Moga led New Mexico's passing in the last game; Toa Fa'avae led it in 8 of 11 games. The ratings mostly reflect Toa Fa'avae's games. The pick includes the QB adjustment: 2 points off New Mexico and 2 points off Air Force. Worth a bet at New Mexico -5.5 or better at -110; the site shows the best number on offer.</summary>
   </entry>
 </feed>
