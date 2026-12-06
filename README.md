@@ -391,7 +391,7 @@ The backtest replays past seasons, and some of its biases can't be fully ruled o
 Every two hours, the GitHub job runs `record.py`, which:
 
 1. **Records lines:** saves each game's line whenever it changes, with the time, to `data/live/line_history.csv`. This builds a record of how lines move through the week.
-2. **Logs picks:** the first time a game has a line, saves every projection's pick at that line to `data/live/picks.csv`, including any QB adjustment in force at that moment (`data/live/qb_adjust_log.csv` lists those games; one added later doesn't change a logged pick). Those columns are never changed afterward. The job checks every two hours, and every 30 minutes on Sunday afternoons and evenings (Eastern), when most lines open. Even so, about half of lines have already moved from ESPN's listed opener by the time they first appear.
+2. **Logs picks:** the first time a game has a line, saves every projection's pick at that line to `data/live/picks.csv`, including any QB adjustment in force at that moment (`data/live/qb_adjust_log.csv` lists those games; one added later doesn't change a logged pick). Those columns are never changed afterward. The job runs every two hours, and every 15 minutes from 10 a.m. Sunday to 3 a.m. Monday (Eastern), when most lines open; an outside scheduler starts it on time ([Reliable timing](#reliable-timing)). Even so, about half of lines have already moved from ESPN's listed opener by the time they first appear.
 3. **Logs over/unders:** the same for totals, the first time a game has a total, in `data/live/total_picks.csv` (started October 29, 2026).
 4. **Grades picks:** after kickoff, fills in the closing line, the result at the logged line, the result at the closing line and the CLV (how far the line moved toward the pick).
 5. **Checks** the logs before committing them (`health.py --check`): the job stops if a pick disappeared, a logged value or a graded result changed, a log is malformed, or a line history lost or changed rows, so a damaged log is never committed.
@@ -560,6 +560,32 @@ Getting ready for a possible NFL version in 2027 ([An NFL version](#an-nfl-versi
 - `data/live/nfl/results.csv`: each recorded game's final score, once.
 
 It covers the regular season and playoffs, checks last week, this week and next week each run, and between seasons watches weeks 1 and 2 of the coming season, whose lines post months ahead. No picks are made and nothing on the site uses it yet. The job commits these files with the college log, so git history shows when each line was seen. ESPN's "opening" line is sometimes a look-ahead number from weeks earlier (Dallas opened −1.5 and sat at −8.5 the first time this ran), so the backtest will need the same look-ahead filter as college (`MAX_OPEN_MOVE`).
+
+## Reliable timing
+
+GitHub starts scheduled jobs late, or skips them, when it's busy. In November 2026 the two-hourly job ran about every 10 hours, with one 26-hour gap, and the Sunday job ran about 3 times a Sunday instead of 24. That's why only 45% of games were first seen at ESPN's opener in the last two weeks of November. So both jobs are started from outside on a fixed timetable by a free scheduler, [cron-job.org](https://cron-job.org), which presses the job's **Run workflow** button through GitHub's API. GitHub starts those runs right away. The schedules in the workflow files stay as a backup.
+
+Every run checks out the newest commit on `main`, not the one current when it was queued, so a run that waited behind another never records on top of an old copy of the log. Odds API credits don't go up: `odds.py` keeps its own pace, every 30 minutes on Sunday afternoons and every 8 hours otherwise.
+
+**Setup** (repo owner, one time, about 10 minutes):
+
+1. **Make a token that can only start this repo's jobs.** On GitHub, go to your picture → **Settings** → **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**.
+   - Repository access: **Only select repositories** → `fourth-and-value`.
+   - Permissions: **Actions** → **Read and write**. Leave everything else at No access, so the token can't change code or settings.
+   - Expiration: up to a year. Note the date.
+   - Copy the token and keep it only in the scheduler. Don't put it in the repository or send it to anyone.
+2. **Make a free account at cron-job.org and add two cron jobs.** Each uses:
+   - Request method **POST**, and request body `{"ref":"main"}`
+   - Headers `Accept: application/vnd.github+json`, `Authorization: Bearer YOUR_TOKEN` and `X-GitHub-Api-Version: 2022-11-28`
+   - Time zone **America/New_York**
+
+   | Job | URL | When |
+   | --- | --- | --- |
+   | Publish site | `https://api.github.com/repos/davischamann-alt/fourth-and-value/actions/workflows/site.yml/dispatches` | Every 2 hours, at minute 17 |
+   | Sunday lines | `https://api.github.com/repos/davischamann-alt/fourth-and-value/actions/workflows/lines.yml/dispatches` | Every 15 minutes, Sundays 10:00–23:59 and Mondays 00:00–02:59 |
+3. **Test each job** with cron-job.org's test run. GitHub answers **204**, and within a minute the run shows on the repo's **Actions** tab with the trigger `workflow_dispatch`. A **401** or **403** means the token or its permission is wrong; a **404** usually means the token can't see the repository.
+
+When the token expires, the jobs quietly fall back to GitHub's own schedule. Make a new token and paste it into both cron jobs.
 
 ## Publishing the website
 

@@ -1,4 +1,6 @@
-# Sundays from noon to 11 p.m. Eastern, every 30 minutes: next week's lines open then and move
+# Started every 15 minutes from 10 a.m. Sunday to 3 a.m. Monday Eastern by an outside scheduler (see
+# "Reliable timing" in the README), with the cron below as a backup: GitHub ran it about 3 times a Sunday
+# instead of 24 in November 2026. Sundays are when next week's lines open and move
 # within hours, and a pick is only worth as much as the number it was logged at. This is the light
 # half of site.yml: it records lines and picks, checks the sportsbooks, sends alerts and commits.
 # It doesn't rebuild the backtest, props or forecasts, or publish the site; the two-hourly job in
@@ -27,6 +29,9 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
+          # the newest commit on main, not the one current when this run was queued: a run that waited
+          # behind another (same concurrency group) would otherwise record on top of an old copy of the log
+          ref: main
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"

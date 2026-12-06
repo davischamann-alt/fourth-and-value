@@ -1,4 +1,6 @@
-# Every two hours: records lines and the model's picks before kickoff (the forward test) and
+# Started every two hours by an outside scheduler (see "Reliable timing" in the README), with the cron
+# below as a backup: GitHub runs scheduled jobs late, or skips them, when it's busy (in November 2026
+# this one ran about every 10 hours). Each run records lines and the model's picks before kickoff (the forward test) and
 # commits them, so git history proves when each pick was made; then rebuilds the website's data
 # (ratings, model settings, track record) and publishes the site to GitHub Pages. Also runs when
 # site code or data/qb_status.csv (quarterbacks on the availability reports) changes on main, and
@@ -31,6 +33,9 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
+          # the newest commit on main, not the one current when this run was queued: a run that waited
+          # behind another (same concurrency group) would otherwise record on top of an old copy of the log
+          ref: main
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
