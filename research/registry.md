@@ -22,7 +22,7 @@ Every model experiment, registered before its results are seen, with the result 
 | ID | Registered | Hypothesis | Change tested | Primary metric | Result | Decision |
 | --- | --- | --- | --- | --- | --- | --- |
 | E-001 | 2026-11-29 | The fixed 3.0-point home field is miscalibrated | Home field 2.0, 2.5, 3.0, 3.5, 4.0 | CLV, opener to close, of Blend's 1.5+ picks made at the opener | Home edge 2023–2025: +2.81 ±0.70 points. Picks barely move with home field; 2.0 had the most line value on 2023–2024 but was worse on both guardrails | **Keep 3.0** (failed rules 1, 2 and 4) |
-| E-002 | 2026-12-06 | Extra data on bowl matchups between teams that rarely meet improves the projection | Blend + k × each of: conference strength from non-conference games, distance to the site, common opponents, a coaching change before the bowl | RMSE against results in bowls | Pending | Pending |
+| E-002 | 2026-12-06 | Extra data on bowl matchups between teams that rarely meet improves the projection | Blend + k × each of: conference strength from non-conference games, distance to the site, common opponents, a coaching change before the bowl | RMSE against results in bowls | No feature had a reliable effect on 2023–2024, and none helped on 2025. The miss in bowls is information the market has: Blend misses bowls outside the playoff by 17.25 points, the closing line by 15.65 | **Keep bowl projections as they are** (all four failed rules 1 and 2) |
 
 ---
 
@@ -114,10 +114,41 @@ The CLV margin of error is about ±0.13 for 2023–2024 and ±0.21 for each late
 
 Four features are tested at once, so one may pass rule 1 by chance about one time in five; rules 2 and 3 are the check. Under the no-mid-season-changes rule nothing changes for the 2026 bowls: a feature that passes goes into the 2027 model. Showing any of this data on game pages as context doesn't change projections and doesn't depend on the result.
 
+**Result** (December 6, 2026; `python research/bowls.py`). All 134 games were rebuilt (42 in 2023, 46 in 2024, 46 in 2025; 25 playoff games; 125 with a real opener).
+
+*Diagnostics, 2023–2025.* RMSE against results; picks are Blend's 1.5+ picks made at the opener, graded there:
+
+| Games | Blend | Closing line | Opener | Picks at the opener | CLV to the close | Line move, opener to close |
+| --- | --- | --- | --- | --- | --- | --- |
+| Regular season, weeks 3+ (1,979) | 15.88 | 15.28 | 15.37 | 763–646 (54.2% ±2.6) | +0.69 | 1.56 points |
+| Bowls outside the playoff (109) | **17.25** | 15.65 | 15.69 | 34–38 (47.2% ±11.5) | +0.43 | 1.98 points |
+| Playoff games (25) | 13.51 | 13.98 | 14.01 | 15–6 (71.4% ±19.3) | +0.43 | 1.14 points |
+
+In bowls outside the playoff every projection misses by 17.4–17.8 points (FPI 17.38, Efficiency 17.79, Success rate 17.40, adjusted points 17.56), against 15.65 for the closing line. That gap, 1.6 points, is 0.6 in the regular season. The opener (15.69) is nearly as close as the closing line, so the market knows most of what the model doesn't when bowl lines first come out: opt-outs, coaching changes, motivation. Playoff games show no gap, in 25 games.
+
+*Tests.* k is fit on 2023–2024; each RMSE is Blend → Blend + k × feature:
+
+| Test | Games with the feature | k, 2023–2024 | RMSE 2023–2024 | RMSE 2025 | Picks' CLV 2025 | Rule 1 | Rule 2 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Conference strength | 128 of 134 | +0.64 (±0.85) | 17.25 → 17.04 | 15.31 → 15.36 | +0.47 → +0.10 (−0.37 ±0.72) | Fails | Fails |
+| 2. Distance to the site | 120, plus 60 neutral-site regular-season games | −0.97 (±2.13), the wrong sign | 17.25 → 17.35 | 15.31 → 15.41 | +0.47 → +0.58 | Fails | Fails |
+| 3. Common opponents | 67 (43 with only one) | −0.08 (±0.31), the wrong sign | 17.25 → 17.22 | 15.31 → 15.54 | +0.47 → +0.48 | Fails | Fails |
+| 4. Coaching change | 22 team-games, only 7 in 2023–2024 | +12.2 (±12.6) | 17.25 → 16.91 | 15.31 → 16.10 | +0.47 → +0.71 | Fails | Fails |
+
+- **Conference strength.** The figures are large: SEC teams beat Blend's end-of-season numbers by 4.0–7.2 points a game against other conferences in 2023–2025 (2026 so far: +11.1), and Mid-American teams fell short by 5.4–6.9 (2026: −8.0). Most of that is Blend understating big margins (Observations, below): power-conference teams are usually heavy favorites in those games. Bowls are mostly close matchups, and it didn't carry over.
+- **Distance.** The nearer team did no better than projected; if anything a little worse.
+- **Common opponents.** Half the bowls had at least one, mostly just one. Comparing scores against them added nothing to ratings that already include those games.
+- **Coaching changes.** Too few in 2023–2024 to fit (the 2023–2024 k made 2025 worse). Across all three seasons, outside the registered test: the 22 teams with an interim or new coach did 5.9 points worse than Blend projected (±5.5), but the closing line already had them 3.1 points lower (±2.4), and against the closing line they were within noise (−2.8 ±5.0). Most of that was in the opener; by the close the line moved 0.8 points more against them (±1.2). The market prices coaching changes.
+
+**Decision: keep bowl projections as they are**, and keep the Check the news label on bowls outside the playoff. Rule 3 doesn't come up. Don't retest distance or common opponents without a new idea. Coaching changes are worth another look once the 2026 and 2027 bowls double the cases.
+
+`python research/bowls.py` also lists this season's bowls with all four kinds of data as each matchup is set: context only, not a projection change.
+
 ---
 
 ## Observations (not experiments)
 
 Things seen while building or checking the tools. They weren't registered first, and the holdout has already been looked at, so none of them can be adopted on this evidence. Each needs its own registered test with a new reason, or new data such as the 2027 season.
 
+- **Blend understates margins** (December 6, 2026, found while checking E-002's conference figures). Each part is calibrated on its own: regressing final margins on FPI, Efficiency or Success rate gives a slope of about 1.0 in every split, as it does for the closing line. On Blend, their average, the slope is 1.14 (±0.08) on 2023–2024, 1.21 (±0.12) on 2025 and 1.09 (±0.12) on 2026. Each part is scaled to fit on its own; their average is less noisy than any of them, so it should be stretched, and isn't. In the regular season, favorites projected to win by 21+ beat Blend by 4.1 points on average, and power-conference teams (ACC, Big 12, Big Ten, SEC, and the 2023 Pac-12) beat it by 6.1 (±2.7) against FBS teams outside the power conferences, independents included, in weeks 3 and later (11.0 ±3.7 when projected to win by 14+). It would matter most for edges and cover chances on big spreads. This belongs with Workstream E7 (Blend weights): register a test before changing anything.
 - **Blend without Success rate** (November 29, 2026, `--variant blend_fpi_eff`, run as a demo of the scorecard). Blend as it was before November 10 (FPI and Efficiency) missed by less than today's Blend: RMSE −0.10 on 2023–2025 (margin −0.19 to −0.01) and −0.13 on 2026. CLV and hit rates showed no clear difference. Success rate was added on November 10 on hit rates at the opener and the close; it may be costing accuracy.

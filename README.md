@@ -407,6 +407,8 @@ Every two hours, the GitHub job runs `record.py`, which:
 
 **Home-field audit** (November 29, 2026, experiment E-001 in [`research/registry.md`](research/registry.md)): the home edge in 2023–2025 games was +2.81 ±0.70 points, and picks barely change between 2.0 and 4.0, so home field stays at 3.0.
 
+**Bowl matchups** (December 6, 2026, experiment E-002): four kinds of extra data on bowl opponents that rarely meet were tested on the 134 bowl and playoff games of 2023–2025: each conference's results against other conferences, distance to the site, common opponents, and a coaching change before the bowl. None improved the projections, so bowls keep their projections and the Check the news label. What the model lacks in bowls is who's playing: it misses bowls outside the playoff by 17.3 points, against 15.7 for the closing line (15.9 and 15.3 in the regular season). `python research/bowls.py` reproduces it and lists the same data for this season's bowls.
+
 The full **2026 review** is in [`docs/review-2026.md`](docs/review-2026.md): on the same games, the forward test matched the backtest (48.4% against 47.9% for picks made at the opener); 2026 was strong in weeks 3–7 and poor from week 11 on, while the line kept moving toward the picks. `research/review_2026.py` reproduces its numbers.
 
 The website's **Track record** tab shows the results by projection and edge size, with a link to that history. It leads with the **expected hit rate from line movement**, not the win-loss record, because the record needs hundreds of picks before it means much (after 50 picks its margin of error is about ±14 points). Line moves settle much faster: in the 2023–2026 backtest, every point the line moved toward a pick was worth about 3 points of hit rate (2.5 for totals). So the estimate is 50% plus that much for the average move, with its own margin of error. It assumes the closing line is about a coin flip, as it was in the backtest. To beat the 52.4% break-even, the line has to move about +0.8 points toward the picks on average.
@@ -628,6 +630,7 @@ fourth-and-value/
 ├── research/scorecard.py     # the walk-forward scorecard: grades the model or a variant on 2023-2026 (see research/registry.md)
 ├── research/registry.md      # every model experiment: registered before it runs, with its result and decision
 ├── research/hfa_audit.py     # experiment E-001, home field
+├── research/bowls.py         # experiment E-002, bowl matchups; lists this season's bowls with the same data
 ├── research/review_2026.py   # reproduces the numbers in docs/review-2026.md (the 2026 review)
 ├── docs/review-2026.md       # the 2026 review
 ├── health.py                 # forward-test health: checks the pick logs before each commit, and reports capture and four-point grading
