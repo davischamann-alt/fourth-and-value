@@ -22,6 +22,7 @@ Every model experiment, registered before its results are seen, with the result 
 | ID | Registered | Hypothesis | Change tested | Primary metric | Result | Decision |
 | --- | --- | --- | --- | --- | --- | --- |
 | E-001 | 2026-11-29 | The fixed 3.0-point home field is miscalibrated | Home field 2.0, 2.5, 3.0, 3.5, 4.0 | CLV, opener to close, of Blend's 1.5+ picks made at the opener | Home edge 2023–2025: +2.81 ±0.70 points. Picks barely move with home field; 2.0 had the most line value on 2023–2024 but was worse on both guardrails | **Keep 3.0** (failed rules 1, 2 and 4) |
+| E-002 | 2026-12-06 | Extra data on bowl matchups between teams that rarely meet improves the projection | Blend + k × each of: conference strength from non-conference games, distance to the site, common opponents, a coaching change before the bowl | RMSE against results in bowls | Pending | Pending |
 
 ---
 
@@ -82,6 +83,36 @@ The CLV margin of error is about ±0.13 for 2023–2024 and ±0.21 for each late
 **Decision: keep home field at 3.0.** Don't retest without a new reason, such as a full season showing a home edge outside 2.1–3.5, or a per-conference or per-stadium model.
 
 **Re-run on the scorecard** (November 29, `--variant hfa2.0`). Compared game by game, 2.0's CLV gain on 2023–2025 is +0.05 points (margin +0.00 to +0.09), just clear of zero. RMSE is worse (+0.03), and on 2026 CLV and hit rate are lower. The decision stands.
+
+---
+
+## E-002: Bowl matchups between teams that rarely meet
+
+**Registered December 6, 2026, before any of these tests were run.** Checked beforehand: which data exist (CollegeFootballData's bowl games, lines, venues and coaching records), not any results with them. Already known since October, and the reason bowls outside the playoff are labeled Check the news: in 2023–2025, picks in those bowls made at the opener went 42% for FPI and 47% for Blend (109 games), while playoff games went 60–68%.
+
+**Why.** Bowls match teams that rarely or never meet, usually from different conferences (Iowa against Auburn, say), at sites called neutral. The ratings put every team on one scale, but the links between conferences are a few non-conference games each fall. The question: is there extra data on such matchups that makes the projection better?
+
+**Data.** The 134 FBS bowl and playoff games of 2023–2025 from CollegeFootballData, with their opening and closing lines. Each projection uses only what was known before the game: adjusted points fit on every earlier game, ESPN FPI from the newest snapshot taken before kickoff, and Efficiency and Success rate from the regular season with the scales fit on 2023–2024 (as `research/scorecard.py` does). Blend is their average, as on the site. Neutral sites get no home field; playoff games on a campus get 3.0. Choose on the 2023–2024 bowls, validate on 2025's, and hold out 2026's, graded once they're played in January 2027.
+
+**First, diagnostics (no decision attached).** For bowls outside the playoff and playoff games separately, against the regular season (weeks 3 and later, 2023–2025): RMSE of each projection and of the opening and closing lines; Blend's 1.5+ picks made at the opener (record there, CLV to the close); and how far the line moves from the opener to the close.
+
+**Tests.** Four kinds of extra data. Each becomes a variant, Blend + k × feature, with k fit by least squares without a constant on the 2023–2024 bowls (the designated home team at a neutral site is paperwork, so there's no home edge to fit). Each feature is signed toward the home team.
+
+1. **Conference strength from non-conference games.** For each conference, the average amount its teams beat Blend's end-of-regular-season projection in that season's regular-season games against FBS teams from other conferences. Independents count as one group. Feature: the home team's conference figure minus the away team's. Expected sign: positive.
+2. **Distance to the site.** Great-circle miles from each team's home stadium (where it played most of its home games that season) to the venue. Feature: log2((away miles + 100) / (home miles + 100)), positive when the site is nearer the home team. Expected sign: positive (more fans in the stands). Neutral sites only; fit on the bowls plus the backtest's neutral-site regular-season games (conference championships and the like) from 2023–2024, the same question with more games.
+3. **Common opponents.** For bowls whose teams both played the same FBS team in the regular season: the average, over those opponents, of team A's margin against the opponent minus team B's, with 3.0 points taken off each home margin and added to each road margin. Variant: Blend + k × (common-opponent margin − Blend); games without a common opponent are unchanged. Coverage is reported.
+4. **A coaching change before the bowl.** A team counts as changed when CollegeFootballData's coaching records list a coach for it that season whose games are no more than the team's postseason games (an interim or new coach named after the regular season). Feature: +1 when the away team changed, −1 when the home team did. Expected sign: positive. About 4–8 bowl teams a season, so only a large effect can show.
+
+**Not tested.** *Head-to-head history:* teams that rarely meet last played years or decades earlier, with different players and coaches, so there's no reason to expect it to predict anything. *Opt-outs and transfers:* there's no historical record of who sat out to test with. The market prices them, which is why the label exists.
+
+**Primary metric:** RMSE against results in bowls, compared game by game. **Also reported:** RMSE against the closing line (does the market already price the feature?), and Blend's 1.5+ picks made at the opener (record there and CLV to the close).
+
+**Decision rule (set now).** A feature goes into bowl projections only if all three hold:
+1. On 2023–2024, k has the expected sign and its 95% margin of error excludes zero.
+2. On 2025, the 2023–2024 k lowers RMSE against results, and CLV of picks made at the opener isn't lower by more than its margin of error.
+3. On the 2026 bowls, once played, RMSE against results isn't higher.
+
+Four features are tested at once, so one may pass rule 1 by chance about one time in five; rules 2 and 3 are the check. Under the no-mid-season-changes rule nothing changes for the 2026 bowls: a feature that passes goes into the 2027 model. Showing any of this data on game pages as context doesn't change projections and doesn't depend on the result.
 
 ---
 
