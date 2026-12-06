@@ -1,21 +1,21 @@
 {
- "fetched_at": "2026-12-06T13:38:07.791745+00:00",
- "remaining": 480,
+ "fetched_at": "2026-12-06T21:55:52.968605+00:00",
+ "remaining": 478,
  "games": {
   "401862844": {
    "home": "Army",
    "away": "Navy",
-   "books": 6,
+   "books": 9,
    "spread_mid": -1.0,
-   "home_best": 0.0,
+   "home_best": -1.0,
    "home_price": -106,
    "away_best": -1.5,
-   "away_price": -115,
-   "total_mid": 38.25,
+   "away_price": -116,
+   "total_mid": 38.0,
    "over_best": 37.5,
-   "over_price": -120,
-   "under_best": 39.5,
-   "under_price": -103
+   "over_price": -114,
+   "under_best": 38.5,
+   "under_price": -120
   }
  }
 }
