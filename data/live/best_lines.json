@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-06T04:29:46.644252+00:00",
- "remaining": 482,
+ "fetched_at": "2026-12-06T13:38:07.791745+00:00",
+ "remaining": 480,
  "games": {
   "401862844": {
    "home": "Army",
@@ -10,7 +10,7 @@
    "home_best": 0.0,
    "home_price": -106,
    "away_best": -1.5,
-   "away_price": -109,
+   "away_price": -115,
    "total_mid": 38.25,
    "over_best": 37.5,
    "over_price": -120,
