@@ -23,3 +23,7 @@ seen_at,id,season,seasontype,week,kickoff,home,away,home_id,away_id,home_score,a
 2026-12-06T21:56Z,401873099,2026,2,13,2026-12-06T18:00Z,New Orleans Saints,Green Bay Packers,18,9,20,33
 2026-12-06T21:56Z,401873095,2026,2,13,2026-12-06T18:00Z,New York Giants,San Francisco 49ers,19,25,23,33
 2026-12-06T21:56Z,401873101,2026,2,13,2026-12-06T18:00Z,Tampa Bay Buccaneers,Los Angeles Chargers,27,24,20,12
+2026-12-07T03:35Z,401873103,2026,2,13,2026-12-06T21:05Z,Denver Broncos,Miami Dolphins,7,15,41,10
+2026-12-07T03:35Z,401873104,2026,2,13,2026-12-06T21:05Z,Arizona Cardinals,Philadelphia Eagles,22,21,39,38
+2026-12-07T03:35Z,401873106,2026,2,13,2026-12-06T21:25Z,Minnesota Vikings,Carolina Panthers,16,29,30,17
+2026-12-07T03:35Z,401873105,2026,2,13,2026-12-06T21:25Z,New England Patriots,Buffalo Bills,17,2,26,24
