@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-07T04:33:25Z",
+ "updated": "2026-12-07T07:48:34Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "pick:401874295",
+   "at": "2026-12-07T07:48:34Z",
+   "kind": "pick",
+   "game_id": "401874295",
+   "title": "New pick: BYU +1.5",
+   "text": "Indiana @ BYU, Fri Dec 18, 8:00 PM ET. Blend takes BYU +1.5, a 2.1-point edge, logged when the line first appeared. Worth a bet at BYU +2.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874297",
+   "at": "2026-12-07T07:48:34Z",
+   "kind": "pick",
+   "game_id": "401874297",
+   "title": "Check the news: Boise State +20.5",
+   "text": "Boise State @ Texas, Sat Dec 19, 3:30 PM ET. Blend takes Boise State +20.5, a 9.3-point edge, logged when the line first appeared. Worth a bet at this number at -110."
+  },
+  {
+   "key": "pick:401874298",
+   "at": "2026-12-07T07:48:34Z",
+   "kind": "pick",
+   "game_id": "401874298",
+   "title": "New pick: Miami -6.5",
+   "text": "Texas Tech @ Miami, Sat Dec 19, 7:30 PM ET. Blend takes Miami -6.5, a 3.9-point edge, logged when the line first appeared. Worth a bet at Miami -6 or better at -110; the site shows the best number on offer."
+  },
   {
    "key": "key:401874049:2026-12-04T06:51Z",
    "at": "2026-12-04T06:53:07Z",
@@ -219,30 +243,6 @@
    "game_id": "401858316",
    "title": "Line off 7: SMU @ Stanford",
    "text": "The line moved from Stanford +7 to Stanford +7.5, off 7, toward the model's pick (SMU). Sat Nov 28, 3:30 PM ET."
-  },
-  {
-   "key": "key:401864546:2026-11-27T19:30Z",
-   "at": "2026-11-27T19:31:28Z",
-   "kind": "key",
-   "game_id": "401864546",
-   "title": "Line onto 7: Air Force @ New Mexico",
-   "text": "The line moved from New Mexico -6.5 to New Mexico -7, onto 7, toward the model's pick (New Mexico). Fri Nov 27, 4:30 PM ET."
-  },
-  {
-   "key": "key:401869930:2026-11-27T19:30Z",
-   "at": "2026-11-27T19:31:28Z",
-   "kind": "key",
-   "game_id": "401869930",
-   "title": "Line onto 3: App State @ South Alabama",
-   "text": "The line moved from South Alabama -3.5 to South Alabama -3, onto 3, toward the model's pick (App State). Fri Nov 27, 3:00 PM ET."
-  },
-  {
-   "key": "pick:401869533",
-   "at": "2026-11-27T08:46:21Z",
-   "kind": "pick",
-   "game_id": "401869533",
-   "title": "New pick: Utah -2.5",
-   "text": "Texas Tech @ Utah, Fri Dec 4, 8:00 PM ET. Blend takes Utah -2.5, a 1.7-point edge, logged when the line first appeared. Worth a bet at Utah -1.5 or better at -110; the site shows the best number on offer."
   }
  ]
 }

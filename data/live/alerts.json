@@ -282,6 +282,9 @@
   "pick:401871099",
   "pick:401871101",
   "pick:401874049",
+  "pick:401874295",
+  "pick:401874297",
+  "pick:401874298",
   "total:401856736",
   "total:401856739",
   "total:401856742",
@@ -339,6 +342,30 @@
   "total:401871098"
  ],
  "items": [
+  {
+   "key": "pick:401874295",
+   "at": "2026-12-07T07:48:34Z",
+   "kind": "pick",
+   "game_id": "401874295",
+   "title": "New pick: BYU +1.5",
+   "text": "Indiana @ BYU, Fri Dec 18, 8:00 PM ET. Blend takes BYU +1.5, a 2.1-point edge, logged when the line first appeared. Worth a bet at BYU +2.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874297",
+   "at": "2026-12-07T07:48:34Z",
+   "kind": "pick",
+   "game_id": "401874297",
+   "title": "Check the news: Boise State +20.5",
+   "text": "Boise State @ Texas, Sat Dec 19, 3:30 PM ET. Blend takes Boise State +20.5, a 9.3-point edge, logged when the line first appeared. Worth a bet at this number at -110."
+  },
+  {
+   "key": "pick:401874298",
+   "at": "2026-12-07T07:48:34Z",
+   "kind": "pick",
+   "game_id": "401874298",
+   "title": "New pick: Miami -6.5",
+   "text": "Texas Tech @ Miami, Sat Dec 19, 7:30 PM ET. Blend takes Miami -6.5, a 3.9-point edge, logged when the line first appeared. Worth a bet at Miami -6 or better at -110; the site shows the best number on offer."
+  },
   {
    "key": "key:401874049:2026-12-04T06:51Z",
    "at": "2026-12-04T06:53:07Z",
@@ -1914,30 +1941,6 @@
    "game_id": "401858514",
    "title": "Line onto 7: Oregon @ Ohio State",
    "text": "The line moved from Ohio State -7.5 to Ohio State -7, onto 7, away from the model's pick (Ohio State). Sat Nov 7, 12:00 AM ET."
-  },
-  {
-   "key": "key:401864535:2026-11-01T23:21Z",
-   "at": "2026-11-01T23:22:02Z",
-   "kind": "key",
-   "game_id": "401864535",
-   "title": "Line onto 7: Wyoming @ UNLV",
-   "text": "The line moved from UNLV -7.5 to UNLV -7, onto 7, away from the model's pick (UNLV). Sat Nov 7, 10:30 PM ET."
-  },
-  {
-   "key": "pick:401869936",
-   "at": "2026-11-01T20:34:49Z",
-   "kind": "pick",
-   "game_id": "401869936",
-   "title": "Lean: Arkansas State -14.5",
-   "text": "UL Monroe @ Arkansas State, Sat Nov 7, 3:00 PM ET. Market-anchored takes Arkansas State -14.5, a 2.5-point edge, logged when the line first appeared."
-  },
-  {
-   "key": "pick:401856851",
-   "at": "2026-11-01T20:34:49Z",
-   "kind": "pick",
-   "game_id": "401856851",
-   "title": "Lean: Houston -10.5",
-   "text": "Cincinnati @ Houston, Sat Nov 7, 3:30 PM ET. Market-anchored takes Houston -10.5, a 1.6-point edge, logged when the line first appeared."
   }
  ]
 }
