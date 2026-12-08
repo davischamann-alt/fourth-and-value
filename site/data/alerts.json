@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-08T18:42:18Z",
+ "updated": "2026-12-08T21:14:37Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874298:2026-12-08T21:13Z",
+   "at": "2026-12-08T21:14:37Z",
+   "kind": "key",
+   "game_id": "401874298",
+   "title": "Line onto 7: Texas Tech @ Miami",
+   "text": "The line moved from Miami -6.5 to Miami -7, onto 7, toward the model's pick (Miami). Sat Dec 19, 7:30 PM ET."
+  },
   {
    "key": "key:401874427:2026-12-08T18:41Z",
    "at": "2026-12-08T18:42:18Z",
@@ -235,14 +243,6 @@
    "game_id": "401874295",
    "title": "New pick: BYU +1.5",
    "text": "Indiana @ BYU, Fri Dec 18, 8:00 PM ET. Blend takes BYU +1.5, a 2.1-point edge, logged when the line first appeared. Worth a bet at BYU +2.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874297",
-   "at": "2026-12-07T07:48:34Z",
-   "kind": "pick",
-   "game_id": "401874297",
-   "title": "Check the news: Boise State +20.5",
-   "text": "Boise State @ Texas, Sat Dec 19, 3:30 PM ET. Blend takes Boise State +20.5, a 9.3-point edge, logged when the line first appeared. Worth a bet at this number at -110."
   }
  ]
 }

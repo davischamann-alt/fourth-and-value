@@ -120,6 +120,7 @@
   "key:401871096:2026-10-26T15:15Z",
   "key:401871096:2026-10-29T05:55Z",
   "key:401874049:2026-12-04T06:51Z",
+  "key:401874298:2026-12-08T21:13Z",
   "key:401874427:2026-12-08T18:41Z",
   "key:401874429:2026-12-08T18:41Z",
   "pick:401856742",
@@ -370,6 +371,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874298:2026-12-08T21:13Z",
+   "at": "2026-12-08T21:14:37Z",
+   "kind": "key",
+   "game_id": "401874298",
+   "title": "Line onto 7: Texas Tech @ Miami",
+   "text": "The line moved from Miami -6.5 to Miami -7, onto 7, toward the model's pick (Miami). Sat Dec 19, 7:30 PM ET."
+  },
   {
    "key": "key:401874427:2026-12-08T18:41Z",
    "at": "2026-12-08T18:42:18Z",
@@ -1961,14 +1970,6 @@
    "game_id": "401856857",
    "title": "Line off 3: Arizona State @ UCF",
    "text": "The line moved from UCF -3 to UCF -3.5, off 3, toward the model's pick (UCF). Sat Nov 14, 12:00 AM ET."
-  },
-  {
-   "key": "key:401856886:2026-11-09T20:48Z",
-   "at": "2026-11-09T20:50:11Z",
-   "kind": "key",
-   "game_id": "401856886",
-   "title": "Line off 3: Auburn @ Mississippi State",
-   "text": "The line moved from Mississippi State +3 to Mississippi State +2.5, off 3, toward the model's pick (Mississippi State). Sat Nov 14, 12:00 PM ET."
   }
  ]
 }
