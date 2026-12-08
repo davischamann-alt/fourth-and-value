@@ -1,9 +1,217 @@
 {
- "updated": "2026-12-07T15:37:05Z",
+ "updated": "2026-12-08T05:08:25Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "pick:401874403",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874403",
+   "title": "Check the news: Tulsa -7",
+   "text": "Kennesaw State @ Tulsa, Tue Dec 15, 5:30 PM ET. Blend takes Tulsa -7, a 2.0-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Tulsa -6 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874404",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874404",
+   "title": "New pick: North Texas -11.5",
+   "text": "Buffalo @ North Texas, Tue Dec 15, 9:00 PM ET. Blend takes North Texas -11.5, a 3.8-point edge, logged when the line first appeared. QB change: James Tyre led North Texas's passing in the last 2 games; Tayven Jackson led it in 10 of 13 games. The ratings mostly reflect Tayven Jackson's games. Worth a bet at North Texas -11 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874405",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874405",
+   "title": "Check the news: Florida Atlantic +3",
+   "text": "UConn @ Florida Atlantic, Fri Dec 18, 11:00 AM ET. Blend takes Florida Atlantic +3, a 7.7-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at this number at -110."
+  },
+  {
+   "key": "pick:401874406",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874406",
+   "title": "Check the news: Alabama -13.5",
+   "text": "Cincinnati @ Alabama, Fri Dec 18, 2:30 PM ET. Blend takes Alabama -13.5, a 4.0-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Alabama -13 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874412",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874412",
+   "title": "Check the news: Louisiana +1.5",
+   "text": "Louisiana @ Jacksonville State, Wed Dec 23, 2:00 PM ET. Blend takes Louisiana +1.5, a 2.4-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Louisiana +2.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874413",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874413",
+   "title": "Check the news: UTSA +7.5",
+   "text": "UTSA @ Air Force, Wed Dec 23, 5:30 PM ET. Blend takes UTSA +7.5, a 5.8-point edge, logged when the line first appeared. QB change: Evan Medders led Air Force's passing in the last 2 games; Liam Szarka led it in 4 of 7 games. The ratings mostly reflect Liam Szarka's games. Worth a bet at UTSA +8 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401915245",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401915245",
+   "title": "Check the news: Oregon State -1.5",
+   "text": "Stanford @ Oregon State, Wed Dec 23, 7:30 PM ET. Blend takes Oregon State -1.5, a 9.6-point edge, logged when the line first appeared. QB change: Maalik Murphy led Oregon State's passing in the last 3 games; Braden Atkinson led it in 9 of 12 games. The ratings mostly reflect Braden Atkinson's games. Worth a bet at this number at -110."
+  },
+  {
+   "key": "pick:401874414",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874414",
+   "title": "New pick: New Mexico +3",
+   "text": "Liberty @ New Mexico, Wed Dec 23, 9:00 PM ET. Blend takes New Mexico +3, a 2.8-point edge, logged when the line first appeared. QB change: Luke Moga led New Mexico's passing in the last 3 games; Toa Fa'avae led it in 8 of 13 games. The ratings mostly reflect Toa Fa'avae's games. Worth a bet at New Mexico +4 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874416",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874416",
+   "title": "Check the news: UNLV -1.5",
+   "text": "San Diego State @ UNLV, Thu Dec 24, 7:00 PM ET. Blend takes UNLV -1.5, a 3.7-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at UNLV -0.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874417",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874417",
+   "title": "Check the news: Northwestern -1.5",
+   "text": "Virginia @ Northwestern, Sat Dec 26, 12:00 PM ET. Blend takes Northwestern -1.5, a 2.5-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Northwestern -0.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874418",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874418",
+   "title": "New pick: James Madison -2.5",
+   "text": "James Madison @ Pittsburgh, Sat Dec 26, 2:00 PM ET. Blend takes James Madison -2.5, a 1.7-point edge, logged when the line first appeared. QB change: Corey Dailey led Pittsburgh's passing in the last game; Mason Heintschel led it in 5 of 12 games. The ratings mostly reflect Mason Heintschel's games. The pick includes the QB adjustment: 2 points off Pittsburgh. Worth a bet at James Madison -1.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874419",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874419",
+   "title": "New pick: North Carolina -4",
+   "text": "Illinois @ North Carolina, Sat Dec 26, 3:30 PM ET. Blend takes North Carolina -4, a 3.0-point edge, logged when the line first appeared. QB change: Travis Burgess led North Carolina's passing in the last 2 games; Billy Edwards Jr. led it in 10 of 12 games. The ratings mostly reflect Billy Edwards Jr.'s games. The pick includes the QB adjustment: 2 points off Illinois. Worth a bet at North Carolina -3 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874420",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874420",
+   "title": "Check the news: Central Michigan +2.5",
+   "text": "Marshall @ Central Michigan, Sat Dec 26, 5:30 PM ET. Blend takes Central Michigan +2.5, a 2.3-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Central Michigan +3.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874423",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874423",
+   "title": "Check the news: Army +3.5",
+   "text": "Army @ Virginia Tech, Mon Dec 28, 2:00 PM ET. Blend takes Army +3.5, a 2.1-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Army +4.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874424",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874424",
+   "title": "Check the news: East Carolina +11.5",
+   "text": "East Carolina @ South Carolina, Tue Dec 29, 2:00 PM ET. Blend takes East Carolina +11.5, a 4.6-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at East Carolina +12 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874425",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874425",
+   "title": "Check the news: Oklahoma State -2.5",
+   "text": "Oklahoma State @ Clemson, Tue Dec 29, 5:30 PM ET. Blend takes Oklahoma State -2.5, a 8.9-point edge, logged when the line first appeared. QB change: Trent Pearman led Clemson's passing in the last 2 games; Tait Reynolds led it in 7 of 11 games. The ratings mostly reflect Tait Reynolds's games. Worth a bet at this number at -110."
+  },
+  {
+   "key": "pick:401874427",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874427",
+   "title": "Check the news: Louisville +7",
+   "text": "Louisville @ Auburn, Wed Dec 30, 11:30 AM ET. Blend takes Louisville +7, a 12.2-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at this number at -110."
+  },
+  {
+   "key": "pick:401874428",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874428",
+   "title": "Check the news: Penn State +3",
+   "text": "Penn State @ Kentucky, Wed Dec 30, 3:00 PM ET. Blend takes Penn State +3, a 4.3-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Penn State +3.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874429",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874429",
+   "title": "Check the news: Nebraska +2.5",
+   "text": "Florida @ Nebraska, Thu Dec 31, 12:00 PM ET. Blend takes Nebraska +2.5, a 5.5-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Nebraska +3 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874431",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874431",
+   "title": "Check the news: Baylor +2.5",
+   "text": "Baylor @ Missouri, Thu Dec 31, 7:30 PM ET. Blend takes Baylor +2.5, a 2.9-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Baylor +3.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874433",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874433",
+   "title": "Check the news: Memphis +2.5",
+   "text": "Memphis @ Louisiana Tech, Sat Jan 2, 3:30 PM ET. Blend takes Memphis +2.5, a 2.4-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Memphis +3.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401923399",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401923399",
+   "title": "Check the news: Ohio +10",
+   "text": "Ohio @ North Dakota State, Sat Jan 2, 4:30 PM ET. Blend takes Ohio +10, a 5.5-point edge, logged when the line first appeared. QB change: Levi Davis led Ohio's passing in the last game; Nick Poulos led it in 7 of 12 games. The ratings mostly reflect Nick Poulos's games. Worth a bet at Ohio +10.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "pick:401874395",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "pick",
+   "game_id": "401874395",
+   "title": "Check the news: LSU -6.5",
+   "text": "Iowa State @ LSU, Sat Jan 2, 7:30 PM ET. Blend takes LSU -6.5, a 13.5-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at this number at -110."
+  },
+  {
+   "key": "total:401874422",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "total",
+   "game_id": "401874422",
+   "title": "Check the news: Over 41.5",
+   "text": "Minnesota @ UCF, Sat Dec 26, 7:30 PM ET. Market-anchored takes the over 41.5 (projects 43.6), a 2.1-point edge, logged when the total first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Over 40.5 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "total:401874427",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "total",
+   "game_id": "401874427",
+   "title": "Check the news: Over 49.5",
+   "text": "Louisville @ Auburn, Wed Dec 30, 11:30 AM ET. Market-anchored takes the over 49.5 (projects 51.1), a 1.6-point edge, logged when the total first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Over 48 or better at -110; the site shows the best number on offer."
+  },
+  {
+   "key": "total:401874433",
+   "at": "2026-12-08T05:08:25Z",
+   "kind": "total",
+   "game_id": "401874433",
+   "title": "Check the news: Over 59.5",
+   "text": "Memphis @ Louisiana Tech, Sat Jan 2, 3:30 PM ET. Market-anchored takes the over 59.5 (projects 61.3), a 1.8-point edge, logged when the total first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Over 58.5 or better at -110; the site shows the best number on offer."
+  },
   {
    "key": "pick:401874295",
    "at": "2026-12-07T07:48:34Z",
@@ -35,214 +243,6 @@
    "game_id": "401874049",
    "title": "Line off 7: North Dakota State @ New Mexico",
    "text": "The line moved from New Mexico -7 to New Mexico -9.5, off 7, toward the model's pick (New Mexico). Fri Dec 4, 9:00 PM ET."
-  },
-  {
-   "key": "key:401858318:2026-12-03T07:41Z",
-   "at": "2026-12-03T07:42:50Z",
-   "kind": "key",
-   "game_id": "401858318",
-   "title": "Line onto 3: Wake Forest @ Miami",
-   "text": "The line moved from Miami -3.5 to Miami -3, onto 3, toward the model's pick (Wake Forest). Sat Dec 5, 12:00 PM ET."
-  },
-  {
-   "key": "key:401869532:2026-12-03T07:41Z",
-   "at": "2026-12-03T07:42:50Z",
-   "kind": "key",
-   "game_id": "401869532",
-   "title": "Line off 7: North Texas @ UTSA",
-   "text": "The line moved from UTSA -7 to UTSA -6.5, off 7, toward the model's pick (North Texas). Sat Dec 5, 8:00 PM ET."
-  },
-  {
-   "key": "key:401869532:2026-12-02T05:52Z",
-   "at": "2026-12-02T05:53:31Z",
-   "kind": "key",
-   "game_id": "401869532",
-   "title": "Line onto 7: North Texas @ UTSA",
-   "text": "The line moved from UTSA -7.5 to UTSA -7, onto 7, toward the model's pick (North Texas). Sat Dec 5, 8:00 PM ET."
-  },
-  {
-   "key": "key:401869534:2026-12-02T05:52Z",
-   "at": "2026-12-02T05:53:31Z",
-   "kind": "key",
-   "game_id": "401869534",
-   "title": "Line through 7: Indiana @ UCLA",
-   "text": "The line moved from UCLA +14 to UCLA -14, through 7, toward the model's pick (UCLA). Sat Dec 5, 8:00 PM ET."
-  },
-  {
-   "key": "key:401858318:2026-11-30T15:38Z",
-   "at": "2026-11-30T15:39:18Z",
-   "kind": "key",
-   "game_id": "401858318",
-   "title": "Line off 3: Wake Forest @ Miami",
-   "text": "The line moved from Miami -3 to Miami -3.5, off 3, away from the model's pick (Wake Forest). Sat Dec 5, 12:00 PM ET."
-  },
-  {
-   "key": "pick:401862844",
-   "at": "2026-11-30T07:55:03Z",
-   "kind": "pick",
-   "game_id": "401862844",
-   "title": "New pick: Navy +1.5",
-   "text": "Navy @ Army, Sat Dec 12, 3:00 PM ET. Blend takes Navy +1.5, a 3.0-point edge, logged when the line first appeared. Worth a bet at Navy +2.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "total:401862844",
-   "at": "2026-11-30T07:55:03Z",
-   "kind": "total",
-   "game_id": "401862844",
-   "title": "New pick: Over 40.5",
-   "text": "Navy @ Army, Sat Dec 12, 3:00 PM ET. Market-anchored takes the over 40.5 (projects 43.5), a 3.0-point edge, logged when the total first appeared. Worth a bet at Over 39.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874049",
-   "at": "2026-11-29T21:48:38Z",
-   "kind": "pick",
-   "game_id": "401874049",
-   "title": "New pick: New Mexico -7",
-   "text": "North Dakota State @ New Mexico, Fri Dec 4, 9:00 PM ET. Blend takes New Mexico -7, a 3.2-point edge, logged when the line first appeared. QB change: Luke Moga led New Mexico's passing in the last 2 games; Toa Fa'avae led it in 8 of 12 games. The ratings mostly reflect Toa Fa'avae's games. Worth a bet at New Mexico -6 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "key:401869536:2026-11-29T21:48Z",
-   "at": "2026-11-29T21:48:38Z",
-   "kind": "key",
-   "game_id": "401869536",
-   "title": "Line off 7: Toledo @ Buffalo",
-   "text": "The line moved from Buffalo +7 to Buffalo +7.5, off 7, toward the model's pick (Toledo). Sat Dec 5, 12:00 PM ET."
-  },
-  {
-   "key": "pick:401869534",
-   "at": "2026-11-29T13:30:09Z",
-   "kind": "pick",
-   "game_id": "401869534",
-   "title": "Check the news: UCLA +13.5",
-   "text": "Indiana @ UCLA, Sat Dec 5, 8:00 PM ET. Blend takes UCLA +13.5, a 8.0-point edge, logged when the line first appeared. Worth a bet at this number at -110."
-  },
-  {
-   "key": "pick:401869535",
-   "at": "2026-11-29T03:06:33Z",
-   "kind": "pick",
-   "game_id": "401869535",
-   "title": "New pick: Liberty -13.5",
-   "text": "Jacksonville State @ Liberty, Fri Dec 4, 7:00 PM ET. Blend takes Liberty -13.5, a 2.4-point edge, logged when the line first appeared. Worth a bet at Liberty -12.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401869532",
-   "at": "2026-11-29T03:06:33Z",
-   "kind": "pick",
-   "game_id": "401869532",
-   "title": "Check the news: North Texas +7.5",
-   "text": "North Texas @ UTSA, Sat Dec 5, 8:00 PM ET. Blend takes North Texas +7.5, a 8.5-point edge, logged when the line first appeared. QB change: James Tyre led North Texas's passing in the last game; Tayven Jackson led it in 10 of 12 games. The ratings mostly reflect Tayven Jackson's games. Worth a bet at this number at -110."
-  },
-  {
-   "key": "total:401869532",
-   "at": "2026-11-29T03:06:33Z",
-   "kind": "total",
-   "game_id": "401869532",
-   "title": "New pick: Over 53.5",
-   "text": "North Texas @ UTSA, Sat Dec 5, 8:00 PM ET. Market-anchored takes the over 53.5 (projects 56.0), a 2.5-point edge, logged when the total first appeared. QB change: James Tyre led North Texas's passing in the last game; Tayven Jackson led it in 10 of 12 games. The ratings mostly reflect Tayven Jackson's games. Worth a bet at Over 52.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "key:401858318:2026-11-29T03:05Z",
-   "at": "2026-11-29T03:06:33Z",
-   "kind": "key",
-   "game_id": "401858318",
-   "title": "Line onto 3: Wake Forest @ Miami",
-   "text": "The line moved from Miami -2.5 to Miami -3, onto 3, away from the model's pick (Wake Forest). Sat Dec 5, 12:00 PM ET."
-  },
-  {
-   "key": "key:401860929:2026-11-28T21:46Z",
-   "at": "2026-11-28T21:47:31Z",
-   "kind": "key",
-   "game_id": "401860929",
-   "title": "Line off 3: San Diego State @ Washington State",
-   "text": "The line moved from Washington State -3 to Washington State -3.5, off 3, toward the model's pick (Washington State). Sat Nov 28, 6:30 PM ET."
-  },
-  {
-   "key": "key:401858316:2026-11-28T18:13Z",
-   "at": "2026-11-28T18:13:57Z",
-   "kind": "key",
-   "game_id": "401858316",
-   "title": "Line onto 7: SMU @ Stanford",
-   "text": "The line moved from Stanford +7.5 to Stanford +7, onto 7, away from the model's pick (SMU). Sat Nov 28, 3:30 PM ET."
-  },
-  {
-   "key": "key:401860927:2026-11-28T18:13Z",
-   "at": "2026-11-28T18:13:57Z",
-   "kind": "key",
-   "game_id": "401860927",
-   "title": "Line off 3: Oregon State @ Fresno State",
-   "text": "The line moved from Fresno State -3 to Fresno State -2.5, off 3, toward the model's pick (Oregon State). Sat Nov 28, 10:00 PM ET."
-  },
-  {
-   "key": "key:401866475:2026-11-28T18:13Z",
-   "at": "2026-11-28T18:13:57Z",
-   "kind": "key",
-   "game_id": "401866475",
-   "title": "Line off 3: Massachusetts @ Bowling Green",
-   "text": "The line moved from Bowling Green -3 to Bowling Green -3.5, off 3, away from the model's pick (Massachusetts). Sat Nov 28, 3:30 PM ET."
-  },
-  {
-   "key": "key:401871062:2026-11-28T18:13Z",
-   "at": "2026-11-28T18:13:57Z",
-   "kind": "key",
-   "game_id": "401871062",
-   "title": "Line onto 3: Jacksonville State @ Delaware",
-   "text": "The line moved from Delaware -2.5 to Delaware -3, onto 3, away from the model's pick (Jacksonville State). Sat Nov 28, 3:30 PM ET."
-  },
-  {
-   "key": "key:401858317:2026-11-28T13:10Z",
-   "at": "2026-11-28T13:11:51Z",
-   "kind": "key",
-   "game_id": "401858317",
-   "title": "Line off 3: Virginia @ Virginia Tech",
-   "text": "The line moved from Virginia Tech -3 to Virginia Tech -2.5, off 3, toward the model's pick (Virginia). Sat Nov 28, 3:00 PM ET."
-  },
-  {
-   "key": "key:401858537:2026-11-28T13:10Z",
-   "at": "2026-11-28T13:11:51Z",
-   "kind": "key",
-   "game_id": "401858537",
-   "title": "Line off 3: Illinois @ Northwestern",
-   "text": "The line moved from Northwestern -3 to Northwestern -3.5, off 3, toward the model's pick (Northwestern). Sat Nov 28, 12:30 PM ET."
-  },
-  {
-   "key": "key:401862839:2026-11-28T13:10Z",
-   "at": "2026-11-28T13:11:51Z",
-   "kind": "key",
-   "game_id": "401862839",
-   "title": "Line onto 7: Tulane @ South Florida",
-   "text": "The line moved from South Florida -6.5 to South Florida -7, onto 7, toward the model's pick (South Florida). Sat Nov 28, 3:30 PM ET."
-  },
-  {
-   "key": "pick:401869536",
-   "at": "2026-11-28T02:47:04Z",
-   "kind": "pick",
-   "game_id": "401869536",
-   "title": "New pick: Toledo -7",
-   "text": "Toledo @ Buffalo, Sat Dec 5, 12:00 PM ET. Blend takes Toledo -7, a 5.0-point edge, logged when the line first appeared. Worth a bet at Toledo -6.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "key:401858537:2026-11-28T02:45Z",
-   "at": "2026-11-28T02:47:04Z",
-   "kind": "key",
-   "game_id": "401858537",
-   "title": "Line onto 3: Illinois @ Northwestern",
-   "text": "The line moved from Northwestern -2.5 to Northwestern -3, onto 3, toward the model's pick (Northwestern). Sat Nov 28, 12:30 PM ET."
-  },
-  {
-   "key": "key:401860929:2026-11-28T02:45Z",
-   "at": "2026-11-28T02:47:04Z",
-   "kind": "key",
-   "game_id": "401860929",
-   "title": "Line onto 3: San Diego State @ Washington State",
-   "text": "The line moved from Washington State -2.5 to Washington State -3, onto 3, toward the model's pick (Washington State). Sat Nov 28, 6:30 PM ET."
-  },
-  {
-   "key": "key:401858316:2026-11-27T19:30Z",
-   "at": "2026-11-27T19:31:28Z",
-   "kind": "key",
-   "game_id": "401858316",
-   "title": "Line off 7: SMU @ Stanford",
-   "text": "The line moved from Stanford +7 to Stanford +7.5, off 7, toward the model's pick (SMU). Sat Nov 28, 3:30 PM ET."
   }
  ]
 }
