@@ -179,15 +179,23 @@ def grade_extra(df, market):
 
 
 def weeks_to_check():
-    """The current week, plus the next one so Sunday's opening lines for it are caught."""
+    """The current week, plus the next one so Sunday's opening lines for it are caught. In the next-to-last
+    week of the regular season the bowls week is read too: on selection Sunday the playoff's lines open
+    with one more regular-season week (Army-Navy) still ahead. In 2026 the four first-round lines were up
+    on Sunday, December 6, and the job first saw them Monday morning, after ESPN's week changed."""
     games, info = sources.week_scoreboard()
     out = [(info, games)]
-    key = (info["seasontype"], info["week"])
-    if key in info["calendar"] and info["calendar"].index(key) + 1 < len(info["calendar"]):
-        st, wk = info["calendar"][info["calendar"].index(key) + 1]
-        nxt, ninfo = sources.week_scoreboard(info["season"], st, wk)
-        # ESPN's "Bowls" week also lists every playoff game, and so does its "CFP" week: keep each once
-        out.append((ninfo, nxt[~nxt.id.isin(games.id)]))
+    cal, key = info["calendar"], (info["seasontype"], info["week"])
+    if key in cal:
+        i = cal.index(key)
+        ahead = 2 if [st for st, _ in cal[i:i + 3]] == [2, 2, 3] else 1
+        seen = set(games.id)
+        for st, wk in cal[i + 1:i + 1 + ahead]:
+            nxt, ninfo = sources.week_scoreboard(info["season"], st, wk)
+            # ESPN's "Bowls" week also lists every playoff game, and so does its "CFP" week: keep each once
+            nxt = nxt[~nxt.id.isin(seen)]
+            seen |= set(nxt.id)
+            out.append((ninfo, nxt))
     return out
 
 
