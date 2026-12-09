@@ -122,6 +122,7 @@
   "key:401874049:2026-12-04T06:51Z",
   "key:401874298:2026-12-08T21:13Z",
   "key:401874427:2026-12-08T18:41Z",
+  "key:401874427:2026-12-09T04:51Z",
   "key:401874429:2026-12-08T18:41Z",
   "pick:401856742",
   "pick:401856751",
@@ -371,6 +372,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874427:2026-12-09T04:51Z",
+   "at": "2026-12-09T04:52:15Z",
+   "kind": "key",
+   "game_id": "401874427",
+   "title": "Line onto 7: Louisville @ Auburn",
+   "text": "The line moved from Auburn -7.5 to Auburn -7, onto 7, toward the model's pick (Louisville). Wed Dec 30, 11:30 AM ET."
+  },
   {
    "key": "key:401874298:2026-12-08T21:13Z",
    "at": "2026-12-08T21:14:37Z",
@@ -1962,14 +1971,6 @@
    "game_id": "401856857",
    "title": "Line onto 3: Arizona State @ UCF",
    "text": "The line moved from UCF -3.5 to UCF -3, onto 3, away from the model's pick (UCF). Sat Nov 14, 12:00 AM ET."
-  },
-  {
-   "key": "key:401856857:2026-11-09T20:48Z",
-   "at": "2026-11-09T20:50:11Z",
-   "kind": "key",
-   "game_id": "401856857",
-   "title": "Line off 3: Arizona State @ UCF",
-   "text": "The line moved from UCF -3 to UCF -3.5, off 3, toward the model's pick (UCF). Sat Nov 14, 12:00 AM ET."
   }
  ]
 }
