@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-09T04:52:15Z",
+ "updated": "2026-12-09T21:16:40Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874418:2026-12-09T21:15Z",
+   "at": "2026-12-09T21:16:40Z",
+   "kind": "key",
+   "game_id": "401874418",
+   "title": "Line onto 3: James Madison @ Pittsburgh",
+   "text": "The line moved from Pittsburgh +2.5 to Pittsburgh +3, onto 3, toward the model's pick (James Madison). Sat Dec 26, 2:00 PM ET."
+  },
   {
    "key": "key:401874427:2026-12-09T04:51Z",
    "at": "2026-12-09T04:52:15Z",
@@ -235,14 +243,6 @@
    "game_id": "401874427",
    "title": "Check the news: Over 49.5",
    "text": "Louisville @ Auburn, Wed Dec 30, 11:30 AM ET. Market-anchored takes the over 49.5 (projects 51.1), a 1.6-point edge, logged when the total first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Over 48 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "total:401874433",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "total",
-   "game_id": "401874433",
-   "title": "Check the news: Over 59.5",
-   "text": "Memphis @ Louisiana Tech, Sat Jan 2, 3:30 PM ET. Market-anchored takes the over 59.5 (projects 61.3), a 1.8-point edge, logged when the total first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Over 58.5 or better at -110; the site shows the best number on offer."
   }
  ]
 }
