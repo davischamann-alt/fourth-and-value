@@ -446,8 +446,12 @@ function renderGames() {
   const ahead = rows.filter(({ g }) => g.state !== "post"), done = rows.filter(({ g }) => g.state === "post");
   if (byDay) done.reverse();
   if (state.filter === "final") { drawGames(cards(done)); return; }  // the Final filter: just the finished games, no fold
+  // Bowl weeks: why the picks there say Check the news, once above the list rather than on every card (isBowl)
+  const bowls = ahead.some(({ g, ev }) => g.state === "pre" && isBowl(g) && ev.tier === "check");
+  const note = bowls ? `<p class="list-note"><b>Bowl games:</b> opt-outs, transfers and coaching changes aren't in the model, so a pick
+      in a bowl outside the playoff says <b>Check the news</b>. In 2023-2025 those picks went 42-47% at the opening line. Check who's playing.</p>` : "";
   const open = !ahead.length || store.get("finalsOpen", false);
-  drawGames(cards(ahead) + (done.length ? `<details class="finals"${open ? " open" : ""}${ahead.length ? "" : " data-auto"}>
+  drawGames(note + cards(ahead) + (done.length ? `<details class="finals"${open ? " open" : ""}${ahead.length ? "" : " data-auto"}>
       <summary><h2 class="day-head">Final · ${done.length} game${done.length === 1 ? "" : "s"}<span class="finals-act" aria-hidden="true"></span></h2></summary>
       ${cards(done)}</details>` : ""));
 }
@@ -486,7 +490,7 @@ function drawGames(html) {
   for (const [was, now] of patch($("#games"), html, "article.game[data-game]", (x) => x.dataset.game) || []) {
     const before = $$(".team .score", was);
     $$(".team .score", now).forEach((s, i) => { if (before[i] && before[i].textContent !== s.textContent) s.classList.add("bump"); });
-    const from = $(".bar i", was)?.style.width, bar = $(".bar i", now);
+    const from = $(".meter i", was)?.style.width, bar = $(".meter i", now);
     if (from && bar && bar.style.width !== from) {
       const to = bar.style.width;
       bar.style.width = from;
@@ -506,14 +510,19 @@ function noMatch(q, n) {
     <button class="link" type="button" data-clear-search>Clear the search</button>`;
 }
 
+/** A spread for display, with a real minus sign: "−7", "+3.5", "PK". */
+const signed = (x) => fmtLine(x).replace("-", "−");
+
+/** A team's row on a card: before kickoff its own spread on the right (−7 for the favorite), after that its score. */
 function teamRow(t, g, picked) {
   const showScore = g.state !== "pre";
   const lost = g.state === "post" && t.winner === false;
+  const spread = g.line == null ? "" : signed(t === g.home ? g.line : -g.line);
   return `<div class="team${lost ? " lost" : ""}${picked ? " picked" : ""}">
     ${logoImg(t)}
     <span class="name">${t.rank ? `<span class="rank">${t.rank}</span>` : ""}${esc(t.name)}<span class="rec">${esc(t.record)}</span></span>
     ${picked ? `<span class="pick-tag">Pick</span>` : ""}
-    ${showScore ? `<span class="score">${t.score}</span>` : ""}
+    ${showScore ? `<span class="score">${t.score}</span>` : `<span class="spread">${spread}</span>`}
   </div>`;
 }
 
@@ -675,60 +684,65 @@ function tagsHtml(g) {
   return tags ? `<span class="game-tags">${tags}</span>` : "";
 }
 
+/** A game card: the teams with their spreads (scores once it starts), one small line with the model's number,
+ *  where the line opened and the over/under, and the call: the label, the pick and its chance. The longer
+ *  notes (why it's Check the news, how far the line has moved, the best number on offer) are on the game page;
+ *  tags at the top flag a QB change or absence and wind, and bowl weeks get one note above the list. */
 function card(g, ev, isTracked) {
   const time = g.state === "pre" ? kickTime(g) : g.status;
   const statusCls = g.state === "in" ? "status live" : "status";
-  const moved = g.openLine != null && g.line != null && g.openLine !== g.line
-    ? `<span class="open"> opened ${fmtLine(g.openLine)}</span>` : "";
-  const movedTotal = g.openTotal != null && g.total != null && g.openTotal !== g.total
-    ? `<span class="open"> opened ${g.openTotal}</span>` : "";
-  const homeLine = g.line == null ? "—" : `${esc(g.home.abbr)} ${fmtLine(g.line)}`;
-  let body;
-  if (ev.margin == null || ev.line == null) {
-    body = `<div class="nopick">${esc(ev.reason)}</div>`;
-  } else {
-    const fav = ev.margin >= 0 ? g.home : g.away;
-    const modelTxt = ev.total ? `${ev.margin.toFixed(1)} pts`
-      : Math.abs(ev.margin) < 0.05 ? "Even" : `${esc(fav.abbr)} by ${Math.abs(ev.margin).toFixed(1)}`;
-    const hits = ev.total ? "hits" : "covers";
-    // pregame, the bar is the chance at the best number on offer, and its yellow line the chance that price
-    // needs to be worth a bet (break-even plus a point): Go for it is a bar past the line. One decimal, since
-    // a few tenths decide it.
-    const b = g.state === "pre" ? ev.value?.best : null;
-    const p = b ? b.p : ev.live ?? ev.pre;
-    const done = g.state === "post";
-    // finished games drop the bar (it only said 100% or 0%) and keep the pregame chance as context
-    const prob = done
-      ? `<div class="prob"><div class="row"><span>${ev.total ? "Chance" : "Cover chance"} before kickoff</span><b>${pct(ev.pre)}</b></div></div>`
-      : `<div class="prob">
-          <div class="row"><span>${g.state !== "pre" ? `Live chance the pick ${hits}` : b?.shop ? `Chance at ${esc(b.label)} (${fmtPrice(b.price)})` : `Chance the pick ${hits}`}</span><b>${pct(p, b ? 1 : 0)}</b></div>
-          <div class="bar"${b ? ` style="--line:${(100 * b.bar).toFixed(1)}%"` : ""}><i style="width:${(100 * p).toFixed(1)}%"></i></div>
-          ${g.state === "in" ? `<div class="row"><span>Before kickoff</span><b>${pct(ev.pre)}</b></div>` : ""}
-        </div>`;
-    body = pickBox(g, ev, { tierTxt: TIER_LABEL }) + prob;
-    // a QB adjustment in the spread projection: a row in the same box as the number it changed
-    const qbRows = ev.total ? "" : qbAdjRows(g);
-    body += `
-      <div class="lines" style="margin-bottom:0"><div><span class="k">Model</span><span class="v">${modelTxt}</span></div>
-        <div><span class="k">Edge</span><span class="v">${ev.edge.toFixed(1)} pts</span></div>${qbRows}</div>`;
-  }
-  const canTrack = g.state === "pre" && ev.margin != null && ev.line != null;
+  const hasPick = ev.margin != null && ev.line != null;
+  const canTrack = g.state === "pre" && hasPick;
+  const star = `<button class="star${isTracked ? " on" : ""}" type="button" data-track="${esc(trackKey(g))}" ${canTrack || isTracked ? "" : "disabled"}
+      aria-pressed="${isTracked}" aria-label="${isTracked ? "Tracked in My picks (tap to remove)" : "Track this pick in My picks"}"
+      title="${isTracked ? "Tracked in My picks" : "Track this pick"}">${isTracked ? "★" : "☆"}</button>`;
   return `<article class="card game${ev.tier === "strong" ? " strong" : ""}" data-game="${esc(g.id)}" tabindex="0"
     aria-label="${esc(`${g.away.name} at ${g.home.name}: open game details`)}">
     <div class="game-top"><span class="${statusCls}">${esc(time)}</span>${tagsHtml(g)}<span>${esc(g.tv)}${g.neutral ? " · Neutral site" : ""}</span></div>
     ${g.note ? `<div class="game-note">${esc(g.note)}</div>` : ""}
     ${teamRow(g.away, g, ev.side === "away")}${teamRow(g.home, g, ev.side === "home")}
-    <div class="lines">
-      <div><span class="k">Line</span><span class="v">${homeLine}</span>${moved}</div>
-      <div><span class="k">Total</span><span class="v">${g.total ?? "—"}</span>${movedTotal}</div>
-    </div>
-    ${body}
-    <div class="game-foot">
-      <span>${g.away.abbr} @ ${g.home.abbr}</span>
-      <button class="track${isTracked ? " on" : ""}" data-track="${esc(trackKey(g))}" ${canTrack || isTracked ? "" : "disabled"}>
-        ${isTracked ? "★ Tracked" : "☆ Track pick"}</button>
-    </div>
+    ${gameSub(g, ev)}
+    <div class="game-call">${hasPick ? gameCall(g, ev, star) : `<span class="nopick">${esc(ev.reason)}</span>${star}`}</div>
+    ${hasPick && g.state === "pre" && (ev.tier === "strong" || ev.tier === "lean") && ev.value
+      ? `<div class="game-value${ev.value.best.clears ? " is-better" : ""}">${esc(valueNote(ev))}</div>` : ""}
   </article>`;
+}
+
+/** The small line under a card's teams: the model's number (with a chip for any QB adjustment in it), where the
+ *  line or total opened, and the over/under. Once a game starts the score replaces the spreads beside the teams,
+ *  so the line moves here. */
+function gameSub(g, ev) {
+  const tot = state.market === "total", parts = [];
+  if (ev.margin != null) {
+    const model = tot ? `${ev.margin.toFixed(1)} pts`
+      : Math.abs(ev.margin) < 0.05 ? "Even" : `${esc((ev.margin >= 0 ? g.home : g.away).abbr)} by ${Math.abs(ev.margin).toFixed(1)}`;
+    const chips = tot ? "" : qbEffects(g).map((x) => ` <span class="qb-adj-chip" title="${esc(qbWhy(g, x))}">${esc(x.team.abbr)} QB −${fmtPts(x.points)}</span>`).join("");
+    parts.push(`Model <b>${model}</b>${chips}`);
+  }
+  if (g.line != null && g.state !== "pre") parts.push(`${esc(g.home.abbr)} ${signed(g.line)}`);
+  else if (!tot && g.line != null && g.openLine != null && g.openLine !== g.line) parts.push(`${esc(g.home.abbr)} opened ${signed(g.openLine)}`);
+  if (g.total != null) parts.push(`O/U ${g.total}${tot && g.state === "pre" && g.openTotal != null && g.openTotal !== g.total ? `, opened ${g.openTotal}` : ""}`);
+  return parts.length ? `<div class="game-sub">${parts.join(" · ")}</div>` : "";
+}
+
+/** The bottom line of a card with a pick: the call (or how the pick is doing once it starts), the pick, and its
+ *  chance. Before kickoff the bar is the chance at the best number on offer and its yellow mark what that price
+ *  needs to be worth a bet (break-even plus a point): Go for it is a bar past the mark. One decimal there, since
+ *  a few tenths decide it. Finished games keep the pregame chance as context. */
+function gameCall(g, ev, star) {
+  const st = pickStatus(g, ev), hits = ev.total ? "hits" : "covers";
+  const chip = st.state === "pre" ? `<span class="badge ${ev.tier}">${TIER_LABEL[ev.tier]} · ${ev.edge.toFixed(1)}</span>`
+    : `<span class="pick-chip ${st.state}" title="${esc(st.text)}">${esc(st.chip)}</span>`;
+  const pick = `<span class="pick">${esc(pickName(ev))}</span>`;
+  if (g.state === "post") return `${chip}${pick}<span class="call-end"><span class="chance-was">${pct(ev.pre)} before kickoff</span>${star}</span>`;
+  const b = g.state === "pre" ? ev.value?.best : null;
+  const p = b ? b.p : ev.live ?? ev.pre;
+  const what = g.state === "in" ? `Live chance the pick ${hits}; ${pct(ev.pre)} before kickoff`
+    : b?.shop ? `Chance at ${b.label} (${fmtPrice(b.price)}), the best number on offer; the yellow mark is what that price needs`
+    : `Chance the pick ${hits}; the yellow mark is what -110 needs`;
+  return `${chip}${pick}<span class="call-end"><span class="chance" title="${esc(what)}" aria-label="${esc(`${what}: ${pct(p, b ? 1 : 0)}`)}">
+      <span class="meter${b ? " marked" : ""}"${b ? ` style="--line:${(100 * b.bar).toFixed(1)}%"` : ""}><i style="width:${(100 * p).toFixed(1)}%"></i></span>
+      <b>${pct(p, b ? 1 : 0)}</b></span>${star}</span>`;
 }
 
 /** Tracked picks are keyed by game id, plus ":total" for an over/under, so a game can have both. */
@@ -1226,6 +1240,9 @@ function bind() {
   // were; tap the tab you're already on to go to the top. The browser's own scroll restoring is off,
   // because all the views share one page and it can only guess.
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  // The games list's day headings stick just under the header bar (style.css), whose height depends on the screen
+  const bar = $(".top");
+  new ResizeObserver(() => document.documentElement.style.setProperty("--top-h", `${bar.offsetHeight}px`)).observe(bar);
   const viewOf = (hash) => { const h = hash.slice(1); return h.startsWith("game/") ? "game" : $(`.tabs button[data-tab="${h}"]`) ? h : "games"; };
   const showTab = () => {
     const h = location.hash.slice(1);

@@ -220,6 +220,8 @@ input:focus-visible, select:focus-visible, .chips button:focus-visible {
 .day-head { margin: 22px 0 8px; font: 800 18px/1 var(--display); text-transform: uppercase; letter-spacing: .05em; color: var(--muted);
   display: flex; align-items: center; gap: 10px; }
 .day-head::after { content: ""; flex: 1; height: 2px; background: repeating-linear-gradient(90deg, var(--border) 0 10px, transparent 10px 16px); }
+/* A day's heading stays just under the header bar while its games scroll by (--top-h: app.js bind) */
+#games > .day-head, .finals > .day-head { position: sticky; top: var(--top-h, 60px); z-index: 4; margin: 10px 0 0; padding: 12px 0 8px; background: var(--bg); }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; }
 /* Finished games: folded into one heading at the bottom of the list */
 .finals { margin-top: 26px; }
@@ -254,7 +256,41 @@ input:focus-visible, select:focus-visible, .chips button:focus-visible {
 .team .rank { color: var(--muted); font-size: 12px; font-weight: 700; margin-right: 3px; }
 .team .rec { color: var(--muted); font-size: 12px; font-weight: 400; margin-left: 6px; }
 .team .score { font: 800 26px/1 var(--display); font-variant-numeric: tabular-nums; }
+.team .spread { flex: none; min-width: 46px; text-align: right; font: 700 17px/1 var(--display); font-variant-numeric: tabular-nums; }
 .team.lost .name, .team.lost .score { color: var(--muted); }
+/* Under the teams: the model's number, where the line opened, the over/under (app.js gameSub) */
+.game-sub { margin-top: 6px; font-size: 13px; color: var(--muted); line-height: 1.6; }
+.game-sub b { color: var(--text); font-weight: 600; }
+.game-sub .qb-adj-chip { display: inline-block; padding: 0 6px; font-size: 11px; vertical-align: 1px; cursor: help; }
+/* A card's bottom line: the call, the pick, its chance and the track star (app.js gameCall). On a phone the chance
+   wraps under the call and the pick. */
+.game-call { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); }
+.game-call .pick { font-size: 17px; white-space: nowrap; }
+.game-call .nopick { flex: 1; margin: 0; }
+.call-end { flex: 1 1 190px; display: flex; align-items: center; gap: 8px; min-width: 0; }  /* the chance and the star wrap together */
+.chance { flex: 1; display: flex; align-items: center; gap: 8px; min-width: 0; }
+.chance b { min-width: 46px; text-align: right; font: 700 17px/1 var(--display); font-variant-numeric: tabular-nums; }
+.chance-was { flex: 1; color: var(--muted); font-size: 13px; }
+.meter { position: relative; flex: 1; min-width: 60px; height: 8px; border-radius: 999px; background: var(--bar); }
+.meter i { position: absolute; inset: 0 auto 0 0; border-radius: 999px; background: var(--accent); transition: width .4s; }
+.meter.marked::after { content: ""; position: absolute; left: var(--line); top: -3px; bottom: -3px; width: 3px; border-radius: 2px;
+  background: var(--yellow); box-shadow: 0 0 0 1px rgba(0, 0, 0, .15); }
+.pick-chip.covering { background: var(--strong-bg); color: var(--win); }
+.pick-chip.behind { background: var(--lean-bg); color: var(--lean); }
+.pick-chip.win { background: var(--win); color: var(--surface); }
+.pick-chip.loss { background: var(--loss); color: var(--surface); }
+.pick-chip.push { background: var(--muted); color: var(--surface); }
+.star { flex: none; margin-left: auto; width: 36px; height: 32px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface);
+  color: var(--muted); font-size: 18px; line-height: 1; cursor: pointer; }
+.star:hover:not(:disabled) { color: var(--text); border-color: var(--muted); }
+.star.on { background: var(--yellow); border-color: var(--yellow); color: var(--yellow-ink); }
+.star:disabled { opacity: .35; cursor: default; }
+/* Go for it and Lean, before kickoff: where the pick is worth a bet */
+.game-value { margin-top: 8px; font-size: 13px; line-height: 1.4; color: var(--muted); }
+.game-value.is-better { color: var(--strong); }
+/* A note for the whole list, shown once instead of on every card (bowl weeks) */
+.list-note { margin: 0 0 14px; padding: 10px 12px; border-radius: 10px; background: var(--lean-bg); font-size: 14px; line-height: 1.45; }
+.list-note b { color: var(--lean); }
 
 .lines { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0; padding: 9px 10px; background: var(--surface-2); border-radius: 8px; font-size: 14px; }
 .lines .k { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; font-weight: 600; }
@@ -270,10 +306,7 @@ input:focus-visible, select:focus-visible, .chips button:focus-visible {
 .badge.win { color: var(--win); background: var(--strong-bg); }
 .badge.loss { color: var(--loss); background: var(--pass-bg); }
 
-.prob { margin-top: 10px; font-size: 13px; color: var(--muted); }
-.prob .row { display: flex; justify-content: space-between; align-items: baseline; }
-.prob b { color: var(--text); font: 700 17px/1 var(--display); font-variant-numeric: tabular-nums; }
-/* Cover bar with the break-even point marked like the first-down line */
+/* Props over/under bar with the break-even point marked like the first-down line (props.js) */
 .bar { position: relative; height: 8px; background: var(--bar); border-radius: 999px; margin: 5px 0 7px; }
 .bar i { display: block; height: 100%; background: var(--accent); border-radius: 999px; transition: width .4s; }
 .bar::after { content: ""; position: absolute; left: var(--line, 52.4%); top: -3px;  /* pregame: what the price needs to be worth a bet */ bottom: -3px; width: 3px; border-radius: 2px; background: var(--yellow);
@@ -281,10 +314,6 @@ input:focus-visible, select:focus-visible, .chips button:focus-visible {
 .bar.good i { background: var(--strong); }
 .bar.bad i { background: var(--loss); }
 
-.game-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; gap: 8px; font-size: 12px; color: var(--muted); }
-.track { border: 1px solid var(--border); background: var(--surface); border-radius: 8px; padding: 5px 10px; cursor: pointer; font-size: 13px; font-weight: 600; }
-.track.on { background: var(--on); border-color: var(--on); color: var(--chalk); }
-.track:disabled { opacity: .45; cursor: default; }
 .nopick { color: var(--muted); font-size: 13px; margin-top: 4px; }
 
 /* Tables */
@@ -698,7 +727,7 @@ table.data .moe { font-size: 11px; font-weight: 500; }
 
 /* Devices set to reduce motion: no movement, just the change (bind skips the glide too) */
 @media (prefers-reduced-motion: reduce) {
-  .game[data-game], .bar i { transition: none; }
+  .game[data-game], .bar i, .meter i { transition: none; }
   .game[data-game]:hover, .game[data-game]:active { transform: none; }
   .score.bump, .gd-score.bump, .gd-in > .card, .sk i { animation: none; }
 }

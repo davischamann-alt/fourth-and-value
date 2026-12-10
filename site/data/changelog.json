@@ -2,6 +2,12 @@
  {
   "date": "2026-12-09",
   "type": "design",
+  "title": "Compact game cards",
+  "summary": "Game cards are about half as tall. Each team's spread sits beside it (its score once the game starts), one small line has the model's number, where the line opened and the over/under, and one line has the label, the pick and its cover chance, with a ☆ to track it. The longer notes (why a pick says Check the news, how far the line has moved, the best number on offer) are on the game page; tags still flag QB changes and wind, and bowl weeks get one note above the list instead of the same paragraph on every card. Day headings stay at the top while their games scroll by. The picks and numbers haven't changed."
+ },
+ {
+  "date": "2026-12-09",
+  "type": "design",
   "title": "Faster games list, smoother game pages",
   "summary": "The games list shows up sooner: it now asks ESPN for this week's games at the same time as the site's own data instead of after it, and draws before it looks up the lines of games that have started. A refresh only redraws the games that changed, so nothing flickers, the Final section stays open or closed the way you left it, and a score that just changed is highlighted. Tapping a game opens its page right away, with the team logos gliding into place and the sections filling in as ESPN's game data arrives. Phones and computers set to reduce motion skip the animations. The picks and numbers haven't changed."
  },
