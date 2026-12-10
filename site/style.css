@@ -439,6 +439,10 @@ dialog::backdrop { background: rgba(5, 20, 12, .45); }
 /* Its header (game.js headerCard): the two teams' colors, the teams side by side, four numbers, then the pick */
 .gd-head { position: relative; overflow: hidden; margin-bottom: 4px; padding: 20px 18px 14px; }
 .gd-stripe { position: absolute; inset: 0 0 auto 0; height: 5px; background: linear-gradient(90deg, var(--ca) 50%, var(--ch) 50%); }
+/* each team's stripe color for the theme on screen: game.js teamInk picks one that shows up on that background */
+.gd-head { --ca: var(--ca-l); --ch: var(--ch-l); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .gd-head { --ca: var(--ca-d); --ch: var(--ch-d); } }
+:root[data-theme="dark"] .gd-head { --ca: var(--ca-d); --ch: var(--ch-d); }
 .gd-meta { text-align: center; font-size: 13px; color: var(--muted); }
 .gd-meta .game-note { margin: 0 0 4px; }
 .gd-versus { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 10px; margin: 16px 0 8px; }

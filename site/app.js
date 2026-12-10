@@ -302,7 +302,7 @@ function parseEvent(e) {
     id: x.team.id,
     name: x.team.location || x.team.shortDisplayName,
     abbr: x.team.abbreviation,
-    color: teamColor(x.team.color),
+    color: teamColor(x.team.color), alt: teamColor(x.team.alternateColor),
     rank: x.curatedRank?.current && x.curatedRank.current < 26 ? x.curatedRank.current : null,
     record: x.records?.[0]?.summary || "",
     score: parseInt(x.score || 0, 10),

@@ -15,7 +15,7 @@ function gameFromSummary(s) {
   const c = s.header.competitions[0];
   const t = Object.fromEntries(c.competitors.map((x) => [x.homeAway, x]));
   const team = (x) => ({
-    id: x.team.id, name: x.team.location || x.team.displayName, abbr: x.team.abbreviation, color: teamColor(x.team.color),
+    id: x.team.id, name: x.team.location || x.team.displayName, abbr: x.team.abbreviation, color: teamColor(x.team.color), alt: teamColor(x.team.alternateColor),
     rank: x.rank && x.rank < 26 ? x.rank : null,
     record: x.record?.find((r) => r.type === "total")?.summary || "", score: parseInt(x.score || 0, 10), winner: x.winner,
   });
@@ -64,6 +64,26 @@ const edgeBadge = (tier, edge) => `<span class="badge ${tier}"><span class="tier
 const marginTxt = (g, m) => (Math.abs(m) < 0.05 ? "Even" : `${(m >= 0 ? g.home : g.away).abbr} by ${Math.abs(m).toFixed(1)}`);
 const lineTxt = (g, line) => (line == null ? "—" : `${g.home.abbr} ${fmtLine(line)}`);
 
+/** A card's background in each theme (--surface in style.css), to pick team colors that show up on it. */
+const CARD_BG = { light: "#ffffff", dark: "#131d17" };
+/** The contrast ratio between two "#rrggbb" colors (WCAG): 1 is the same, 21 black on white. */
+function contrast(a, b) {
+  const lum = (hex) => {
+    const [r, g, bl] = [1, 3, 5].map((i) => { const v = parseInt(hex.slice(i, i + 2), 16) / 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; });
+    return 0.2126 * r + 0.7152 * g + 0.0722 * bl;
+  };
+  const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p);
+  return (x + 0.05) / (y + 0.05);
+}
+/** The color to draw a team in on a card: its main color, or its second one when the main nearly vanishes there
+ *  (Iowa's near-black on the dark theme, a white on the light one) and the second shows up better. Under 1.35:1 a
+ *  stripe is hard to see; Tulsa's dark blue on the dark theme (1.6:1) still reads as blue. */
+function teamInk(t, bg) {
+  if (!t.color) return "var(--muted)";
+  if (contrast(t.color, bg) >= 1.35 || !t.alt) return t.color;
+  return contrast(t.alt, bg) > contrast(t.color, bg) ? t.alt : t.color;
+}
+
 /** The top of a game page: a stripe in the two teams' colors, the teams side by side (the score between them
  *  once it starts), four numbers (line, total, model, chance), then the model's pick with its notes (pickBox). */
 function headerCard(g, s) {
@@ -90,7 +110,8 @@ function headerCard(g, s) {
     + cell("Model", ev.margin == null ? "—" : esc(marginTxt(g, ev.margin)), esc(SOURCE_LABEL[state.source]))
     + cell(done ? "Chance before kickoff" : g.state === "in" ? "Live chance" : "Chance to cover", p == null ? "—" : pct(p, b ? 1 : 0),
       !hasPick ? "" : esc(b?.shop ? `at ${b.label} (${fmtPrice(b.price)})` : pickName(ev)));
-  return `<div class="card gd-head" style="--ca:${g.away.color || "var(--muted)"};--ch:${g.home.color || "var(--muted)"}">
+  const ink = (t) => `${teamInk(t, CARD_BG.light)};--c${t === g.away ? "a" : "h"}-d:${teamInk(t, CARD_BG.dark)}`;
+  return `<div class="card gd-head" style="--ca-l:${ink(g.away)};--ch-l:${ink(g.home)}">
     <div class="gd-stripe" aria-hidden="true"></div>
     <div class="gd-meta">${g.note ? `<div class="game-note">${esc(g.note)}</div>` : ""}${esc(when)}${g.tv ? ` · ${esc(g.tv)}` : ""}${g.neutral ? " · Neutral site" : ""}</div>
     <div class="gd-versus">${team(g.away)}<div class="gd-mid">${mid}</div>${team(g.home)}</div>
