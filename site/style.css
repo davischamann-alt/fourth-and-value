@@ -247,6 +247,9 @@ input:focus-visible, select:focus-visible, .chips button:focus-visible {
 .status.live::before { content: "● "; }
 .team { display: flex; align-items: center; gap: 10px; padding: 3px 0; }
 .team img { width: 28px; height: 28px; object-fit: contain; flex: none; }
+/* A playoff slot that isn't filled yet (ESPN has no logo for TBD): an empty dashed circle the logo's size */
+.logo-tbd { flex: none; box-sizing: border-box; border: 2px dashed var(--muted); border-radius: 50%; opacity: .6; }
+.team .logo-tbd { width: 28px; height: 28px; }
 .team .name { flex: 1; font-weight: 600; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .team .rank { color: var(--muted); font-size: 12px; font-weight: 700; margin-right: 3px; }
 .team .rec { color: var(--muted); font-size: 12px; font-weight: 400; margin-left: 6px; }
@@ -408,6 +411,7 @@ dialog::backdrop { background: rgba(5, 20, 12, .45); }
 .gd-head { margin-bottom: 12px; }
 .gd-team { display: flex; align-items: center; gap: 14px; padding: 4px 0; }
 .gd-team img { width: 52px; height: 52px; object-fit: contain; }
+.gd-team .logo-tbd { width: 52px; height: 52px; }
 .gd-name { flex: 1; font: 800 28px/1.05 var(--display); text-transform: uppercase; }
 .gd-name span { display: block; font: 500 13px/1.4 "Barlow", sans-serif; text-transform: none; color: var(--muted); }
 .gd-name .rank { display: inline; font: 700 18px/1 var(--display); color: var(--muted); margin-right: 6px; }
@@ -448,7 +452,7 @@ dialog::backdrop { background: rgba(5, 20, 12, .45); }
   .gd-grid { grid-template-columns: 1fr; }
   .gd-name { font-size: 22px; }
   .gd-score { font-size: 36px; }
-  .gd-team img { width: 40px; height: 40px; }
+  .gd-team img, .gd-team .logo-tbd { width: 40px; height: 40px; }
   .gd-at { margin-left: 54px; }
 }
 .gd-vs td.gd-mid { white-space: normal; }  /* long stat names wrap in a narrow card instead of widening the table */

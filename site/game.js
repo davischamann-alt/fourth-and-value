@@ -71,7 +71,7 @@ function headerCard(g, s) {
   const ev = evaluate(g, "spread");  // the over/under has its own card below
   const hasPick = ev.margin != null && ev.line != null;
   const team = (t) => `<div class="gd-team${g.state === "post" && t.winner === false ? " lost" : ""}">
-      <img src="${LOGO(t.id, 160)}" alt="">
+      ${logoImg(t, 160, false)}
       <div class="gd-name">${t.rank ? `<span class="rank">${t.rank}</span>` : ""}${esc(t.name)}${hasPick && ev.team === t ? ` <span class="pick-tag">Pick</span>` : ""}<span>${esc(t.record)}</span></div>
       ${g.state === "pre" ? "" : `<div class="gd-score">${t.score}</div>`}
     </div>`;

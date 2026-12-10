@@ -9,6 +9,13 @@ const ESPN = "https://site.api.espn.com/apis/site/v2/sports/football/college-foo
 const isDark = () => (document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) === "dark";
 const LOGO = (id, px = 96) =>
   `https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/${isDark() ? "500-dark" : "500"}/${encodeURIComponent(id)}.png&w=${px}&h=${px}`;
+/** ESPN lists a playoff slot that isn't filled yet as a team named TBD (id -1 or -2) with no logo: asking the
+ *  image server for one is a 404, which showed as a broken-image icon. */
+const isTBD = (t) => String(t.id).startsWith("-");
+/** A team's logo, or for a TBD slot an empty dashed circle the same size. */
+const logoImg = (t, px, lazy = true) => (isTBD(t)
+  ? `<span class="logo-tbd" aria-hidden="true"></span>`
+  : `<img src="${LOGO(t.id, px)}" alt=""${lazy ? ` loading="lazy"` : ""}>`);
 /** After the theme changes: every logo on the page switches to the version for the new background. */
 function swapLogos() {
   const v = isDark() ? "/ncaa/500-dark/" : "/ncaa/500/";
@@ -248,6 +255,8 @@ function evaluateTotal(g) {
 }
 
 function whyNoPick(g, margin, line, market = "spread") {
+  const tbd = [g.home, g.away].filter(isTBD).length;
+  if (tbd) return tbd === 2 ? "Teams not set yet" : "Opponent not set yet";
   const r = state.ratings?.byId || {};
   const missing = [g.home, g.away].filter((t) => !r[t.id]).map((t) => t.name);
   if (missing.length) return `No rating for ${missing.join(" and ")} (usually an FCS team)`;
@@ -454,7 +463,7 @@ function teamRow(t, g, picked) {
   const showScore = g.state !== "pre";
   const lost = g.state === "post" && t.winner === false;
   return `<div class="team${lost ? " lost" : ""}${picked ? " picked" : ""}">
-    <img src="${LOGO(t.id)}" alt="" loading="lazy">
+    ${logoImg(t)}
     <span class="name">${t.rank ? `<span class="rank">${t.rank}</span>` : ""}${esc(t.name)}<span class="rec">${esc(t.record)}</span></span>
     ${picked ? `<span class="pick-tag">Pick</span>` : ""}
     ${showScore ? `<span class="score">${t.score}</span>` : ""}
