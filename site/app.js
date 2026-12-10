@@ -292,6 +292,9 @@ function moveNote(g, ev) {
 
 // ---------- ESPN data ----------
 
+/** A team's color from ESPN ("003595") as CSS, or null when there isn't one (a TBD slot). */
+const teamColor = (c) => (/^[0-9a-f]{6}$/i.test(c || "") ? `#${c}` : null);
+
 function parseEvent(e) {
   const c = e.competitions[0];
   const t = Object.fromEntries(c.competitors.map((x) => [x.homeAway, x]));
@@ -299,6 +302,7 @@ function parseEvent(e) {
     id: x.team.id,
     name: x.team.location || x.team.shortDisplayName,
     abbr: x.team.abbreviation,
+    color: teamColor(x.team.color),
     rank: x.curatedRank?.current && x.curatedRank.current < 26 ? x.curatedRank.current : null,
     record: x.records?.[0]?.summary || "",
     score: parseInt(x.score || 0, 10),

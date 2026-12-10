@@ -15,7 +15,7 @@ function gameFromSummary(s) {
   const c = s.header.competitions[0];
   const t = Object.fromEntries(c.competitors.map((x) => [x.homeAway, x]));
   const team = (x) => ({
-    id: x.team.id, name: x.team.location || x.team.displayName, abbr: x.team.abbreviation,
+    id: x.team.id, name: x.team.location || x.team.displayName, abbr: x.team.abbreviation, color: teamColor(x.team.color),
     rank: x.rank && x.rank < 26 ? x.rank : null,
     record: x.record?.find((r) => r.type === "total")?.summary || "", score: parseInt(x.score || 0, 10), winner: x.winner,
   });
@@ -64,58 +64,108 @@ const edgeBadge = (tier, edge) => `<span class="badge ${tier}"><span class="tier
 const marginTxt = (g, m) => (Math.abs(m) < 0.05 ? "Even" : `${(m >= 0 ? g.home : g.away).abbr} by ${Math.abs(m).toFixed(1)}`);
 const lineTxt = (g, line) => (line == null ? "—" : `${g.home.abbr} ${fmtLine(line)}`);
 
+/** The top of a game page: a stripe in the two teams' colors, the teams side by side (the score between them
+ *  once it starts), four numbers (line, total, model, chance), then the model's pick with its notes (pickBox). */
 function headerCard(g, s) {
   const venue = s.gameInfo?.venue;
   const when = `${kickDay(g, { weekday: "short", month: "short", day: "numeric" })}, ${kickTime(g).replace("Time TBD", "time TBD")}`;
-  const status = g.state === "pre" ? when : g.status;
-  const ev = evaluate(g, "spread");  // the over/under has its own card below
+  const ev = evaluate(g, "spread");  // the over/under has its own section below
   const hasPick = ev.margin != null && ev.line != null;
-  const team = (t) => `<div class="gd-team${g.state === "post" && t.winner === false ? " lost" : ""}">
+  const pre = g.state === "pre", done = g.state === "post";
+  const lost = (t) => done && t.winner === false;
+  const team = (t) => `<div class="gd-team${lost(t) ? " lost" : ""}">
       ${logoImg(t, 160, false)}
-      <div class="gd-name">${t.rank ? `<span class="rank">${t.rank}</span>` : ""}${esc(t.name)}${hasPick && ev.team === t ? ` <span class="pick-tag">Pick</span>` : ""}<span>${esc(t.record)}</span></div>
-      ${g.state === "pre" ? "" : `<div class="gd-score">${t.score}</div>`}
+      <div class="gd-name">${t.rank ? `<span class="rank">${t.rank}</span>` : ""}${esc(t.name)}<span class="gd-rec">${esc(t.record)}</span></div>
+      ${hasPick && ev.team === t ? `<span class="pick-tag">Pick</span>` : ""}
     </div>`;
-  return `<div class="card gd-head">
-    <div class="game-top"><span class="${g.state === "in" ? "status live" : "status"}">${esc(status)}</span>
-      <span>${esc(g.tv)}${g.neutral ? " · Neutral site" : ""}</span></div>
-    ${g.note ? `<div class="game-note">${esc(g.note)}</div>` : ""}
-    ${team(g.away)}<div class="gd-at">at</div>${team(g.home)}
-    <div class="lines">
-      <div><span class="k">Line</span><span class="v">${esc(lineTxt(g, g.line))}</span>
-        ${g.openLine != null && g.openLine !== g.line ? `<span class="open"> opened ${fmtLine(g.openLine)}</span>` : ""}</div>
-      <div><span class="k">Total</span><span class="v">${g.total ?? "—"}</span>
-        ${g.openTotal != null && g.openTotal !== g.total ? `<span class="open"> opened ${g.openTotal}</span>` : ""}</div>
-    </div>
-    ${hasPick ? pickBox(g, ev, { tierTxt: TIER_LABEL }) : ""}
-    ${venue ? `<p class="note">${esc(venue.fullName)}${venue.address?.city ? `, ${esc(venue.address.city)}${venue.address.state ? ", " + esc(venue.address.state) : ""}` : ""}</p>` : ""}
-    ${g.state === "post" ? "" : `<p class="note gd-updated">Updated ${new Date().toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit", second: "2-digit" })} ·
+  const mid = pre ? `<span class="gd-at">${g.neutral ? "vs" : "at"}</span>`
+    : `<div class="gd-scores"><span class="gd-score${lost(g.away) ? " lost" : ""}">${g.away.score}</span><span class="gd-dash">–</span><span class="gd-score${lost(g.home) ? " lost" : ""}">${g.home.score}</span></div>
+      <span class="${g.state === "in" ? "status live" : "status"}">${esc(g.status)}</span>`;
+  // before kickoff the chance is at the best number on offer, as on the cards; live it follows the score
+  const b = pre ? ev.value?.best : null;
+  const p = !hasPick ? null : done ? ev.pre : b ? b.p : ev.live ?? ev.pre;
+  const cell = (k, v, sub) => `<div><span class="k">${k}</span><span class="v">${v}</span>${sub ? `<span class="sub">${sub}</span>` : ""}</div>`;
+  const stats = cell("Line", esc(lineTxt(g, g.line)), g.line != null && g.openLine != null && g.openLine !== g.line ? `opened ${fmtLine(g.openLine)}` : "")
+    + cell("Total", g.total ?? "—", g.total != null && g.openTotal != null && g.openTotal !== g.total ? `opened ${g.openTotal}` : "")
+    + cell("Model", ev.margin == null ? "—" : esc(marginTxt(g, ev.margin)), esc(SOURCE_LABEL[state.source]))
+    + cell(done ? "Chance before kickoff" : g.state === "in" ? "Live chance" : "Chance to cover", p == null ? "—" : pct(p, b ? 1 : 0),
+      !hasPick ? "" : esc(b?.shop ? `at ${b.label} (${fmtPrice(b.price)})` : pickName(ev)));
+  return `<div class="card gd-head" style="--ca:${g.away.color || "var(--muted)"};--ch:${g.home.color || "var(--muted)"}">
+    <div class="gd-stripe" aria-hidden="true"></div>
+    <div class="gd-meta">${g.note ? `<div class="game-note">${esc(g.note)}</div>` : ""}${esc(when)}${g.tv ? ` · ${esc(g.tv)}` : ""}${g.neutral ? " · Neutral site" : ""}</div>
+    <div class="gd-versus">${team(g.away)}<div class="gd-mid">${mid}</div>${team(g.home)}</div>
+    ${venue ? `<p class="gd-venue">${esc(venue.fullName)}${venue.address?.city ? `, ${esc(venue.address.city)}${venue.address.state ? ", " + esc(venue.address.state) : ""}` : ""}</p>` : ""}
+    <div class="gd-stats">${stats}</div>
+    ${hasPick ? pickBox(g, ev, { tierTxt: TIER_LABEL }) : ev.reason ? `<p class="nopick">${esc(ev.reason)}</p>` : ""}
+    ${done ? "" : `<p class="note gd-updated">Updated ${new Date().toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit", second: "2-digit" })} ·
       ${g.state === "in" ? "refreshes every 30 seconds" : "refreshes every 30 seconds from 15 minutes before kickoff"}</p>`}
   </div>`;
 }
+
+/** The game page's section tabs. They stay under the header bar, follow along as you scroll (markTab), and
+ *  scroll to their section when tapped. */
+function gameTabs(g) {
+  const tabs = [g.state !== "pre" && ["flow", g.state === "in" ? "Live" : "Recap"], ["pick", "Pick"], ["total", "Over/under"], ["line", "Line"],
+    ["matchup", "Matchup"], ["conditions", "Conditions"], ["forward", "Forward test"], ["injuries", "Injuries"]].filter(Boolean);
+  return `<nav class="gd-tabs" aria-label="Sections of this game">${tabs.map(([k, label], i) =>
+    `<button type="button" data-gd-tab="${k}"${i ? "" : ` class="on"`}>${label}</button>`).join("")}</nav>`;
+}
+
+/** Below the header bar and the tabs: where a section lands when its tab is tapped, and where the next one takes over. */
+const tabLine = () => (parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--top-h")) || 60) + ($("#game-detail .gd-tabs")?.offsetHeight || 0) + 8;
+
+/** Lights the tab of the section at the top of the screen (the last section once you reach the bottom). */
+function markTab() {
+  const nav = $("#game-detail .gd-tabs");
+  if (!nav || $("#tab-game").hidden) return;
+  const secs = $$("#game-detail .gd-grid > [data-tab]"), line = tabLine() + 4;
+  let k = secs[0]?.dataset.tab;
+  for (const c of secs) { if (c.getBoundingClientRect().top <= line) k = c.dataset.tab; else break; }
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2 && secs.length) k = secs[secs.length - 1].dataset.tab;
+  const on = $(`button[data-gd-tab="${k}"]`, nav);
+  if (!on || on.classList.contains("on")) return;
+  $$("button", nav).forEach((x) => x.classList.toggle("on", x === on));
+  nav.scrollTo({ left: on.offsetLeft - (nav.clientWidth - on.offsetWidth) / 2, behavior: "smooth" });  // on a phone, keep it in view
+}
+addEventListener("scroll", () => requestAnimationFrame(markTab), { passive: true });
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-gd-tab]");
+  const sec = b && $(`#game-detail .gd-grid > [data-tab="${b.dataset.gdTab}"]`);
+  if (!sec) return;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  scrollTo({ top: sec.getBoundingClientRect().top + scrollY - tabLine(), behavior: reduce ? "auto" : "smooth" });
+});
 
 function pickCard(g) {
   const rows = allSources(g);
   const usable = rows.filter((r) => r.edge != null);
   if (!usable.length) {
-    return `<div class="card"><h3>Why this pick</h3><p class="nopick">${esc(evaluate(g, "spread").reason || "No projection for this game.")}</p></div>`;
+    return `<div class="card" data-tab="pick"><h3>Why this pick</h3><p class="nopick">${esc(evaluate(g, "spread").reason || "No projection for this game.")}</p></div>`;
   }
   const chosen = rows.find((r) => r.src === state.source && r.edge != null) || usable[0];
   const same = usable.filter((r) => r.side === chosen.side).length;
   const verdict = same === usable.length
     ? `All ${usable.length} projections take <b>${esc(chosen.team.name)}</b>.`
     : `Projections split: ${same} take <b>${esc(chosen.team.name)}</b>, ${usable.length - same} take the other side. A split is a reason to punt.`;
-  return `<div class="card"><h3>Why this pick</h3>
+  // every projection's margin on one scale with the line marked: a dot past the line takes that side
+  const mark = -g.line, ms = rows.map((r) => r.margin).filter((m) => m != null);
+  const lo = Math.min(...ms, mark) - 2, hi = Math.max(...ms, mark) + 2;
+  const X = (v) => (100 * (v - lo) / (hi - lo)).toFixed(1);
+  const other = chosen.side === "home" ? g.away : g.home;
+  return `<div class="card" data-tab="pick"><h3>Why this pick</h3>
     <p>${verdict}</p>
     ${qbAdjustNote(g)}
-    <div class="table-wrap"><table class="data fit-sm">
-      <tr><th>Projection</th><th class="sm-hide">Model</th><th class="l">Pick</th><th>Edge</th><th>Cover</th></tr>
-      ${rows.map((r) => `<tr class="${r.src === chosen.src ? "gd-chosen" : ""}">
-        <td class="l">${esc(SOURCE_LABEL[r.src])}${r.src === state.source ? "&nbsp;★" : ""}${r.margin == null ? "" : `<span class="sm-sub">${esc(marginTxt(g, r.margin))}</span>`}</td>
-        <td class="sm-hide">${r.margin == null ? "—" : esc(marginTxt(g, r.margin))}</td>
-        <td class="l">${r.edge == null ? "—" : `<b>${esc(r.team.abbr)} ${fmtLine(r.pickLine)}</b>`}</td>
-        <td>${r.edge == null ? "—" : edgeBadge(r.tier, r.edge)}</td>
-        <td>${r.edge == null ? "—" : pct(r.prob, r.value ? 1 : 0)}</td></tr>`).join("")}
-    </table></div>
+    <div class="gd-proj" role="table" aria-label="What each projection says">
+      ${rows.map((r) => `<div class="gd-proj-row${r.src === chosen.src ? " gd-chosen" : ""}" role="row">
+        <span class="lab" role="cell">${esc(SOURCE_LABEL[r.src])}${r.src === state.source ? "&nbsp;★" : ""}<small>${r.margin == null ? "No projection" : esc(marginTxt(g, r.margin))}</small></span>
+        <span class="trk" aria-hidden="true"><i class="mk" style="left:${X(mark)}%"></i>${r.margin == null ? "" : `<b class="dot${r.side === chosen.side ? "" : " other"}" style="left:${X(r.margin)}%"></b>`}</span>
+        <span class="res" role="cell">${r.edge == null ? "—" : `${edgeBadge(r.tier, r.edge)}<span class="pc">${pct(r.prob, r.value ? 1 : 0)}</span>`}</span>
+      </div>`).join("")}
+      <div class="gd-proj-row gd-proj-axis" aria-hidden="true"><span></span>
+        <span class="trk"><span class="end">← ${esc(g.away.abbr)}</span><span class="at-mk" style="left:${X(mark)}%">${esc(lineTxt(g, g.line))}</span><span class="end r">${esc(g.home.abbr)} →</span></span><span></span></div>
+    </div>
+    <div class="gd-legend"><span class="k-pick">Takes ${esc(chosen.team.name)} ${esc(lineWord(chosen.pickLine))}</span>
+      <span class="k-other">Takes ${esc(other.name)} ${esc(lineWord(-chosen.pickLine))}</span><span class="k-line">The line</span></div>
     <p class="note">★ is the projection chosen on the Games tab. Each uses its own tested std dev for the cover chance. ${esc(pricedAt(g, usable))}
       ${g.state === "pre" ? "" : "These use today's ratings, which can include this game's own result. <b>Forward test</b> below shows the picks as they were recorded before kickoff."}</p>
   </div>`;
@@ -188,32 +238,45 @@ function lineCard(g, log) {
     <p class="note">The best number for each side across ${o.books} US sportsbook${o.books === 1 ? "" : "s"}, with its price${ago == null ? ""
       : `, checked ${ago < 90 ? `${ago} min` : `${Math.round(ago / 60)} hr`} ago`}. Half a point is worth about as much as the model's
       whole edge, so it pays to look. Quotes priced worse than -125 are left out. Data: The Odds API.</p>` : "";
-  return `<div class="card"><h3>Line movement</h3><p>${text}</p>
+  return `<div class="card" data-tab="line"><h3>Line movement</h3><p>${text}</p>
     ${pts.length > 1 ? lineChart(pts, { step: true, yFmt: (v) => `${g.home.abbr} ${fmtLine(Math.round(v * 2) / 2)}` }) : ""}
     <p class="note">Recorded by the forward test every two hours, and every 30 minutes on Sunday afternoons. A falling number means the
       market moved toward ${esc(g.home.name)}.</p>${shop}
   </div>`;
 }
 
+/** One mirrored row of the matchup: each team's number at its end, bars growing from the middle (scaled to the
+ *  bigger of the two), and the better side in green. Numbers that aren't plain amounts ("5-12", "31:20") get no bar. */
+function mirrorRow(label, a, h, { an, hn, lowGood = false } = {}) {
+  const plain = (v) => /^\d[\d,]*(\.\d+)?$/.test(String(v ?? "").trim());
+  const val = (v) => parseFloat(String(v).replace(/,/g, ""));
+  an ??= plain(a) ? val(a) : null; hn ??= plain(h) ? val(h) : null;
+  const best = an == null || hn == null || an === hn ? "" : (lowGood ? an < hn : an > hn) ? "a" : "h";
+  const bars = plain(a) && plain(h) && Math.max(an, hn) > 0;
+  const w = (v) => (100 * v / Math.max(an, hn)).toFixed(1);
+  return `<div class="gd-mir">
+    <span class="v${best === "a" ? " best" : ""}">${esc(a ?? "—")}</span>
+    <span class="bar-l${best === "a" ? " best" : ""}${bars ? "" : " none"}">${bars ? `<i style="width:${w(an)}%"></i>` : ""}</span>
+    <span class="k">${label}</span>
+    <span class="bar-r${best === "h" ? " best" : ""}${bars ? "" : " none"}">${bars ? `<i style="width:${w(hn)}%"></i>` : ""}</span>
+    <span class="v r${best === "h" ? " best" : ""}">${esc(h ?? "—")}</span></div>`;
+}
+
 function matchupCard(g, s) {
   const r = state.ratings?.byId || {};
   const list = state.ratings?.list || [];
   const rank = (t) => { const v = r[t.id]?.fpi; return v == null ? null : list.filter((x) => x.fpi > v).length + 1; };
-  // one comparison row; "better" highlights the stronger side when both have a number
-  const row = (label, a, h, better) => {
-    const good = (x, y) => (better && x != null && y != null && better(x, y) ? "good" : "");
-    return `<tr><td class="${good(a.n, h.n)}">${a.v ?? "—"}</td><td class="gd-mid">${label}</td><td class="${good(h.n, a.n)}">${h.v ?? "—"}</td></tr>`;
-  };
   const ra = r[g.away.id], rh = r[g.home.id];
   const fmt = (v) => (v == null ? null : v.toFixed(1));
-  let rows = row("FPI (rank)", { v: ra?.fpi == null ? null : `${fmt(ra.fpi)} (#${rank(g.away)})`, n: ra?.fpi }, { v: rh?.fpi == null ? null : `${fmt(rh.fpi)} (#${rank(g.home)})`, n: rh?.fpi }, (x, y) => x > y)
-    + row("Adj. offense", { v: fmt(ra?.ppg), n: ra?.ppg }, { v: fmt(rh?.ppg), n: rh?.ppg }, (x, y) => x > y)
-    + row("Adj. defense", { v: fmt(ra?.papg), n: ra?.papg }, { v: fmt(rh?.papg), n: rh?.papg }, (x, y) => x < y);
+  // FPI can be negative, so it gets no bar; adjusted defense is points allowed, so lower is better
+  let rows = mirrorRow("FPI (rank)", ra?.fpi == null ? null : `${fmt(ra.fpi)} (#${rank(g.away)})`, rh?.fpi == null ? null : `${fmt(rh.fpi)} (#${rank(g.home)})`, { an: ra?.fpi, hn: rh?.fpi })
+    + mirrorRow("Adj. offense", fmt(ra?.ppg), fmt(rh?.ppg))
+    + mirrorRow("Adj. defense", fmt(ra?.papg), fmt(rh?.papg), { lowGood: true });
   const box = Object.fromEntries((s.boxscore?.teams || []).map((t) => [t.team.id, Object.fromEntries((t.statistics || []).map((x) => [x.label, x.displayValue]))]));
   const labels = g.state === "pre" ? Object.keys(box[g.home.id] || {}) : GAME_STATS_SHOWN.filter((l) => box[g.home.id]?.[l] != null);
   if (labels.length) {
-    rows += `<tr><th colspan="3" class="gd-sub">${g.state === "pre" ? "Season averages" : "This game"}</th></tr>`;
-    rows += labels.map((l) => row(esc(l), { v: esc(box[g.away.id]?.[l]) }, { v: esc(box[g.home.id]?.[l]) })).join("");
+    rows += `<h4 class="gd-h4">${g.state === "pre" ? "Season averages" : "This game"}</h4>`;
+    rows += labels.map((l) => mirrorRow(esc(l), box[g.away.id]?.[l], box[g.home.id]?.[l], { lowGood: /allowed|turnover/i.test(l) })).join("");
   }
   const form = (s.lastFiveGames || []).map((t) => {
     const games = (t.events || []).map((e) => `<span class="gd-form ${e.gameResult === "W" ? "w" : e.gameResult === "L" ? "l" : ""}"
@@ -221,10 +284,9 @@ function matchupCard(g, s) {
         <span class="gd-form-opp">${esc(e.atVs === "@" ? "@" : "vs")} ${esc(e.opponent?.abbreviation || "")} ${esc(e.score || "")}</span>`).join("");
     return games ? `<div class="gd-form-row"><b>${esc(t.team?.abbreviation || "")}</b><div>${games}</div></div>` : "";
   }).join("");
-  return `<div class="card"><h3>Matchup</h3>
-    <div class="table-wrap"><table class="data gd-vs">
-      <tr><th>${esc(g.away.abbr)}</th><th class="gd-mid"></th><th>${esc(g.home.abbr)}</th></tr>${rows}
-    </table></div>
+  return `<div class="card" data-tab="matchup"><h3>Matchup</h3>
+    <div class="gd-mir-head"><span>${logoImg(g.away, 64)}${esc(g.away.abbr)}</span><span>${esc(g.home.abbr)}${logoImg(g.home, 64)}</span></div>
+    ${rows}
     ${form ? `<h4 class="gd-h4">Last five games</h4>${form}` : ""}
   </div>`;
 }
@@ -239,7 +301,7 @@ function opinionCard(g, s) {
   const bar = (label, p) => p == null ? "" : `<div class="gd-wp"><span>${label}</span>
       <div class="gd-wp-bar"><i style="width:${(100 * (1 - p)).toFixed(1)}%"></i></div>
       <span class="gd-wp-num">${esc(g.away.abbr)} ${pct(1 - p)} · ${esc(g.home.abbr)} ${pct(p)}</span></div>`;
-  return `<div class="card"><h3>Win chance: a second opinion</h3>
+  return `<div class="card" data-tab="matchup"><h3>Win chance: a second opinion</h3>
     ${bar("ESPN's matchup predictor", espnHome)}${bar(`This model (${SOURCE_LABEL[state.source]})`, modelHome)}
     <p class="note">Chance to win the game outright, not to cover. When ESPN and the model disagree a lot, be careful with the pick.</p>
   </div>`;
@@ -270,7 +332,7 @@ function conditionsCard(g, s) {
   // before kickoff, wind follows the tested rule (12+ mph on average over the first three hours), as on the over/under card
   const wind = f && !f.dome ? (f.windy ? " Windy enough to matter in testing: see the over/under card." : "")
     : gust >= 20 ? " Strong wind tends to lower scoring and hurts passing teams most." : "";
-  return `<div class="card"><h3>Conditions</h3><dl class="gd-dl">${items.map(([k, val]) => `<dt>${esc(k)}</dt><dd>${esc(val)}</dd>`).join("")}</dl>
+  return `<div class="card" data-tab="conditions"><h3>Conditions</h3><dl class="gd-dl">${items.map(([k, val]) => `<dt>${esc(k)}</dt><dd>${esc(val)}</dd>`).join("")}</dl>
     ${source || wind ? `<p class="note">${esc(source + wind)}</p>` : ""}</div>`;
 }
 
@@ -282,7 +344,7 @@ function flowCard(g, s) {
         <td class="l wrap-sm">${esc(c.leaders[0].athlete?.displayName || "")}</td><td class="l note wrap-sm">${esc(c.leaders[0].displayValue)}</td></tr>` : "").join("");
     return cats ? `<h4 class="gd-h4">${esc(t.team?.displayName || "")}</h4><div class="table-wrap"><table class="data fit-sm">${cats}</table></div>` : "";
   }).join("");
-  return `<div class="card gd-wide"><h3>${g.state === "in" ? "Live" : "How it played out"}</h3>
+  return `<div class="card gd-wide" data-tab="flow"><h3>${g.state === "in" ? "Live" : "How it played out"}</h3>
     ${wp.length > 1 ? `<p class="note">ESPN's win chance for ${esc(g.home.name)}, play by play.</p>
       ${lineChart(wp, { yMin: 0, yMax: 1, mid: 0.5, yFmt: (v) => pct(v), height: 160 })}` : ""}
     ${leaders}
@@ -293,7 +355,7 @@ function flowCard(g, s) {
 function totalCard(g, log) {
   const ev = evaluate(g, "total");
   if (ev.margin == null || ev.line == null) {
-    return `<div class="card"><h3>Over/under</h3><p class="nopick">${esc(ev.reason || "No total for this game.")}</p></div>`;
+    return `<div class="card" data-tab="total"><h3>Over/under</h3><p class="nopick">${esc(ev.reason || "No total for this game.")}</p></div>`;
   }
   const proj = totalProjections(g), T = log?.totals;
   const split = proj.anchored != null && proj.points != null && (proj.anchored >= g.total) !== (proj.points >= g.total);
@@ -320,7 +382,7 @@ function totalCard(g, log) {
         return `${esc(SOURCE_LABEL[k])} took the <b>${p.side} ${T.total}</b>${clv ? ` (total moved ${clv > 0 ? "+" : ""}${clv} its way)` : ""}${p.result ? " " + res[p.result] : ""}`;
       }).join("; ")}.</p>`
     : `<p class="note">This game's over/under isn't in the pick log${g.state === "pre" ? " yet" : ""}.</p>`;
-  return `<div class="card"><h3>Over/under</h3>
+  return `<div class="card" data-tab="total"><h3>Over/under</h3>
     ${pickBox(g, ev, { tierTxt: TIER_LABEL })}
     ${split ? `<p>The two projections split: one takes the over, the other the under. A split is a reason to punt.</p>` : ""}
     <div class="table-wrap"><table class="data fit-sm">
@@ -341,12 +403,12 @@ function totalCard(g, log) {
 
 function forwardCard(g, log) {
   const L = log?.logged;
-  if (!L) return `<div class="card"><h3>Forward test</h3><p class="note">This game isn't in the pick log${g.state === "pre" ? " yet. It's recorded the first time its line appears" : " (it may be outside the last three weeks)"}.</p></div>`;
+  if (!L) return `<div class="card" data-tab="forward"><h3>Forward test</h3><p class="note">This game isn't in the pick log${g.state === "pre" ? " yet. It's recorded the first time its line appears" : " (it may be outside the last three weeks)"}.</p></div>`;
   const res = { W: `<span class="badge win">Won</span>`, L: `<span class="badge loss">Lost</span>`, P: `<span class="badge pass">Push</span>` };
   const at = new Date(L.at).toLocaleString(undefined, { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
   const keys = SPREAD_SOURCES.filter((k) => L.picks[k]);
   const graded = keys.some((k) => L.picks[k].result);  // no Result column until there's a result to show
-  return `<div class="card"><h3>Forward test</h3>
+  return `<div class="card" data-tab="forward"><h3>Forward test</h3>
     <p>Recorded <b>${esc(at)}</b> at <b>${esc(lineTxt(g, L.line))}</b>${L.close != null ? `, ${g.state === "pre" ? "latest line" : "closed at"} ${esc(lineTxt(g, L.close))}` : ""}. These picks can't be changed after the fact${graded ? "" : "; they're graded when the game ends"}.${L.qb?.length
       ? ` They include the QB adjustment: ${esc(L.qb.map((q) => `${fmtPts(q.points)} points off ${q.team}`).join(" and "))}.`
       : g.state === "pre" && qbEffects(g).length ? " The QB adjustment came after they were recorded, so the projections above differ from these." : ""}</p>
@@ -411,7 +473,7 @@ function injuryCard(g) {
   return injuryNote.replace("<h3>Not included: injuries</h3>", `<h3>Quarterbacks and injuries</h3>${reports}${qb}${loose ? `<div class="gd-qb">${loose}</div>` : ""}${why}`);
 }
 
-const injuryNote = `<div class="card gd-warn"><h3>Not included: injuries</h3>
+const injuryNote = `<div class="card gd-warn" data-tab="injuries"><h3>Not included: injuries</h3>
   <p>The model doesn't know about injuries, with one exception: when an established starting quarterback is out, it takes 2 points off his team
   (the QB adjustment). It knows he's out when he's listed out or doubtful on an official report (entered by hand, Power 4 conference games only) or when a backup
   led the team's passing in its last game. It doesn't know how good the backup is, or about any other player. Check team news before betting, especially
@@ -440,8 +502,11 @@ async function renderGameDetail(id) {
     // The first time, the sections replace the outline and rise into place; after that a refresh only swaps
     // the sections that changed (app.js patch), and a score that changed is marked
     const first = !box.querySelector(".gd-grid:not(.gd-loading)");
-    const swapped = patch(box, headerCard(g, s) + `<div class="gd-grid">${pickCard(g)}${totalCard(g, log[id])}${lineCard(g, log[id])}${matchupCard(g, s)}${opinionCard(g, s)}${conditionsCard(g, s)}${forwardCard(g, log[id])}${flowCard(g, s)}${injuryCard(g)}</div>`,
+    // once a game starts, how it's going (or went) comes first
+    const flow = flowCard(g, s);
+    const swapped = patch(box, headerCard(g, s) + gameTabs(g) + `<div class="gd-grid">${g.state === "pre" ? "" : flow}${pickCard(g)}${totalCard(g, log[id])}${lineCard(g, log[id])}${matchupCard(g, s)}${opinionCard(g, s)}${conditionsCard(g, s)}${forwardCard(g, log[id])}${injuryCard(g)}</div>`,
       ".gd-head, .gd-grid > .card", (x) => x.className);
+    markTab();
     if (first) {
       const grid = $(".gd-grid", box);
       grid?.classList.add("gd-in");
@@ -479,7 +544,7 @@ async function showGame(id) {
   const box = $("#game-detail"), g = state.games.find((x) => x.id === id);
   // Opened from the list, the game is already here: its header goes up at once, with the sections outlined
   // until ESPN's game summary arrives. Opened from a link before the list has loaded, there's nothing yet.
-  box.innerHTML = g && state.ratings ? headerCard(g, {}) + outline() : `<div class="card note">Loading game…</div>`;
+  box.innerHTML = g && state.ratings ? headerCard(g, {}) + gameTabs(g) + outline() : `<div class="card note">Loading game…</div>`;
   box.frame = null;  // so the first full page replaces all of this (app.js patch)
   if (g) document.title = `${g.away.abbr} @ ${g.home.abbr} · Fourth & Value`;
   window.scrollTo(0, 0);  // a game always opens at its top; the list remembers where you were (app.js)

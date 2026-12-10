@@ -292,10 +292,6 @@ input:focus-visible, select:focus-visible, .chips button:focus-visible {
 .list-note { margin: 0 0 14px; padding: 10px 12px; border-radius: 10px; background: var(--lean-bg); font-size: 14px; line-height: 1.45; }
 .list-note b { color: var(--lean); }
 
-.lines { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0; padding: 9px 10px; background: var(--surface-2); border-radius: 8px; font-size: 14px; }
-.lines .k { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; font-weight: 600; }
-.lines .v { font: 700 18px/1.2 var(--display); font-variant-numeric: tabular-nums; }
-.lines .open { color: var(--muted); font-weight: 400; font-size: 12px; }
 
 .pick-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .pick { font: 800 21px/1.1 var(--display); text-transform: uppercase; letter-spacing: .01em; }
@@ -438,24 +434,49 @@ dialog::backdrop { background: rgba(5, 20, 12, .45); }
 .game[data-game]:active { transform: scale(.985); box-shadow: none; }
 .game[data-game]:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
 .gd-back { font: 700 16px/1 var(--display); text-transform: uppercase; letter-spacing: .04em; text-decoration: none; margin: 4px 0 12px; display: inline-block; }
-.gd-head { margin-bottom: 12px; }
-.gd-team { display: flex; align-items: center; gap: 14px; padding: 4px 0; }
-.gd-team img { width: 52px; height: 52px; object-fit: contain; }
-.gd-team .logo-tbd { width: 52px; height: 52px; }
-.gd-name { flex: 1; font: 800 28px/1.05 var(--display); text-transform: uppercase; }
-.gd-name span { display: block; font: 500 13px/1.4 "Barlow", sans-serif; text-transform: none; color: var(--muted); }
-.gd-name .rank { display: inline; font: 700 18px/1 var(--display); color: var(--muted); margin-right: 6px; }
-.gd-score { font: 800 44px/1 var(--display); font-variant-numeric: tabular-nums; }
-.gd-team.lost .gd-name, .gd-team.lost .gd-score { color: var(--muted); }
-.gd-at { font: 700 13px/1 var(--display); color: var(--muted); text-transform: uppercase; margin: 0 0 0 66px; }
-.gd-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 12px; align-items: start; }
+/* A game page reads top to bottom in one column, with its section tabs pinned under the header bar */
+#tab-game { max-width: 860px; margin: 0 auto; }
+/* Its header (game.js headerCard): the two teams' colors, the teams side by side, four numbers, then the pick */
+.gd-head { position: relative; overflow: hidden; margin-bottom: 4px; padding: 20px 18px 14px; }
+.gd-stripe { position: absolute; inset: 0 0 auto 0; height: 5px; background: linear-gradient(90deg, var(--ca) 50%, var(--ch) 50%); }
+.gd-meta { text-align: center; font-size: 13px; color: var(--muted); }
+.gd-meta .game-note { margin: 0 0 4px; }
+.gd-versus { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 10px; margin: 16px 0 8px; }
+.gd-team { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; min-width: 0; }
+.gd-team img { width: 76px; height: 76px; object-fit: contain; }
+.gd-team .logo-tbd { width: 76px; height: 76px; }
+.gd-name { font: 800 24px/1.05 var(--display); text-transform: uppercase; overflow-wrap: anywhere; }
+.gd-name .rank { font: 700 17px/1 var(--display); color: var(--muted); margin-right: 5px; }
+.gd-rec { display: block; margin-top: 3px; font: 500 13px/1.3 "Barlow", sans-serif; text-transform: none; color: var(--muted); }
+.gd-team.lost .gd-name { color: var(--muted); }
+.gd-mid { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 0 4px; }
+.gd-at { font: 800 15px/1 var(--display); color: var(--muted); text-transform: uppercase; letter-spacing: .12em; }
+.gd-scores { display: flex; align-items: center; gap: 10px; }
+.gd-score { font: 800 50px/1 var(--display); font-variant-numeric: tabular-nums; }
+.gd-score.lost { color: var(--muted); }
+.gd-dash { font: 700 28px/1 var(--display); color: var(--muted); }
+.gd-mid .status { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); white-space: nowrap; }
+.gd-mid .status.live { color: var(--live); }
+.gd-venue { margin: 0 0 12px; text-align: center; font-size: 13px; color: var(--muted); }
+.gd-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin-bottom: 12px; border-radius: 10px; overflow: hidden; background: var(--border); }
+.gd-stats > div { padding: 10px 12px; background: var(--surface-2); min-width: 0; }
+.gd-stats .k { display: block; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.gd-stats .v { display: block; margin-top: 3px; font: 800 20px/1.15 var(--display); font-variant-numeric: tabular-nums; }
+.gd-stats .sub { display: block; margin-top: 2px; font-size: 12px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gd-head .pickbox { margin-top: 0; }
+/* The section tabs (game.js gameTabs): they stick under the header bar and follow the section on screen */
+.gd-tabs { position: sticky; top: var(--top-h, 60px); z-index: 5; display: flex; gap: 4px; margin: 0 -16px 8px; padding: 8px 16px;
+  background: var(--bg); overflow-x: auto; scrollbar-width: none; }
+.gd-tabs::-webkit-scrollbar { display: none; }
+.gd-tabs button { flex: none; height: 34px; padding: 0 14px; border: 0; border-radius: 999px; background: none; cursor: pointer;
+  color: var(--muted); font: 700 14px/1 var(--display); text-transform: uppercase; letter-spacing: .06em; transition: background .2s, color .2s; }
+.gd-tabs button:hover { color: var(--text); }
+.gd-tabs button.on { background: var(--surface); color: var(--text); box-shadow: inset 0 0 0 1px var(--border); }
+.gd-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; align-items: start; }
 .gd-grid .card h3 { margin-top: 0; }
 .gd-grid .card > p { margin: 0 0 10px; }
 .gd-wide { grid-column: 1 / -1; }
 .gd-chosen td { background: var(--surface-2); }
-.gd-vs td, .gd-vs th { text-align: center !important; }
-.gd-vs .gd-mid { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
-.gd-vs .gd-sub { text-align: left !important; }
 .gd-h4 { margin: 14px 0 6px; font: 700 14px/1.2 var(--display); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
 .gd-form-row { display: flex; gap: 10px; align-items: center; margin: 6px 0; font-size: 13px; }
 .gd-form-row > b { width: 44px; font-family: var(--display); }
@@ -479,13 +500,66 @@ dialog::backdrop { background: rgba(5, 20, 12, .45); }
 .gd-chart text { fill: var(--muted); font: 600 12px/1 "Barlow", sans-serif; }
 .gd-warn { border-left: 5px solid var(--yellow); }
 @media (max-width: 640px) {
-  .gd-grid { grid-template-columns: 1fr; }
-  .gd-name { font-size: 22px; }
-  .gd-score { font-size: 36px; }
-  .gd-team img, .gd-team .logo-tbd { width: 40px; height: 40px; }
-  .gd-at { margin-left: 54px; }
+  .gd-head { padding: 18px 12px 12px; }
+  .gd-name { font-size: 19px; }
+  .gd-score { font-size: 40px; }
+  .gd-team img, .gd-team .logo-tbd { width: 56px; height: 56px; }
+  .gd-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-.gd-vs td.gd-mid { white-space: normal; }  /* long stat names wrap in a narrow card instead of widening the table */
+/* What each projection says (game.js pickCard): its margin as a dot on one scale, the line dashed in yellow */
+.gd-proj { container-type: inline-size; display: grid; gap: 2px; margin: 12px 0 6px; }
+.gd-proj-row { display: grid; grid-template-columns: 128px minmax(0, 1fr) 150px; align-items: center; gap: 12px; padding: 5px 8px; border-radius: 8px; }
+.gd-proj-row.gd-chosen { background: var(--surface-2); }
+.gd-proj .lab { font-size: 14px; font-weight: 600; line-height: 1.2; }
+.gd-proj .lab small { display: block; font-size: 12px; font-weight: 500; color: var(--muted); }
+.gd-proj .trk { position: relative; height: 24px; }
+.gd-proj .trk::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 2px; background: var(--bar); }
+.gd-proj .mk { position: absolute; top: -4px; bottom: -4px; border-left: 2px dashed var(--yellow); }
+.gd-proj .dot { position: absolute; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--accent);
+  box-shadow: 0 0 0 2px var(--surface); }
+.gd-proj .dot.other { background: var(--lean); }
+.gd-proj-row.gd-chosen .dot { width: 18px; height: 18px; margin: -9px 0 0 -9px; box-shadow: 0 0 0 2px var(--surface-2), 0 0 0 4px var(--accent); }
+.gd-proj .res { display: flex; align-items: center; justify-content: flex-end; gap: 8px; white-space: nowrap; }
+.gd-proj .pc { min-width: 44px; text-align: right; font: 700 15px/1 var(--display); font-variant-numeric: tabular-nums; }
+.gd-proj-axis { padding-top: 0; }
+.gd-proj-axis .trk { height: 16px; font-size: 11px; color: var(--muted); }
+.gd-proj-axis .trk::before { display: none; }
+.gd-proj-axis .end { position: absolute; left: 0; top: 0; }
+.gd-proj-axis .end.r { left: auto; right: 0; }
+.gd-proj-axis .at-mk { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; color: var(--text); font-weight: 600; }
+@container (max-width: 520px) {
+  .gd-proj-row { grid-template-columns: 94px minmax(0, 1fr) 92px; gap: 8px; padding: 5px 4px; }
+  .gd-proj .tier-word { display: none; }
+  .gd-proj-axis .end { display: none; }  /* too narrow for both ends and the line's label; the legend says which side is which */
+}
+.gd-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 4px 0 10px; font-size: 13px; color: var(--muted); }
+.gd-legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 50%; vertical-align: -1px; }
+.gd-legend .k-pick::before { background: var(--accent); }
+.gd-legend .k-other::before { background: var(--lean); }
+.gd-legend .k-line::before { width: 0; height: 12px; border-radius: 0; border-left: 2px dashed var(--yellow); }
+/* The matchup (game.js mirrorRow): each team's number at its end and bars growing from the middle, the better side green */
+.gd-mir-head { display: flex; justify-content: space-between; margin: 4px 0 8px; font: 800 15px/1 var(--display); text-transform: uppercase; }
+.gd-mir-head span { display: inline-flex; align-items: center; gap: 8px; }
+.gd-mir-head img, .gd-mir-head .logo-tbd { width: 24px; height: 24px; object-fit: contain; }
+.gd-mir { display: grid; grid-template-columns: 88px minmax(0, 1fr) 128px minmax(0, 1fr) 88px; align-items: center; gap: 10px; padding: 5px 0; font-size: 14px; }
+.gd-mir .v { font: 700 15px/1.1 var(--display); font-variant-numeric: tabular-nums; }
+.gd-mir .v.r { text-align: right; }
+.gd-mir .v.best { color: var(--strong); }
+.gd-mir .k { text-align: center; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); line-height: 1.2; }
+.gd-mir .bar-l, .gd-mir .bar-r { position: relative; height: 8px; border-radius: 999px; background: var(--bar); overflow: hidden; }
+.gd-mir .bar-l i, .gd-mir .bar-r i { position: absolute; top: 0; bottom: 0; border-radius: 999px; background: var(--muted); opacity: .55; }
+.gd-mir .bar-l i { right: 0; }
+.gd-mir .bar-r i { left: 0; }
+.gd-mir .best i { background: var(--accent); opacity: 1; }
+.gd-mir .none { background: none; }  /* no bar for this row (FPI can be negative; "5-12" isn't an amount) */
+@media (max-width: 640px) {  /* on a phone the label goes above, so the bars get the width */
+  .gd-mir { grid-template-columns: 62px minmax(0, 1fr) minmax(0, 1fr) 62px; grid-template-areas: "k k k k" "va bl br vh"; gap: 3px 8px; padding: 4px 0; }
+  .gd-mir .k { grid-area: k; }
+  .gd-mir .v:first-child { grid-area: va; }
+  .gd-mir .bar-l { grid-area: bl; }
+  .gd-mir .bar-r { grid-area: br; }
+  .gd-mir .v.r { grid-area: vh; }
+}
 .gd-grid table.data { font-size: 13px; }
 .gd-grid table.data th, .gd-grid table.data td { padding: 7px 8px; }
 .gd-grid .badge { font-size: 12px; padding: 2px 7px; }
@@ -566,8 +640,6 @@ dialog::backdrop { background: rgba(5, 20, 12, .45); }
 .team.picked .name { font-weight: 800; }
 .pick-tag { padding: 1px 6px; border-radius: 4px; font: 800 11px/1.3 var(--display); letter-spacing: .08em; text-transform: uppercase;
   background: var(--yellow); color: var(--yellow-ink); flex: none; }
-.gd-name .pick-tag { display: inline-block; vertical-align: middle; margin-left: 8px; font: 800 13px/1.3 var(--display); color: var(--yellow-ink);
-  text-transform: uppercase; letter-spacing: .08em; }
 
 /* Ratings tab: guide and Compare two teams */
 .rt-intro { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 12px; align-items: start; margin-bottom: 16px; }
@@ -686,13 +758,11 @@ table.data .moe { font-size: 11px; font-weight: 500; }
 .gd-qb .qb-adj { margin: -2px 0 10px; font-size: 14px; }
 
 /* QB adjustment: the model's number already takes points off a team whose starting quarterback is out.
-   A chip ("MSU QB −2") and a plain sentence, in the card's Model / Edge box and on the game page. */
+   A chip ("MSU QB −2") next to the model's number on a card, and the chip with a plain sentence on the game page. */
 .qb-adj { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; line-height: 1.35; color: var(--text); }
 .qb-adj-chip { flex: none; padding: 2px 7px; border-radius: 5px; font: 800 12px/1.3 var(--display); letter-spacing: .05em; text-transform: uppercase;
   color: var(--lean); background: var(--lean-bg); box-shadow: inset 0 0 0 1.5px var(--lean); white-space: nowrap; }
 .qb-adj-txt { padding-top: 1px; }
-.lines .qb-adj { grid-column: 1 / -1; padding-top: 8px; border-top: 1px solid var(--border); }
-.lines .qb-adj + .qb-adj { padding-top: 0; border-top: 0; }
 .qb-adj-box { margin: 10px 0; padding: 10px; border-radius: 8px; background: var(--surface-2); }
 .qb-adj-box .qb-adj + .qb-adj { margin-top: 6px; }
 .qb-adj-box .note { margin: 8px 0 0; font-size: 12px; }

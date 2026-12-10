@@ -2,6 +2,12 @@
  {
   "date": "2026-12-09",
   "type": "design",
+  "title": "A new game page",
+  "summary": "Tapping a game now opens a page that reads top to bottom: the two teams side by side under a stripe in their colors (the score between them once it starts), four numbers (the line, the total, the model's margin and the chance to cover), then the model's pick with its notes. Tabs under the header stay on screen and jump to each section. Every projection is now a dot on one scale with the line marked, so you can see at a glance how many take each side, and the matchup is side-by-side bars with the better team's number in green. Once a game starts, ESPN's live win chance comes first. The picks and numbers haven't changed."
+ },
+ {
+  "date": "2026-12-09",
+  "type": "design",
   "title": "Compact game cards",
   "summary": "Game cards are about half as tall. Each team's spread sits beside it (its score once the game starts), one small line has the model's number, where the line opened and the over/under, and one line has the label, the pick and its cover chance, with a ☆ to track it. The longer notes (why a pick says Check the news, how far the line has moved, the best number on offer) are on the game page; tags still flag QB changes and wind, and bowl weeks get one note above the list instead of the same paragraph on every card. Day headings stay at the top while their games scroll by. The picks and numbers haven't changed."
  },
