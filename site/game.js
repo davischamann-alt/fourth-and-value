@@ -421,6 +421,7 @@ async function renderGameDetail(id) {
   const box = $("#game-detail");
   try {
     const [s, log] = await Promise.all([getJSON(`${ESPN}/summary?event=${id}`), gameLog ? Promise.resolve(gameLog) : loadGameLog()]);
+    await glide;  // the logos may still be gliding into the header (app.js bind): let them land before it's redrawn
     if ($("#tab-game").hidden || location.hash !== `#game/${id}`) return;  // user navigated away
     // Score, clock and status come from the summary just fetched (the freshest copy); lines and
     // the rest come from the board when the game is on it
@@ -436,7 +437,20 @@ async function renderGameDetail(id) {
       }
     }
     document.title = `${g.away.abbr} @ ${g.home.abbr} · Fourth & Value`;
-    box.innerHTML = headerCard(g, s) + `<div class="gd-grid">${pickCard(g)}${totalCard(g, log[id])}${lineCard(g, log[id])}${matchupCard(g, s)}${opinionCard(g, s)}${conditionsCard(g, s)}${forwardCard(g, log[id])}${flowCard(g, s)}${injuryCard(g)}</div>`;
+    // The first time, the sections replace the outline and rise into place; after that a refresh only swaps
+    // the sections that changed (app.js patch), and a score that changed is marked
+    const first = !box.querySelector(".gd-grid:not(.gd-loading)");
+    const swapped = patch(box, headerCard(g, s) + `<div class="gd-grid">${pickCard(g)}${totalCard(g, log[id])}${lineCard(g, log[id])}${matchupCard(g, s)}${opinionCard(g, s)}${conditionsCard(g, s)}${forwardCard(g, log[id])}${flowCard(g, s)}${injuryCard(g)}</div>`,
+      ".gd-head, .gd-grid > .card", (x) => x.className);
+    if (first) {
+      const grid = $(".gd-grid", box);
+      grid?.classList.add("gd-in");
+      setTimeout(() => grid?.classList.remove("gd-in"), 900);  // so a section swapped later doesn't rise again
+    }
+    for (const [was, now] of swapped || []) {
+      const before = $$(".gd-score", was);
+      $$(".gd-score", now).forEach((el, i) => { if (before[i] && before[i].textContent !== el.textContent) el.classList.add("bump"); });
+    }
     // Live, or within 15 minutes of kickoff: every 30 seconds, like the board. Earlier: every
     // 5 minutes, for line moves. Finished: no more updates.
     clearTimeout(gameTimer);
@@ -444,17 +458,30 @@ async function renderGameDetail(id) {
     if (g.state === "in" || soon) gameTimer = setTimeout(() => renderGameDetail(id), 30e3);
     else if (g.state === "pre") gameTimer = setTimeout(() => renderGameDetail(id), 300e3);
   } catch (e) {
-    // keep a loaded page on screen through a brief network blip; just try again
-    if (!box.querySelector(".gd-head")) {
-      box.innerHTML = `<div class="card error">Couldn't load this game from ESPN (${esc(e.message)}). Check your connection; it will retry.</div>`;
+    // keep a loaded page on screen through a brief network blip; just try again. A page still waiting on its
+    // first summary keeps its header and says so where the sections would be.
+    if (!box.querySelector(".gd-grid:not(.gd-loading)")) {
+      const msg = `<div class="card error">Couldn't load this game from ESPN (${esc(e.message)}). Check your connection; it will retry.</div>`;
+      const waiting = $(".gd-loading", box);
+      if (waiting) waiting.outerHTML = msg;
+      else if (!box.querySelector(".error")) box.innerHTML = msg;
     }
     clearTimeout(gameTimer);
     gameTimer = setTimeout(() => renderGameDetail(id), 30e3);
   }
 }
 
+/** Where a game page's sections will go, while ESPN's game summary loads. */
+const outline = () => `<div class="gd-grid gd-loading" aria-hidden="true">${["Why this pick", "Over/under", "Line movement", "Matchup"]
+  .map((h) => `<div class="card"><h3>${h}</h3><div class="sk"><i></i><i></i><i></i></div></div>`).join("")}</div>`;
+
 async function showGame(id) {
-  $("#game-detail").innerHTML = `<div class="card note">Loading game…</div>`;
+  const box = $("#game-detail"), g = state.games.find((x) => x.id === id);
+  // Opened from the list, the game is already here: its header goes up at once, with the sections outlined
+  // until ESPN's game summary arrives. Opened from a link before the list has loaded, there's nothing yet.
+  box.innerHTML = g && state.ratings ? headerCard(g, {}) + outline() : `<div class="card note">Loading game…</div>`;
+  box.frame = null;  // so the first full page replaces all of this (app.js patch)
+  if (g) document.title = `${g.away.abbr} @ ${g.home.abbr} · Fourth & Value`;
   window.scrollTo(0, 0);  // a game always opens at its top; the list remembers where you were (app.js)
   try { await appReady; } catch { /* show what we can */ }
   renderGameDetail(id);

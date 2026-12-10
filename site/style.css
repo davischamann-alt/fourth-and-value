@@ -406,6 +406,7 @@ dialog::backdrop { background: rgba(5, 20, 12, .45); }
 /* Game detail view (game.js) */
 .game[data-game] { cursor: pointer; transition: transform .12s, box-shadow .12s; }
 .game[data-game]:hover { transform: translateY(-2px); box-shadow: 0 4px 14px rgba(15, 40, 25, .14); }
+.game[data-game]:active { transform: scale(.985); box-shadow: none; }
 .game[data-game]:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
 .gd-back { font: 700 16px/1 var(--display); text-transform: uppercase; letter-spacing: .04em; text-decoration: none; margin: 4px 0 12px; display: inline-block; }
 .gd-head { margin-bottom: 12px; }
@@ -669,3 +670,35 @@ table.data .moe { font-size: 11px; font-weight: 500; }
 
 /* Bowl, playoff and conference championship names */
 .game-note { margin: -2px 0 6px; font: 700 13px/1.25 var(--display); text-transform: uppercase; letter-spacing: .04em; color: var(--accent); }
+
+/* A score that just changed on a refresh (app.js drawGames, game.js renderGameDetail) */
+.score.bump, .gd-score.bump { border-radius: 6px; animation: score-bump 1.2s cubic-bezier(.2, .8, .2, 1); }
+@keyframes score-bump { from { background: color-mix(in srgb, var(--yellow) 60%, transparent); transform: scale(1.2); } to { background: transparent; transform: none; } }
+
+/* A game page while ESPN's game summary loads (game.js showGame): the sections outlined, then rising into place */
+.sk i { display: block; height: 12px; margin: 12px 0; border-radius: 6px; background-size: 300% 100%;
+  background-image: linear-gradient(90deg, var(--surface-2) 25%, var(--bar) 50%, var(--surface-2) 75%); animation: shimmer 1.3s linear infinite; }
+.sk i:nth-child(2) { width: 82%; }
+.sk i:nth-child(3) { width: 60%; }
+@keyframes shimmer { to { background-position: -150% 0; } }
+.gd-in > .card { animation: gd-rise .38s cubic-bezier(.2, .8, .2, 1) both; }
+.gd-in > .card:nth-child(2) { animation-delay: .04s; }
+.gd-in > .card:nth-child(3) { animation-delay: .08s; }
+.gd-in > .card:nth-child(n+4) { animation-delay: .12s; }
+@keyframes gd-rise { from { opacity: 0; transform: translateY(8px); } }
+
+/* Opening a game and going back (app.js bind): the logos glide between the card and the game page's header
+   while the page cross-fades; the header bar stays put */
+.top { view-transition-name: top-bar; }
+::view-transition-group(logo-away), ::view-transition-group(logo-home) { animation-duration: .42s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+::view-transition-old(root) { animation: vt-out .18s ease-out both; }
+::view-transition-new(root) { animation: vt-in .34s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(10px); } }
+
+/* Devices set to reduce motion: no movement, just the change (bind skips the glide too) */
+@media (prefers-reduced-motion: reduce) {
+  .game[data-game], .bar i { transition: none; }
+  .game[data-game]:hover, .game[data-game]:active { transform: none; }
+  .score.bump, .gd-score.bump, .gd-in > .card, .sk i { animation: none; }
+}

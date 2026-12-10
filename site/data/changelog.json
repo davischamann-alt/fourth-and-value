@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-09",
+  "type": "design",
+  "title": "Faster games list, smoother game pages",
+  "summary": "The games list shows up sooner: it now asks ESPN for this week's games at the same time as the site's own data instead of after it, and draws before it looks up the lines of games that have started. A refresh only redraws the games that changed, so nothing flickers, the Final section stays open or closed the way you left it, and a score that just changed is highlighted. Tapping a game opens its page right away, with the team logos gliding into place and the sections filling in as ESPN's game data arrives. Phones and computers set to reduce motion skip the animations. The picks and numbers haven't changed."
+ },
+ {
   "date": "2026-11-28",
   "type": "data",
   "title": "The forward test now grades picks at the opener and the best number",

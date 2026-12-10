@@ -331,9 +331,10 @@ function parseOdds(o, homeAbbr) {
   return { line, openLine: num(o.pointSpread?.home?.open?.line), total: num(o.overUnder), openTotal: num(o.total?.over?.open?.line) };
 }
 
-/** Started games with no saved pregame line: ESPN's game summary still has it. */
+/** Started games with no saved pregame line: ESPN's game summary still has it. True if any were found. */
 async function fillMissingLines(games) {
   const todo = games.filter((g) => g.state !== "pre" && g.line == null).slice(0, 40);
+  let found = false;
   await Promise.all(todo.map(async (g) => {
     try {
       const pc = (await getJSON(`${ESPN}/summary?event=${g.id}`)).pickcenter?.[0];
@@ -341,17 +342,20 @@ async function fillMissingLines(games) {
       g.line = num(pc.spread); g.openLine = num(pc.pointSpread?.home?.open?.line); g.total = num(pc.overUnder);
       g.openTotal = num(pc.total?.over?.open?.line);
       store.set("line." + g.id, { line: g.line, open: g.openLine, total: g.total, openTotal: g.openTotal });
+      found = true;
     } catch { /* leave the game without a line */ }
   }));
+  return found;
 }
 
-async function loadWeek(index) {
+/** One week's games from ESPN; this week when index is -1. week: the scoreboard if it's already been asked for. */
+async function loadWeek(index, week) {
   const params = new URLSearchParams({ groups: 80, limit: 300 });
   if (index >= 0 && state.calendar[index]) {
     const w = state.calendar[index];
     params.set("dates", state.season); params.set("seasontype", w.seasontype); params.set("week", w.week);
   }
-  const data = await getJSON(`${ESPN}/scoreboard?${params}`);
+  const data = await (week || getJSON(`${ESPN}/scoreboard?${params}`));
   if (!state.calendar.length) {
     state.season = data.season?.year;
     state.calendar = (data.leagues?.[0]?.calendar || [])
@@ -363,9 +367,9 @@ async function loadWeek(index) {
     state.currentIndex = state.weekIndex;
   }
   const games = (data.events || []).map(parseEvent);
-  await fillMissingLines(games);
   state.games = games;
   gradePicks(games);
+  return games;
 }
 
 // ---------- Games tab ----------
@@ -411,19 +415,18 @@ function renderGames() {
   $('#filter [data-filter="close"]').classList.toggle("is-live", counts.close > 0);
   $("#games-summary").textContent = state.games.length ? `${state.market === "total" ? "Over/under" : "Cover"} chances are scaled to how often picks have won` : "";
 
-  const box = $("#games");
   if (!state.games.length && offseason()) {
-    box.innerHTML = `<div class="card offseason"><h3>That's the ${state.season} season</h3>
+    drawGames(`<div class="card offseason"><h3>That's the ${state.season} season</h3>
       <p>The last game has been played. The ratings, the pick log and the <a href="#record">track record</a> stay up, and the
         forward test starts again when ${state.season + 1} lines are posted in August. Turn on <b>alerts</b> (🔔 at the top) to hear when the
-        first edges show up.</p></div>`;
+        first edges show up.</p></div>`);
     return;
   }
   if (!rows.length) {
-    box.innerHTML = `<div class="card nopick">${!state.games.length ? "No games this week." : state.filter === "close" ? `No live games within ${CLOSE} points of the spread right now.`
+    drawGames(`<div class="card nopick">${!state.games.length ? "No games this week." : state.filter === "close" ? `No live games within ${CLOSE} points of the spread right now.`
       : q ? noMatch(q, found.length)
       : state.filter === "open" ? "No edges of 1.5+ are still at their opening number. Lines for next week usually post on Sunday."
-      : state.filter === "final" ? "No games have finished this week yet." : "No games match these filters."}</div>`;
+      : state.filter === "final" ? "No games have finished this week yet." : "No games match these filters."}</div>`);
     return;
   }
   const tracked = new Set(store.get("picks", []).map((p) => p.id));
@@ -442,11 +445,55 @@ function renderGames() {
   // and stay open once you open them. With nothing left to play (a past week), they're simply shown.
   const ahead = rows.filter(({ g }) => g.state !== "post"), done = rows.filter(({ g }) => g.state === "post");
   if (byDay) done.reverse();
-  if (state.filter === "final") { box.innerHTML = cards(done); return; }  // the Final filter: just the finished games, no fold
+  if (state.filter === "final") { drawGames(cards(done)); return; }  // the Final filter: just the finished games, no fold
   const open = !ahead.length || store.get("finalsOpen", false);
-  box.innerHTML = cards(ahead) + (done.length ? `<details class="finals"${open ? " open" : ""}${ahead.length ? "" : " data-auto"}>
+  drawGames(cards(ahead) + (done.length ? `<details class="finals"${open ? " open" : ""}${ahead.length ? "" : " data-auto"}>
       <summary><h2 class="day-head">Final · ${done.length} game${done.length === 1 ? "" : "s"}<span class="finals-act" aria-hidden="true"></span></h2></summary>
-      ${cards(done)}</details>` : "");
+      ${cards(done)}</details>` : ""));
+}
+
+/** Puts new HTML in a box but keeps each part of it ("leaf": a game card, a section of a game page) that
+ *  hasn't changed, when everything around them is the same. A refresh then only swaps what changed: nothing
+ *  else flickers, and the rest keeps its focus, scroll and open or closed state. Leaves are compared with the
+ *  HTML they were drawn from, so what the page did to them since doesn't count. Anything else (another week,
+ *  filter or sort) redraws the whole box. Returns [old, new] for each leaf swapped, or null after a redraw. */
+function patch(box, html, leafSel, keyOf) {
+  const next = document.createElement("div");
+  next.innerHTML = html;
+  const now = $$(leafSel, next), was = $$(leafSel, box);
+  now.forEach((x) => (x.drawn = x.outerHTML));
+  const frame = next.cloneNode(true);
+  $$(leafSel, frame).forEach((x) => x.replaceWith(document.createElement("i")));
+  if (!now.length || box.frame !== frame.innerHTML || was.length !== now.length || was.some((x, i) => keyOf(x) !== keyOf(now[i]))) {
+    box.replaceChildren(...next.childNodes);
+    box.frame = frame.innerHTML;
+    return null;
+  }
+  const swapped = [];
+  was.forEach((x, i) => {
+    if (x.drawn === now[i].drawn) return;
+    const focused = x.contains(document.activeElement);
+    x.replaceWith(now[i]);
+    if (focused) now[i].focus({ preventScroll: true });
+    swapped.push([x, now[i]]);
+  });
+  return swapped;
+}
+
+/** The games list (renderGames). A card swapped on a refresh marks a score that changed, and its chance bar
+ *  slides from the old number to the new one. */
+function drawGames(html) {
+  for (const [was, now] of patch($("#games"), html, "article.game[data-game]", (x) => x.dataset.game) || []) {
+    const before = $$(".team .score", was);
+    $$(".team .score", now).forEach((s, i) => { if (before[i] && before[i].textContent !== s.textContent) s.classList.add("bump"); });
+    const from = $(".bar i", was)?.style.width, bar = $(".bar i", now);
+    if (from && bar && bar.style.width !== from) {
+      const to = bar.style.width;
+      bar.style.width = from;
+      void bar.offsetWidth;  // lay it out at the old width so the change animates
+      bar.style.width = to;
+    }
+  }
 }
 
 /** Empty list with a search: say whether the search or the filter is hiding the games. */
@@ -1105,15 +1152,23 @@ function applyTheme() {
   swapLogos();
 }
 
-async function refresh(index = state.weekIndex) {
+/** Redraws the week on screen; partway down the list, the same game stays where it was. */
+function redraw() {
+  const at = placeOf();
+  renderAll();
+  if (at.card) goTo(at);
+}
+
+async function refresh(index = state.weekIndex, week) {
   try {
-    await loadWeek(index);
-    const at = placeOf();  // a refresh while reading the list keeps the same game on screen
-    renderAll();
-    if (at.card) goTo(at);
+    const games = await loadWeek(index, week);
+    redraw();
     checkNextWeek();
     $("#updated").textContent = `Scores updated ${new Date().toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" })}` +
       (state.ratings ? ` · ratings ${new Date(state.ratings.updated).toLocaleDateString(undefined, { month: "short", day: "numeric" })}` : "");
+    // Started games without a saved pregame line get it from ESPN's game summaries once the list is up: on a
+    // busy Saturday that's dozens of requests, and the cards fill in when they're back
+    if (await fillMissingLines(games) && state.games === games) redraw();
   } catch (e) {
     $("#games").innerHTML = `<div class="card error">Couldn't load games from ESPN (${esc(e.message)}). Check your connection and try again.</div>`;
   }
@@ -1125,6 +1180,7 @@ async function refresh(index = state.weekIndex) {
 // ---------- Keeping your place ----------
 
 let view = null, viewFrom = null;  // the view on screen ("games", "game", "props", ...) and the one before it
+let glide = null;                  // while the logos glide between the list and a game (bind): done when they land
 const places = {};                 // each view's last place, from placeOf()
 const headerBottom = () => $(".top").getBoundingClientRect().bottom;
 
@@ -1147,6 +1203,14 @@ function goTo(at) {
   scrollTo(0, r?.height ? scrollY + r.top - at.card.top : at?.y || 0);
 }
 
+/** The two team logos of a game card or a game page header, away then home, named so the browser can match
+ *  them up between the list and the game page and glide one into the other (bind). */
+function nameLogos(el, on) {
+  if (!el) return;
+  $$(".team > img, .team > .logo-tbd, .gd-team > img, .gd-team > .logo-tbd", el).slice(0, 2)
+    .forEach((x, i) => (x.style.viewTransitionName = on ? (i ? "logo-home" : "logo-away") : ""));
+}
+
 /** Tables wider than the screen: "wide" keeps the first column in view while swiping, and "more" fades
  *  the right edge while there's more to swipe to. */
 function markScrollers() {
@@ -1162,10 +1226,11 @@ function bind() {
   // were; tap the tab you're already on to go to the top. The browser's own scroll restoring is off,
   // because all the views share one page and it can only guess.
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  const viewOf = (hash) => { const h = hash.slice(1); return h.startsWith("game/") ? "game" : $(`.tabs button[data-tab="${h}"]`) ? h : "games"; };
   const showTab = () => {
     const h = location.hash.slice(1);
     const game = h.startsWith("game/") ? h.slice(5) : null;  // #game/<id>: game detail view (game.js)
-    const name = game ? "game" : $(`.tabs button[data-tab="${h}"]`) ? h : "games";
+    const name = viewOf(location.hash);
     if (view && view !== "game") places[view] = placeOf();  // hashchange comes before anything on screen changes
     viewFrom = view; view = name;
     $$(".tabs button").forEach((x) => x.setAttribute("aria-selected", x.dataset.tab === (game ? "games" : name)));
@@ -1179,7 +1244,21 @@ function bind() {
     if (view === b.dataset.tab) scrollTo({ top: 0, behavior: "smooth" });
     else location.hash = b.dataset.tab;
   }));
-  window.addEventListener("hashchange", showTab);
+  // Between the list and a game, the two logos glide from the card into the game page's header and back while
+  // the page cross-fades (style.css). Other changes of view just switch, and so does everything for browsers
+  // without view transitions or devices set to reduce motion.
+  const gameIn = (hash) => (hash.startsWith("#game/") ? hash.slice(6) : null);
+  window.addEventListener("hashchange", (e) => {
+    const to = gameIn(location.hash), from = gameIn(new URL(e.oldURL).hash);
+    const card = (id) => $(`#games article.game[data-game="${CSS.escape(id)}"]`), head = () => $("#game-detail .gd-head");
+    const [a, b] = view === "games" && to ? [card(to), head] : view === "game" && from && viewOf(location.hash) === "games" ? [head(), () => card(from)] : [];
+    if (!a || !document.startViewTransition || matchMedia("(prefers-reduced-motion: reduce)").matches) { showTab(); return; }
+    nameLogos(a, true);
+    const done = () => nameLogos(b(), false);
+    const t = document.startViewTransition(() => { nameLogos(a, false); showTab(); nameLogos(b(), true); });
+    t.ready.catch(() => {});  // skipped (a second tap, the phone turned): the view still switches, just without the glide
+    const landed = glide = t.finished.then(done, done).then(() => { if (glide === landed) glide = null; });
+  });
   showTab();
 
   document.addEventListener("scroll", (e) => { if (e.target.classList?.contains("table-wrap") || e.target.classList?.contains("gd-shop-wrap")) markScrollers(); }, true);
@@ -1299,8 +1378,14 @@ function bind() {
 async function init() {
   applyTheme();
   bind();
-  const [ratings, model, record, live, changelog, qb, weather, odds] = await Promise.all(
-    ["ratings", "model", "track_record", "live", "changelog", "qb", "weather", "odds"].map((n) => getJSON(`data/${n}.json`).catch(() => null)));
+  // The games list needs ESPN's scoreboard and five of the site's own files, so all six are asked for at
+  // once. The track record, the forward-test log and the changelog are for other tabs and the model notice:
+  // they load alongside and never hold up the list.
+  const file = (n) => getJSON(`data/${n}.json`).catch(() => null);
+  const thisWeek = getJSON(`${ESPN}/scoreboard?groups=80&limit=300`);
+  thisWeek.catch(() => {});  // a failure is shown by refresh(), which waits on it below
+  const others = Promise.all(["track_record", "live", "changelog"].map(file));
+  const [ratings, model, qb, weather, odds] = await Promise.all(["ratings", "model", "qb", "weather", "odds"].map(file));
   state.odds = odds?.games || null;
   state.oddsAt = odds?.updated || null;
   state.qb = qb?.teams || null;
@@ -1313,14 +1398,17 @@ async function init() {
     state.ratings = { ...ratings, avg, list: ratings.teams, byId: Object.fromEntries(ratings.teams.map((t) => [String(t.id), t])) };
   }
   state.model = model;
-  state.record = record;
-  state.live = live;
-  state.changelog = changelog || [];
-  renderChangelog();
   renderRatings();
-  renderRecord();
-  renderLive();
-  await refresh(-1);
+  const othersDrawn = others.then(([record, live, changelog]) => {
+    state.record = record;
+    state.live = live;
+    state.changelog = changelog || [];
+    renderChangelog();
+    renderRecord();
+    renderLive();
+  });
+  await refresh(-1, thisWeek);
+  await othersDrawn;
 }
 
 // game.js waits on this before drawing a game detail view
