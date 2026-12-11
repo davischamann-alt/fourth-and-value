@@ -1,9 +1,41 @@
 {
- "updated": "2026-12-11T05:58:25Z",
+ "updated": "2026-12-11T23:41:41Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874403:2026-12-11T23:40Z",
+   "at": "2026-12-11T23:41:41Z",
+   "kind": "key",
+   "game_id": "401874403",
+   "title": "Line off 7: Kennesaw State @ Tulsa",
+   "text": "The line moved from Tulsa -7 to Tulsa -6.5, off 7, away from the model's pick (Tulsa). Tue Dec 15, 5:30 PM ET."
+  },
+  {
+   "key": "key:401874418:2026-12-11T23:40Z",
+   "at": "2026-12-11T23:41:41Z",
+   "kind": "key",
+   "game_id": "401874418",
+   "title": "Line off 3: James Madison @ Pittsburgh",
+   "text": "The line moved from Pittsburgh +3 to Pittsburgh +3.5, off 3, toward the model's pick (James Madison). Sat Dec 26, 2:00 PM ET."
+  },
+  {
+   "key": "key:401874431:2026-12-11T23:40Z",
+   "at": "2026-12-11T23:41:41Z",
+   "kind": "key",
+   "game_id": "401874431",
+   "title": "Line onto 3: Baylor @ Missouri",
+   "text": "The line moved from Missouri -3.5 to Missouri -3, onto 3, toward the model's pick (Baylor). Thu Dec 31, 7:30 PM ET."
+  },
+  {
+   "key": "key:401874433:2026-12-11T23:40Z",
+   "at": "2026-12-11T23:41:41Z",
+   "kind": "key",
+   "game_id": "401874433",
+   "title": "Line onto 3: Memphis @ Louisiana Tech",
+   "text": "The line moved from Louisiana Tech -1.5 to Louisiana Tech +3, onto 3, toward the model's pick (Memphis). Sat Jan 2, 3:30 PM ET."
+  },
   {
    "key": "key:401862844:2026-12-11T05:57Z",
    "at": "2026-12-11T05:58:25Z",
@@ -211,38 +243,6 @@
    "game_id": "401874428",
    "title": "Check the news: Penn State +3",
    "text": "Penn State @ Kentucky, Wed Dec 30, 3:00 PM ET. Blend takes Penn State +3, a 4.3-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Penn State +3.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874429",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874429",
-   "title": "Check the news: Nebraska +2.5",
-   "text": "Florida @ Nebraska, Thu Dec 31, 12:00 PM ET. Blend takes Nebraska +2.5, a 5.5-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Nebraska +3 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874431",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874431",
-   "title": "Check the news: Baylor +2.5",
-   "text": "Baylor @ Missouri, Thu Dec 31, 7:30 PM ET. Blend takes Baylor +2.5, a 2.9-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Baylor +3.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874433",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874433",
-   "title": "Check the news: Memphis +2.5",
-   "text": "Memphis @ Louisiana Tech, Sat Jan 2, 3:30 PM ET. Blend takes Memphis +2.5, a 2.4-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Memphis +3.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401923399",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401923399",
-   "title": "Check the news: Ohio +10",
-   "text": "Ohio @ North Dakota State, Sat Jan 2, 4:30 PM ET. Blend takes Ohio +10, a 5.5-point edge, logged when the line first appeared. QB change: Levi Davis led Ohio's passing in the last game; Nick Poulos led it in 7 of 12 games. The ratings mostly reflect Nick Poulos's games. Worth a bet at Ohio +10.5 or better at -110; the site shows the best number on offer."
   }
  ]
 }
