@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-10T10:30:24Z",
+ "updated": "2026-12-11T05:58:25Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401862844:2026-12-11T05:57Z",
+   "at": "2026-12-11T05:58:25Z",
+   "kind": "key",
+   "game_id": "401862844",
+   "title": "Line onto 3: Navy @ Army",
+   "text": "The line moved from Army +2.5 to Army +3, onto 3, toward the model's pick (Navy). Sat Dec 12, 3:00 PM ET."
+  },
+  {
+   "key": "key:401874427:2026-12-11T05:57Z",
+   "at": "2026-12-11T05:58:25Z",
+   "kind": "key",
+   "game_id": "401874427",
+   "title": "Line off 7: Louisville @ Auburn",
+   "text": "The line moved from Auburn -7 to Auburn -7.5, off 7, away from the model's pick (Louisville). Wed Dec 30, 11:30 AM ET."
+  },
+  {
+   "key": "key:401874431:2026-12-11T05:57Z",
+   "at": "2026-12-11T05:58:25Z",
+   "kind": "key",
+   "game_id": "401874431",
+   "title": "Line through 3: Baylor @ Missouri",
+   "text": "The line moved from Missouri -1.5 to Missouri -3.5, through 3, away from the model's pick (Baylor). Thu Dec 31, 7:30 PM ET."
+  },
   {
    "key": "key:401874418:2026-12-09T21:15Z",
    "at": "2026-12-09T21:16:40Z",
@@ -219,30 +243,6 @@
    "game_id": "401923399",
    "title": "Check the news: Ohio +10",
    "text": "Ohio @ North Dakota State, Sat Jan 2, 4:30 PM ET. Blend takes Ohio +10, a 5.5-point edge, logged when the line first appeared. QB change: Levi Davis led Ohio's passing in the last game; Nick Poulos led it in 7 of 12 games. The ratings mostly reflect Nick Poulos's games. Worth a bet at Ohio +10.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874395",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874395",
-   "title": "Check the news: LSU -6.5",
-   "text": "Iowa State @ LSU, Sat Jan 2, 7:30 PM ET. Blend takes LSU -6.5, a 13.5-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at this number at -110."
-  },
-  {
-   "key": "total:401874422",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "total",
-   "game_id": "401874422",
-   "title": "Check the news: Over 41.5",
-   "text": "Minnesota @ UCF, Sat Dec 26, 7:30 PM ET. Market-anchored takes the over 41.5 (projects 43.6), a 2.1-point edge, logged when the total first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Over 40.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "total:401874427",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "total",
-   "game_id": "401874427",
-   "title": "Check the news: Over 49.5",
-   "text": "Louisville @ Auburn, Wed Dec 30, 11:30 AM ET. Market-anchored takes the over 49.5 (projects 51.1), a 1.6-point edge, logged when the total first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Over 48 or better at -110; the site shows the best number on offer."
   }
  ]
 }
