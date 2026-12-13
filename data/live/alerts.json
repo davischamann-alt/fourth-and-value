@@ -125,6 +125,7 @@
   "key:401874403:2026-12-11T23:40Z",
   "key:401874418:2026-12-09T21:15Z",
   "key:401874418:2026-12-11T23:40Z",
+  "key:401874420:2026-12-13T06:28Z",
   "key:401874427:2026-12-08T18:41Z",
   "key:401874427:2026-12-09T04:51Z",
   "key:401874427:2026-12-11T05:57Z",
@@ -132,6 +133,7 @@
   "key:401874431:2026-12-11T05:57Z",
   "key:401874431:2026-12-11T23:40Z",
   "key:401874433:2026-12-11T23:40Z",
+  "key:401874433:2026-12-13T06:28Z",
   "pick:401856742",
   "pick:401856751",
   "pick:401856752",
@@ -380,6 +382,22 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874420:2026-12-13T06:28Z",
+   "at": "2026-12-13T06:29:41Z",
+   "kind": "key",
+   "game_id": "401874420",
+   "title": "Line onto 3: Marshall @ Central Michigan",
+   "text": "The line moved from Central Michigan +2.5 to Central Michigan +3, onto 3, away from the model's pick (Central Michigan). Sat Dec 26, 5:30 PM ET."
+  },
+  {
+   "key": "key:401874433:2026-12-13T06:28Z",
+   "at": "2026-12-13T06:29:41Z",
+   "kind": "key",
+   "game_id": "401874433",
+   "title": "Line off 3: Memphis @ Louisiana Tech",
+   "text": "The line moved from Louisiana Tech +3 to Louisiana Tech +4, off 3, toward the model's pick (Memphis). Sat Jan 2, 3:30 PM ET."
+  },
   {
    "key": "key:401874403:2026-12-11T23:40Z",
    "at": "2026-12-11T23:41:41Z",
@@ -1963,22 +1981,6 @@
    "game_id": "401856884",
    "title": "Line onto 3: Florida @ Kentucky",
    "text": "The line moved from Kentucky -3.5 to Kentucky -3, onto 3, away from the model's pick (Kentucky). Sat Nov 14, 12:00 AM ET."
-  },
-  {
-   "key": "key:401870769:2026-11-12T18:23Z",
-   "at": "2026-11-12T18:24:01Z",
-   "kind": "key",
-   "game_id": "401870769",
-   "title": "Line onto 7: Kennesaw State @ Sam Houston",
-   "text": "The line moved from Sam Houston +7.5 to Sam Houston +7, onto 7, toward the model's pick (Sam Houston). Sat Nov 14, 2:00 PM ET."
-  },
-  {
-   "key": "key:401856857:2026-11-12T09:55Z",
-   "at": "2026-11-12T09:56:14Z",
-   "kind": "key",
-   "game_id": "401856857",
-   "title": "Line onto 3: Arizona State @ UCF",
-   "text": "The line moved from UCF -3.5 to UCF -3, onto 3, away from the model's pick (UCF). Sat Nov 14, 12:00 AM ET."
   }
  ]
 }

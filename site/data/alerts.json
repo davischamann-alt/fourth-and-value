@@ -1,9 +1,25 @@
 {
- "updated": "2026-12-12T14:54:40Z",
+ "updated": "2026-12-13T06:29:41Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874420:2026-12-13T06:28Z",
+   "at": "2026-12-13T06:29:41Z",
+   "kind": "key",
+   "game_id": "401874420",
+   "title": "Line onto 3: Marshall @ Central Michigan",
+   "text": "The line moved from Central Michigan +2.5 to Central Michigan +3, onto 3, away from the model's pick (Central Michigan). Sat Dec 26, 5:30 PM ET."
+  },
+  {
+   "key": "key:401874433:2026-12-13T06:28Z",
+   "at": "2026-12-13T06:29:41Z",
+   "kind": "key",
+   "game_id": "401874433",
+   "title": "Line off 3: Memphis @ Louisiana Tech",
+   "text": "The line moved from Louisiana Tech +3 to Louisiana Tech +4, off 3, toward the model's pick (Memphis). Sat Jan 2, 3:30 PM ET."
+  },
   {
    "key": "key:401874403:2026-12-11T23:40Z",
    "at": "2026-12-11T23:41:41Z",
@@ -227,22 +243,6 @@
    "game_id": "401874425",
    "title": "Check the news: Oklahoma State -2.5",
    "text": "Oklahoma State @ Clemson, Tue Dec 29, 5:30 PM ET. Blend takes Oklahoma State -2.5, a 8.9-point edge, logged when the line first appeared. QB change: Trent Pearman led Clemson's passing in the last 2 games; Tait Reynolds led it in 7 of 11 games. The ratings mostly reflect Tait Reynolds's games. Worth a bet at this number at -110."
-  },
-  {
-   "key": "pick:401874427",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874427",
-   "title": "Check the news: Louisville +7",
-   "text": "Louisville @ Auburn, Wed Dec 30, 11:30 AM ET. Blend takes Louisville +7, a 12.2-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at this number at -110."
-  },
-  {
-   "key": "pick:401874428",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874428",
-   "title": "Check the news: Penn State +3",
-   "text": "Penn State @ Kentucky, Wed Dec 30, 3:00 PM ET. Blend takes Penn State +3, a 4.3-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Penn State +3.5 or better at -110; the site shows the best number on offer."
   }
  ]
 }

@@ -5,7 +5,21 @@
   <id>https://davischamann-alt.github.io/fourth-and-value/alerts.xml</id>
   <link rel="self" href="https://davischamann-alt.github.io/fourth-and-value/alerts.xml"/>
   <link href="https://davischamann-alt.github.io/fourth-and-value/"/>
-  <updated>2026-12-11T23:41:41Z</updated>
+  <updated>2026-12-13T06:29:41Z</updated>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-13:key:401874420:2026-12-13T06:28Z</id>
+    <title>Line onto 3: Marshall @ Central Michigan</title>
+    <updated>2026-12-13T06:29:41Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874420"/>
+    <summary>The line moved from Central Michigan +2.5 to Central Michigan +3, onto 3, away from the model's pick (Central Michigan). Sat Dec 26, 5:30 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-13:key:401874433:2026-12-13T06:28Z</id>
+    <title>Line off 3: Memphis @ Louisiana Tech</title>
+    <updated>2026-12-13T06:29:41Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874433"/>
+    <summary>The line moved from Louisiana Tech +3 to Louisiana Tech +4, off 3, toward the model's pick (Memphis). Sat Jan 2, 3:30 PM ET.</summary>
+  </entry>
   <entry>
     <id>tag:fourth-and-value,2026-12-11:key:401874403:2026-12-11T23:40Z</id>
     <title>Line off 7: Kennesaw State @ Tulsa</title>
@@ -341,19 +355,5 @@
     <updated>2026-11-30T07:55:03Z</updated>
     <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401862844"/>
     <summary>Navy @ Army, Sat Dec 12, 3:00 PM ET. Blend takes Navy +1.5, a 3.0-point edge, logged when the line first appeared. Worth a bet at Navy +2.5 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-11-30:total:401862844</id>
-    <title>New pick: Over 40.5</title>
-    <updated>2026-11-30T07:55:03Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401862844"/>
-    <summary>Navy @ Army, Sat Dec 12, 3:00 PM ET. Market-anchored takes the over 40.5 (projects 43.5), a 3.0-point edge, logged when the total first appeared. Worth a bet at Over 39.5 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-11-29:pick:401874049</id>
-    <title>New pick: New Mexico -7</title>
-    <updated>2026-11-29T21:48:38Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874049"/>
-    <summary>North Dakota State @ New Mexico, Fri Dec 4, 9:00 PM ET. Blend takes New Mexico -7, a 3.2-point edge, logged when the line first appeared. QB change: Luke Moga led New Mexico's passing in the last 2 games; Toa Fa'avae led it in 8 of 12 games. The ratings mostly reflect Toa Fa'avae's games. Worth a bet at New Mexico -6 or better at -110; the site shows the best number on offer.</summary>
   </entry>
 </feed>
