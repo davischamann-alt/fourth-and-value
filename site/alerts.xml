@@ -5,7 +5,14 @@
   <id>https://davischamann-alt.github.io/fourth-and-value/alerts.xml</id>
   <link rel="self" href="https://davischamann-alt.github.io/fourth-and-value/alerts.xml"/>
   <link href="https://davischamann-alt.github.io/fourth-and-value/"/>
-  <updated>2026-12-13T06:29:41Z</updated>
+  <updated>2026-12-14T07:02:05Z</updated>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-14:key:401874405:2026-12-14T07:01Z</id>
+    <title>Line off 3: UConn @ Florida Atlantic</title>
+    <updated>2026-12-14T07:02:05Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874405"/>
+    <summary>The line moved from Florida Atlantic +3 to Florida Atlantic +2.5, off 3, toward the model's pick (Florida Atlantic). Fri Dec 18, 11:00 AM ET.</summary>
+  </entry>
   <entry>
     <id>tag:fourth-and-value,2026-12-13:key:401874420:2026-12-13T06:28Z</id>
     <title>Line onto 3: Marshall @ Central Michigan</title>
@@ -348,12 +355,5 @@
     <updated>2026-11-30T15:39:18Z</updated>
     <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401858318"/>
     <summary>The line moved from Miami -3 to Miami -3.5, off 3, away from the model's pick (Wake Forest). Sat Dec 5, 12:00 PM ET.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-11-30:pick:401862844</id>
-    <title>New pick: Navy +1.5</title>
-    <updated>2026-11-30T07:55:03Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401862844"/>
-    <summary>Navy @ Army, Sat Dec 12, 3:00 PM ET. Blend takes Navy +1.5, a 3.0-point edge, logged when the line first appeared. Worth a bet at Navy +2.5 or better at -110; the site shows the best number on offer.</summary>
   </entry>
 </feed>
