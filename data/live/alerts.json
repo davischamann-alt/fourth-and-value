@@ -130,6 +130,7 @@
   "key:401874427:2026-12-08T18:41Z",
   "key:401874427:2026-12-09T04:51Z",
   "key:401874427:2026-12-11T05:57Z",
+  "key:401874427:2026-12-15T12:46Z",
   "key:401874429:2026-12-08T18:41Z",
   "key:401874431:2026-12-11T05:57Z",
   "key:401874431:2026-12-11T23:40Z",
@@ -383,6 +384,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874427:2026-12-15T12:46Z",
+   "at": "2026-12-15T12:47:48Z",
+   "kind": "key",
+   "game_id": "401874427",
+   "title": "Line onto 7: Louisville @ Auburn",
+   "text": "The line moved from Auburn -7.5 to Auburn -7, onto 7, toward the model's pick (Louisville). Wed Dec 30, 11:30 AM ET."
+  },
   {
    "key": "key:401874405:2026-12-14T07:01Z",
    "at": "2026-12-14T07:02:05Z",
@@ -1974,14 +1983,6 @@
    "game_id": "401864537",
    "title": "Line onto 7: North Dakota State @ Hawai'i",
    "text": "The line moved from Hawai'i +6.5 to Hawai'i +7, onto 7, toward the model's pick (North Dakota State). Sat Nov 14, 11:00 PM ET."
-  },
-  {
-   "key": "key:401856861:2026-11-13T17:49Z",
-   "at": "2026-11-13T17:51:05Z",
-   "kind": "key",
-   "game_id": "401856861",
-   "title": "Line off 3: Kansas @ West Virginia",
-   "text": "The line moved from West Virginia -3 to West Virginia -2.5, off 3, toward the model's pick (Kansas). Sat Nov 14, 12:00 AM ET."
   }
  ]
 }

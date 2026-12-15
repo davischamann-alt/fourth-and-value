@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-14T13:50:34Z",
+ "updated": "2026-12-15T12:47:48Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874427:2026-12-15T12:46Z",
+   "at": "2026-12-15T12:47:48Z",
+   "kind": "key",
+   "game_id": "401874427",
+   "title": "Line onto 7: Louisville @ Auburn",
+   "text": "The line moved from Auburn -7.5 to Auburn -7, onto 7, toward the model's pick (Louisville). Wed Dec 30, 11:30 AM ET."
+  },
   {
    "key": "key:401874405:2026-12-14T07:01Z",
    "at": "2026-12-14T07:02:05Z",
@@ -235,14 +243,6 @@
    "game_id": "401874423",
    "title": "Check the news: Army +3.5",
    "text": "Army @ Virginia Tech, Mon Dec 28, 2:00 PM ET. Blend takes Army +3.5, a 2.1-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Army +4.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874424",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874424",
-   "title": "Check the news: East Carolina +11.5",
-   "text": "East Carolina @ South Carolina, Tue Dec 29, 2:00 PM ET. Blend takes East Carolina +11.5, a 4.6-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at East Carolina +12 or better at -110; the site shows the best number on offer."
   }
  ]
 }
