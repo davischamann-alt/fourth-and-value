@@ -5,7 +5,28 @@
   <id>https://davischamann-alt.github.io/fourth-and-value/alerts.xml</id>
   <link rel="self" href="https://davischamann-alt.github.io/fourth-and-value/alerts.xml"/>
   <link href="https://davischamann-alt.github.io/fourth-and-value/"/>
-  <updated>2026-12-15T12:47:48Z</updated>
+  <updated>2026-12-16T07:02:36Z</updated>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-16:key:401874298:2026-12-16T07:00Z</id>
+    <title>Line off 7: Texas Tech @ Miami</title>
+    <updated>2026-12-16T07:02:36Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874298"/>
+    <summary>The line moved from Miami -7 to Miami -7.5, off 7, toward the model's pick (Miami). Sat Dec 19, 7:30 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-16:key:401874429:2026-12-16T07:00Z</id>
+    <title>Line off 3: Florida @ Nebraska</title>
+    <updated>2026-12-16T07:02:36Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874429"/>
+    <summary>The line moved from Nebraska +3 to Nebraska +2.5, off 3, toward the model's pick (Nebraska). Thu Dec 31, 12:00 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-16:key:401874433:2026-12-16T07:00Z</id>
+    <title>Line onto 7: Memphis @ Louisiana Tech</title>
+    <updated>2026-12-16T07:02:36Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874433"/>
+    <summary>The line moved from Louisiana Tech +4 to Louisiana Tech +7, onto 7, toward the model's pick (Memphis). Sat Jan 2, 3:30 PM ET.</summary>
+  </entry>
   <entry>
     <id>tag:fourth-and-value,2026-12-15:key:401874427:2026-12-15T12:46Z</id>
     <title>Line onto 7: Louisville @ Auburn</title>
@@ -334,26 +355,5 @@
     <updated>2026-12-03T07:42:50Z</updated>
     <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401858318"/>
     <summary>The line moved from Miami -3.5 to Miami -3, onto 3, toward the model's pick (Wake Forest). Sat Dec 5, 12:00 PM ET.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-03:key:401869532:2026-12-03T07:41Z</id>
-    <title>Line off 7: North Texas @ UTSA</title>
-    <updated>2026-12-03T07:42:50Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401869532"/>
-    <summary>The line moved from UTSA -7 to UTSA -6.5, off 7, toward the model's pick (North Texas). Sat Dec 5, 8:00 PM ET.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-02:key:401869532:2026-12-02T05:52Z</id>
-    <title>Line onto 7: North Texas @ UTSA</title>
-    <updated>2026-12-02T05:53:31Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401869532"/>
-    <summary>The line moved from UTSA -7.5 to UTSA -7, onto 7, toward the model's pick (North Texas). Sat Dec 5, 8:00 PM ET.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-02:key:401869534:2026-12-02T05:52Z</id>
-    <title>Line through 7: Indiana @ UCLA</title>
-    <updated>2026-12-02T05:53:31Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401869534"/>
-    <summary>The line moved from UCLA +14 to UCLA -14, through 7, toward the model's pick (UCLA). Sat Dec 5, 8:00 PM ET.</summary>
   </entry>
 </feed>

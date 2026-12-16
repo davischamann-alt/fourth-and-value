@@ -122,6 +122,7 @@
   "key:401871096:2026-10-29T05:55Z",
   "key:401874049:2026-12-04T06:51Z",
   "key:401874298:2026-12-08T21:13Z",
+  "key:401874298:2026-12-16T07:00Z",
   "key:401874403:2026-12-11T23:40Z",
   "key:401874405:2026-12-14T07:01Z",
   "key:401874418:2026-12-09T21:15Z",
@@ -132,10 +133,12 @@
   "key:401874427:2026-12-11T05:57Z",
   "key:401874427:2026-12-15T12:46Z",
   "key:401874429:2026-12-08T18:41Z",
+  "key:401874429:2026-12-16T07:00Z",
   "key:401874431:2026-12-11T05:57Z",
   "key:401874431:2026-12-11T23:40Z",
   "key:401874433:2026-12-11T23:40Z",
   "key:401874433:2026-12-13T06:28Z",
+  "key:401874433:2026-12-16T07:00Z",
   "pick:401856742",
   "pick:401856751",
   "pick:401856752",
@@ -384,6 +387,30 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874298:2026-12-16T07:00Z",
+   "at": "2026-12-16T07:02:36Z",
+   "kind": "key",
+   "game_id": "401874298",
+   "title": "Line off 7: Texas Tech @ Miami",
+   "text": "The line moved from Miami -7 to Miami -7.5, off 7, toward the model's pick (Miami). Sat Dec 19, 7:30 PM ET."
+  },
+  {
+   "key": "key:401874429:2026-12-16T07:00Z",
+   "at": "2026-12-16T07:02:36Z",
+   "kind": "key",
+   "game_id": "401874429",
+   "title": "Line off 3: Florida @ Nebraska",
+   "text": "The line moved from Nebraska +3 to Nebraska +2.5, off 3, toward the model's pick (Nebraska). Thu Dec 31, 12:00 PM ET."
+  },
+  {
+   "key": "key:401874433:2026-12-16T07:00Z",
+   "at": "2026-12-16T07:02:36Z",
+   "kind": "key",
+   "game_id": "401874433",
+   "title": "Line onto 7: Memphis @ Louisiana Tech",
+   "text": "The line moved from Louisiana Tech +4 to Louisiana Tech +7, onto 7, toward the model's pick (Memphis). Sat Jan 2, 3:30 PM ET."
+  },
   {
    "key": "key:401874427:2026-12-15T12:46Z",
    "at": "2026-12-15T12:47:48Z",
@@ -1959,30 +1986,6 @@
    "game_id": "401862828",
    "title": "Line onto 3: Tulane @ Rice",
    "text": "The line moved from Rice -2.5 to Rice -3, onto 3, away from the model's pick (Tulane). Sat Nov 14, 2:00 PM ET."
-  },
-  {
-   "key": "key:401864540:2026-11-14T06:37Z",
-   "at": "2026-11-14T06:38:31Z",
-   "kind": "key",
-   "game_id": "401864540",
-   "title": "Line onto 7: Wyoming @ UTEP",
-   "text": "The line moved from UTEP +7.5 to UTEP +7, onto 7, toward the model's pick (UTEP). Sat Nov 14, 10:00 PM ET."
-  },
-  {
-   "key": "key:401858293:2026-11-13T23:39Z",
-   "at": "2026-11-13T23:40:03Z",
-   "kind": "key",
-   "game_id": "401858293",
-   "title": "Line onto 3: Florida State @ Pittsburgh",
-   "text": "The line moved from Pittsburgh -3.5 to Pittsburgh -3, onto 3, away from the model's pick (Pittsburgh). Fri Nov 13, 7:00 PM ET."
-  },
-  {
-   "key": "key:401864537:2026-11-13T23:39Z",
-   "at": "2026-11-13T23:40:03Z",
-   "kind": "key",
-   "game_id": "401864537",
-   "title": "Line onto 7: North Dakota State @ Hawai'i",
-   "text": "The line moved from Hawai'i +6.5 to Hawai'i +7, onto 7, toward the model's pick (North Dakota State). Sat Nov 14, 11:00 PM ET."
   }
  ]
 }

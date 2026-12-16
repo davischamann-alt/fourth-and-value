@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-15T12:47:48Z",
+ "updated": "2026-12-16T07:02:36Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874298:2026-12-16T07:00Z",
+   "at": "2026-12-16T07:02:36Z",
+   "kind": "key",
+   "game_id": "401874298",
+   "title": "Line off 7: Texas Tech @ Miami",
+   "text": "The line moved from Miami -7 to Miami -7.5, off 7, toward the model's pick (Miami). Sat Dec 19, 7:30 PM ET."
+  },
+  {
+   "key": "key:401874429:2026-12-16T07:00Z",
+   "at": "2026-12-16T07:02:36Z",
+   "kind": "key",
+   "game_id": "401874429",
+   "title": "Line off 3: Florida @ Nebraska",
+   "text": "The line moved from Nebraska +3 to Nebraska +2.5, off 3, toward the model's pick (Nebraska). Thu Dec 31, 12:00 PM ET."
+  },
+  {
+   "key": "key:401874433:2026-12-16T07:00Z",
+   "at": "2026-12-16T07:02:36Z",
+   "kind": "key",
+   "game_id": "401874433",
+   "title": "Line onto 7: Memphis @ Louisiana Tech",
+   "text": "The line moved from Louisiana Tech +4 to Louisiana Tech +7, onto 7, toward the model's pick (Memphis). Sat Jan 2, 3:30 PM ET."
+  },
   {
    "key": "key:401874427:2026-12-15T12:46Z",
    "at": "2026-12-15T12:47:48Z",
@@ -219,30 +243,6 @@
    "game_id": "401874418",
    "title": "New pick: James Madison -2.5",
    "text": "James Madison @ Pittsburgh, Sat Dec 26, 2:00 PM ET. Blend takes James Madison -2.5, a 1.7-point edge, logged when the line first appeared. QB change: Corey Dailey led Pittsburgh's passing in the last game; Mason Heintschel led it in 5 of 12 games. The ratings mostly reflect Mason Heintschel's games. The pick includes the QB adjustment: 2 points off Pittsburgh. Worth a bet at James Madison -1.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874419",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874419",
-   "title": "New pick: North Carolina -4",
-   "text": "Illinois @ North Carolina, Sat Dec 26, 3:30 PM ET. Blend takes North Carolina -4, a 3.0-point edge, logged when the line first appeared. QB change: Travis Burgess led North Carolina's passing in the last 2 games; Billy Edwards Jr. led it in 10 of 12 games. The ratings mostly reflect Billy Edwards Jr.'s games. The pick includes the QB adjustment: 2 points off Illinois. Worth a bet at North Carolina -3 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874420",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874420",
-   "title": "Check the news: Central Michigan +2.5",
-   "text": "Marshall @ Central Michigan, Sat Dec 26, 5:30 PM ET. Blend takes Central Michigan +2.5, a 2.3-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Central Michigan +3.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874423",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874423",
-   "title": "Check the news: Army +3.5",
-   "text": "Army @ Virginia Tech, Mon Dec 28, 2:00 PM ET. Blend takes Army +3.5, a 2.1-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Army +4.5 or better at -110; the site shows the best number on offer."
   }
  ]
 }
