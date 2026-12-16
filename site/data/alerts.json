@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-16T07:02:36Z",
+ "updated": "2026-12-16T18:59:47Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874420:2026-12-16T18:58Z",
+   "at": "2026-12-16T18:59:47Z",
+   "kind": "key",
+   "game_id": "401874420",
+   "title": "Line off 3: Marshall @ Central Michigan",
+   "text": "The line moved from Central Michigan +3 to Central Michigan +3.5, off 3, away from the model's pick (Central Michigan). Sat Dec 26, 5:30 PM ET."
+  },
   {
    "key": "key:401874298:2026-12-16T07:00Z",
    "at": "2026-12-16T07:02:36Z",
@@ -235,14 +243,6 @@
    "game_id": "401874417",
    "title": "Check the news: Northwestern -1.5",
    "text": "Virginia @ Northwestern, Sat Dec 26, 12:00 PM ET. Blend takes Northwestern -1.5, a 2.5-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Northwestern -0.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874418",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874418",
-   "title": "New pick: James Madison -2.5",
-   "text": "James Madison @ Pittsburgh, Sat Dec 26, 2:00 PM ET. Blend takes James Madison -2.5, a 1.7-point edge, logged when the line first appeared. QB change: Corey Dailey led Pittsburgh's passing in the last game; Mason Heintschel led it in 5 of 12 games. The ratings mostly reflect Mason Heintschel's games. The pick includes the QB adjustment: 2 points off Pittsburgh. Worth a bet at James Madison -1.5 or better at -110; the site shows the best number on offer."
   }
  ]
 }

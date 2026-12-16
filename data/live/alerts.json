@@ -128,6 +128,7 @@
   "key:401874418:2026-12-09T21:15Z",
   "key:401874418:2026-12-11T23:40Z",
   "key:401874420:2026-12-13T06:28Z",
+  "key:401874420:2026-12-16T18:58Z",
   "key:401874427:2026-12-08T18:41Z",
   "key:401874427:2026-12-09T04:51Z",
   "key:401874427:2026-12-11T05:57Z",
@@ -387,6 +388,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874420:2026-12-16T18:58Z",
+   "at": "2026-12-16T18:59:47Z",
+   "kind": "key",
+   "game_id": "401874420",
+   "title": "Line off 3: Marshall @ Central Michigan",
+   "text": "The line moved from Central Michigan +3 to Central Michigan +3.5, off 3, away from the model's pick (Central Michigan). Sat Dec 26, 5:30 PM ET."
+  },
   {
    "key": "key:401874298:2026-12-16T07:00Z",
    "at": "2026-12-16T07:02:36Z",
@@ -1978,14 +1987,6 @@
    "game_id": "401870769",
    "title": "Line off 7: Kennesaw State @ Sam Houston",
    "text": "The line moved from Sam Houston +7 to Sam Houston +7.5, off 7, away from the model's pick (Sam Houston). Sat Nov 14, 2:00 PM ET."
-  },
-  {
-   "key": "key:401862828:2026-11-14T06:37Z",
-   "at": "2026-11-14T06:38:31Z",
-   "kind": "key",
-   "game_id": "401862828",
-   "title": "Line onto 3: Tulane @ Rice",
-   "text": "The line moved from Rice -2.5 to Rice -3, onto 3, away from the model's pick (Tulane). Sat Nov 14, 2:00 PM ET."
   }
  ]
 }
