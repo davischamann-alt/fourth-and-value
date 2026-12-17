@@ -125,6 +125,7 @@
   "key:401874298:2026-12-16T07:00Z",
   "key:401874403:2026-12-11T23:40Z",
   "key:401874405:2026-12-14T07:01Z",
+  "key:401874412:2026-12-17T01:26Z",
   "key:401874418:2026-12-09T21:15Z",
   "key:401874418:2026-12-11T23:40Z",
   "key:401874420:2026-12-13T06:28Z",
@@ -133,6 +134,7 @@
   "key:401874427:2026-12-09T04:51Z",
   "key:401874427:2026-12-11T05:57Z",
   "key:401874427:2026-12-15T12:46Z",
+  "key:401874428:2026-12-17T01:26Z",
   "key:401874429:2026-12-08T18:41Z",
   "key:401874429:2026-12-16T07:00Z",
   "key:401874431:2026-12-11T05:57Z",
@@ -140,6 +142,7 @@
   "key:401874433:2026-12-11T23:40Z",
   "key:401874433:2026-12-13T06:28Z",
   "key:401874433:2026-12-16T07:00Z",
+  "key:401874433:2026-12-17T01:26Z",
   "pick:401856742",
   "pick:401856751",
   "pick:401856752",
@@ -388,6 +391,30 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874412:2026-12-17T01:26Z",
+   "at": "2026-12-17T01:28:22Z",
+   "kind": "key",
+   "game_id": "401874412",
+   "title": "Line onto 3: Louisiana @ Jacksonville State",
+   "text": "The line moved from Jacksonville State +2.5 to Jacksonville State +3, onto 3, toward the model's pick (Louisiana). Wed Dec 23, 2:00 PM ET."
+  },
+  {
+   "key": "key:401874428:2026-12-17T01:26Z",
+   "at": "2026-12-17T01:28:22Z",
+   "kind": "key",
+   "game_id": "401874428",
+   "title": "Line off 3: Penn State @ Kentucky",
+   "text": "The line moved from Kentucky -3 to Kentucky -2.5, off 3, toward the model's pick (Penn State). Wed Dec 30, 3:00 PM ET."
+  },
+  {
+   "key": "key:401874433:2026-12-17T01:26Z",
+   "at": "2026-12-17T01:28:22Z",
+   "kind": "key",
+   "game_id": "401874433",
+   "title": "Line off 7: Memphis @ Louisiana Tech",
+   "text": "The line moved from Louisiana Tech +7 to Louisiana Tech +7.5, off 7, toward the model's pick (Memphis). Sat Jan 2, 3:30 PM ET."
+  },
   {
    "key": "key:401874420:2026-12-16T18:58Z",
    "at": "2026-12-16T18:59:47Z",
@@ -1963,30 +1990,6 @@
    "game_id": "401856866",
    "title": "New pick: Kansas +7.5",
    "text": "BYU @ Kansas, Sat Nov 21, time TBD. Blend takes Kansas +7.5, a 4.9-point edge, logged when the line first appeared. Worth a bet at Kansas +8 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "key:401858528:2026-11-15T09:34Z",
-   "at": "2026-11-15T09:34:52Z",
-   "kind": "key",
-   "game_id": "401858528",
-   "title": "Line onto 7: UCLA @ Michigan",
-   "text": "The line moved from Michigan +5.5 to Michigan +7, onto 7, away from the model's pick (Michigan). Sat Nov 21, 12:00 AM ET."
-  },
-  {
-   "key": "key:401862827:2026-11-15T01:58Z",
-   "at": "2026-11-15T01:59:50Z",
-   "kind": "key",
-   "game_id": "401862827",
-   "title": "Line onto 3: North Texas @ UTSA",
-   "text": "The line moved from UTSA +2.5 to UTSA +3, onto 3, toward the model's pick (North Texas). Sat Nov 14, 9:00 PM ET."
-  },
-  {
-   "key": "key:401870769:2026-11-14T15:09Z",
-   "at": "2026-11-14T15:10:46Z",
-   "kind": "key",
-   "game_id": "401870769",
-   "title": "Line off 7: Kennesaw State @ Sam Houston",
-   "text": "The line moved from Sam Houston +7 to Sam Houston +7.5, off 7, away from the model's pick (Sam Houston). Sat Nov 14, 2:00 PM ET."
   }
  ]
 }

@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-16T18:59:47Z",
+ "updated": "2026-12-17T01:28:22Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874412:2026-12-17T01:26Z",
+   "at": "2026-12-17T01:28:22Z",
+   "kind": "key",
+   "game_id": "401874412",
+   "title": "Line onto 3: Louisiana @ Jacksonville State",
+   "text": "The line moved from Jacksonville State +2.5 to Jacksonville State +3, onto 3, toward the model's pick (Louisiana). Wed Dec 23, 2:00 PM ET."
+  },
+  {
+   "key": "key:401874428:2026-12-17T01:26Z",
+   "at": "2026-12-17T01:28:22Z",
+   "kind": "key",
+   "game_id": "401874428",
+   "title": "Line off 3: Penn State @ Kentucky",
+   "text": "The line moved from Kentucky -3 to Kentucky -2.5, off 3, toward the model's pick (Penn State). Wed Dec 30, 3:00 PM ET."
+  },
+  {
+   "key": "key:401874433:2026-12-17T01:26Z",
+   "at": "2026-12-17T01:28:22Z",
+   "kind": "key",
+   "game_id": "401874433",
+   "title": "Line off 7: Memphis @ Louisiana Tech",
+   "text": "The line moved from Louisiana Tech +7 to Louisiana Tech +7.5, off 7, toward the model's pick (Memphis). Sat Jan 2, 3:30 PM ET."
+  },
   {
    "key": "key:401874420:2026-12-16T18:58Z",
    "at": "2026-12-16T18:59:47Z",
@@ -219,30 +243,6 @@
    "game_id": "401915245",
    "title": "Check the news: Oregon State -1.5",
    "text": "Stanford @ Oregon State, Wed Dec 23, 7:30 PM ET. Blend takes Oregon State -1.5, a 9.6-point edge, logged when the line first appeared. QB change: Maalik Murphy led Oregon State's passing in the last 3 games; Braden Atkinson led it in 9 of 12 games. The ratings mostly reflect Braden Atkinson's games. Worth a bet at this number at -110."
-  },
-  {
-   "key": "pick:401874414",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874414",
-   "title": "New pick: New Mexico +3",
-   "text": "Liberty @ New Mexico, Wed Dec 23, 9:00 PM ET. Blend takes New Mexico +3, a 2.8-point edge, logged when the line first appeared. QB change: Luke Moga led New Mexico's passing in the last 3 games; Toa Fa'avae led it in 8 of 13 games. The ratings mostly reflect Toa Fa'avae's games. Worth a bet at New Mexico +4 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874416",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874416",
-   "title": "Check the news: UNLV -1.5",
-   "text": "San Diego State @ UNLV, Thu Dec 24, 7:00 PM ET. Blend takes UNLV -1.5, a 3.7-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at UNLV -0.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874417",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874417",
-   "title": "Check the news: Northwestern -1.5",
-   "text": "Virginia @ Northwestern, Sat Dec 26, 12:00 PM ET. Blend takes Northwestern -1.5, a 2.5-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Northwestern -0.5 or better at -110; the site shows the best number on offer."
   }
  ]
 }

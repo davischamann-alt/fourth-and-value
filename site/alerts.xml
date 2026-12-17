@@ -5,7 +5,28 @@
   <id>https://davischamann-alt.github.io/fourth-and-value/alerts.xml</id>
   <link rel="self" href="https://davischamann-alt.github.io/fourth-and-value/alerts.xml"/>
   <link href="https://davischamann-alt.github.io/fourth-and-value/"/>
-  <updated>2026-12-16T18:59:47Z</updated>
+  <updated>2026-12-17T01:28:22Z</updated>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-17:key:401874412:2026-12-17T01:26Z</id>
+    <title>Line onto 3: Louisiana @ Jacksonville State</title>
+    <updated>2026-12-17T01:28:22Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874412"/>
+    <summary>The line moved from Jacksonville State +2.5 to Jacksonville State +3, onto 3, toward the model's pick (Louisiana). Wed Dec 23, 2:00 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-17:key:401874428:2026-12-17T01:26Z</id>
+    <title>Line off 3: Penn State @ Kentucky</title>
+    <updated>2026-12-17T01:28:22Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874428"/>
+    <summary>The line moved from Kentucky -3 to Kentucky -2.5, off 3, toward the model's pick (Penn State). Wed Dec 30, 3:00 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-17:key:401874433:2026-12-17T01:26Z</id>
+    <title>Line off 7: Memphis @ Louisiana Tech</title>
+    <updated>2026-12-17T01:28:22Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874433"/>
+    <summary>The line moved from Louisiana Tech +7 to Louisiana Tech +7.5, off 7, toward the model's pick (Memphis). Sat Jan 2, 3:30 PM ET.</summary>
+  </entry>
   <entry>
     <id>tag:fourth-and-value,2026-12-16:key:401874420:2026-12-16T18:58Z</id>
     <title>Line off 3: Marshall @ Central Michigan</title>
@@ -334,26 +355,5 @@
     <updated>2026-12-07T07:48:34Z</updated>
     <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874295"/>
     <summary>Indiana @ BYU, Fri Dec 18, 8:00 PM ET. Blend takes BYU +1.5, a 2.1-point edge, logged when the line first appeared. Worth a bet at BYU +2.5 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-07:pick:401874297</id>
-    <title>Check the news: Boise State +20.5</title>
-    <updated>2026-12-07T07:48:34Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874297"/>
-    <summary>Boise State @ Texas, Sat Dec 19, 3:30 PM ET. Blend takes Boise State +20.5, a 9.3-point edge, logged when the line first appeared. Worth a bet at this number at -110.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-07:pick:401874298</id>
-    <title>New pick: Miami -6.5</title>
-    <updated>2026-12-07T07:48:34Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874298"/>
-    <summary>Texas Tech @ Miami, Sat Dec 19, 7:30 PM ET. Blend takes Miami -6.5, a 3.9-point edge, logged when the line first appeared. Worth a bet at Miami -6 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-04:key:401874049:2026-12-04T06:51Z</id>
-    <title>Line off 7: North Dakota State @ New Mexico</title>
-    <updated>2026-12-04T06:53:07Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874049"/>
-    <summary>The line moved from New Mexico -7 to New Mexico -9.5, off 7, toward the model's pick (New Mexico). Fri Dec 4, 9:00 PM ET.</summary>
   </entry>
 </feed>
