@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-17T16:40:59Z",
+ "updated": "2026-12-17T22:13:46Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874395:2026-12-17T22:12Z",
+   "at": "2026-12-17T22:13:46Z",
+   "kind": "key",
+   "game_id": "401874395",
+   "title": "Line onto 7: Iowa State @ LSU",
+   "text": "The line moved from LSU -6.5 to LSU -7, onto 7, toward the model's pick (LSU). Sat Jan 2, 7:30 PM ET."
+  },
+  {
+   "key": "key:401874412:2026-12-17T22:12Z",
+   "at": "2026-12-17T22:13:46Z",
+   "kind": "key",
+   "game_id": "401874412",
+   "title": "Line off 3: Louisiana @ Jacksonville State",
+   "text": "The line moved from Jacksonville State +3 to Jacksonville State +2.5, off 3, away from the model's pick (Louisiana). Wed Dec 23, 2:00 PM ET."
+  },
+  {
+   "key": "key:401874423:2026-12-17T22:12Z",
+   "at": "2026-12-17T22:13:46Z",
+   "kind": "key",
+   "game_id": "401874423",
+   "title": "Line through 3: Army @ Virginia Tech",
+   "text": "The line moved from Virginia Tech -3.5 to Virginia Tech -2.5, through 3, toward the model's pick (Army). Mon Dec 28, 2:00 PM ET."
+  },
   {
    "key": "key:401874412:2026-12-17T01:26Z",
    "at": "2026-12-17T01:28:22Z",
@@ -219,30 +243,6 @@
    "game_id": "401874406",
    "title": "Check the news: Alabama -13.5",
    "text": "Cincinnati @ Alabama, Fri Dec 18, 2:30 PM ET. Blend takes Alabama -13.5, a 4.0-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Alabama -13 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874412",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874412",
-   "title": "Check the news: Louisiana +1.5",
-   "text": "Louisiana @ Jacksonville State, Wed Dec 23, 2:00 PM ET. Blend takes Louisiana +1.5, a 2.4-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Louisiana +2.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874413",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874413",
-   "title": "Check the news: UTSA +7.5",
-   "text": "UTSA @ Air Force, Wed Dec 23, 5:30 PM ET. Blend takes UTSA +7.5, a 5.8-point edge, logged when the line first appeared. QB change: Evan Medders led Air Force's passing in the last 2 games; Liam Szarka led it in 4 of 7 games. The ratings mostly reflect Liam Szarka's games. Worth a bet at UTSA +8 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401915245",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401915245",
-   "title": "Check the news: Oregon State -1.5",
-   "text": "Stanford @ Oregon State, Wed Dec 23, 7:30 PM ET. Blend takes Oregon State -1.5, a 9.6-point edge, logged when the line first appeared. QB change: Maalik Murphy led Oregon State's passing in the last 3 games; Braden Atkinson led it in 9 of 12 games. The ratings mostly reflect Braden Atkinson's games. Worth a bet at this number at -110."
   }
  ]
 }

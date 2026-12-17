@@ -123,13 +123,16 @@
   "key:401874049:2026-12-04T06:51Z",
   "key:401874298:2026-12-08T21:13Z",
   "key:401874298:2026-12-16T07:00Z",
+  "key:401874395:2026-12-17T22:12Z",
   "key:401874403:2026-12-11T23:40Z",
   "key:401874405:2026-12-14T07:01Z",
   "key:401874412:2026-12-17T01:26Z",
+  "key:401874412:2026-12-17T22:12Z",
   "key:401874418:2026-12-09T21:15Z",
   "key:401874418:2026-12-11T23:40Z",
   "key:401874420:2026-12-13T06:28Z",
   "key:401874420:2026-12-16T18:58Z",
+  "key:401874423:2026-12-17T22:12Z",
   "key:401874427:2026-12-08T18:41Z",
   "key:401874427:2026-12-09T04:51Z",
   "key:401874427:2026-12-11T05:57Z",
@@ -391,6 +394,30 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874395:2026-12-17T22:12Z",
+   "at": "2026-12-17T22:13:46Z",
+   "kind": "key",
+   "game_id": "401874395",
+   "title": "Line onto 7: Iowa State @ LSU",
+   "text": "The line moved from LSU -6.5 to LSU -7, onto 7, toward the model's pick (LSU). Sat Jan 2, 7:30 PM ET."
+  },
+  {
+   "key": "key:401874412:2026-12-17T22:12Z",
+   "at": "2026-12-17T22:13:46Z",
+   "kind": "key",
+   "game_id": "401874412",
+   "title": "Line off 3: Louisiana @ Jacksonville State",
+   "text": "The line moved from Jacksonville State +3 to Jacksonville State +2.5, off 3, away from the model's pick (Louisiana). Wed Dec 23, 2:00 PM ET."
+  },
+  {
+   "key": "key:401874423:2026-12-17T22:12Z",
+   "at": "2026-12-17T22:13:46Z",
+   "kind": "key",
+   "game_id": "401874423",
+   "title": "Line through 3: Army @ Virginia Tech",
+   "text": "The line moved from Virginia Tech -3.5 to Virginia Tech -2.5, through 3, toward the model's pick (Army). Mon Dec 28, 2:00 PM ET."
+  },
   {
    "key": "key:401874412:2026-12-17T01:26Z",
    "at": "2026-12-17T01:28:22Z",
@@ -1966,30 +1993,6 @@
    "game_id": "401866467",
    "title": "New pick: Massachusetts -2.5",
    "text": "Akron @ Massachusetts, Wed Nov 18, 7:00 PM ET. Blend takes Massachusetts -2.5, a 4.9-point edge, logged when the line first appeared. QB change: Logan Inagawa led Massachusetts's passing in the last game; William Watson III led it in 7 of 10 games. The ratings mostly reflect William Watson III's games. The pick already takes 2 points off Massachusetts as a placeholder. Worth a bet at Massachusetts -2 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401856869",
-   "at": "2026-11-15T09:34:52Z",
-   "kind": "pick",
-   "game_id": "401856869",
-   "title": "New pick: UCF -1.5",
-   "text": "Iowa State @ UCF, Fri Nov 20, 6:00 PM ET. Blend takes UCF -1.5, a 3.1-point edge, logged when the line first appeared. QB change: Alonza Barnett III led UCF's passing in the last 2 games; Keyone Jenkins led it in 6 of 10 games. The ratings mostly reflect Keyone Jenkins's games. Worth a bet at UCF -0.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401858303",
-   "at": "2026-11-15T09:34:52Z",
-   "kind": "pick",
-   "game_id": "401858303",
-   "title": "Check the news: Duke -8.5",
-   "text": "Clemson @ Duke, Fri Nov 20, 7:30 PM ET. Blend takes Duke -8.5, a 6.4-point edge, logged when the line first appeared. QB change: Christopher Vizzina led Clemson's passing in the last game; Tait Reynolds led it in 7 of 9 games. The ratings mostly reflect Tait Reynolds's games. The pick already takes 2 points off Clemson as a placeholder. Worth a bet at Duke -8 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401856866",
-   "at": "2026-11-15T09:34:52Z",
-   "kind": "pick",
-   "game_id": "401856866",
-   "title": "New pick: Kansas +7.5",
-   "text": "BYU @ Kansas, Sat Nov 21, time TBD. Blend takes Kansas +7.5, a 4.9-point edge, logged when the line first appeared. Worth a bet at Kansas +8 or better at -110; the site shows the best number on offer."
   }
  ]
 }

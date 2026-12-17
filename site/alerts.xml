@@ -5,7 +5,28 @@
   <id>https://davischamann-alt.github.io/fourth-and-value/alerts.xml</id>
   <link rel="self" href="https://davischamann-alt.github.io/fourth-and-value/alerts.xml"/>
   <link href="https://davischamann-alt.github.io/fourth-and-value/"/>
-  <updated>2026-12-17T01:28:22Z</updated>
+  <updated>2026-12-17T22:13:46Z</updated>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-17:key:401874395:2026-12-17T22:12Z</id>
+    <title>Line onto 7: Iowa State @ LSU</title>
+    <updated>2026-12-17T22:13:46Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874395"/>
+    <summary>The line moved from LSU -6.5 to LSU -7, onto 7, toward the model's pick (LSU). Sat Jan 2, 7:30 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-17:key:401874412:2026-12-17T22:12Z</id>
+    <title>Line off 3: Louisiana @ Jacksonville State</title>
+    <updated>2026-12-17T22:13:46Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874412"/>
+    <summary>The line moved from Jacksonville State +3 to Jacksonville State +2.5, off 3, away from the model's pick (Louisiana). Wed Dec 23, 2:00 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-17:key:401874423:2026-12-17T22:12Z</id>
+    <title>Line through 3: Army @ Virginia Tech</title>
+    <updated>2026-12-17T22:13:46Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874423"/>
+    <summary>The line moved from Virginia Tech -3.5 to Virginia Tech -2.5, through 3, toward the model's pick (Army). Mon Dec 28, 2:00 PM ET.</summary>
+  </entry>
   <entry>
     <id>tag:fourth-and-value,2026-12-17:key:401874412:2026-12-17T01:26Z</id>
     <title>Line onto 3: Louisiana @ Jacksonville State</title>
@@ -334,26 +355,5 @@
     <updated>2026-12-08T05:08:25Z</updated>
     <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874422"/>
     <summary>Minnesota @ UCF, Sat Dec 26, 7:30 PM ET. Market-anchored takes the over 41.5 (projects 43.6), a 2.1-point edge, logged when the total first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Over 40.5 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-08:total:401874427</id>
-    <title>Check the news: Over 49.5</title>
-    <updated>2026-12-08T05:08:25Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874427"/>
-    <summary>Louisville @ Auburn, Wed Dec 30, 11:30 AM ET. Market-anchored takes the over 49.5 (projects 51.1), a 1.6-point edge, logged when the total first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Over 48 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-08:total:401874433</id>
-    <title>Check the news: Over 59.5</title>
-    <updated>2026-12-08T05:08:25Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874433"/>
-    <summary>Memphis @ Louisiana Tech, Sat Jan 2, 3:30 PM ET. Market-anchored takes the over 59.5 (projects 61.3), a 1.8-point edge, logged when the total first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Over 58.5 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-07:pick:401874295</id>
-    <title>New pick: BYU +1.5</title>
-    <updated>2026-12-07T07:48:34Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874295"/>
-    <summary>Indiana @ BYU, Fri Dec 18, 8:00 PM ET. Blend takes BYU +1.5, a 2.1-point edge, logged when the line first appeared. Worth a bet at BYU +2.5 or better at -110; the site shows the best number on offer.</summary>
   </entry>
 </feed>
