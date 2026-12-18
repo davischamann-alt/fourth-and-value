@@ -1,9 +1,25 @@
 {
- "updated": "2026-12-18T01:33:09Z",
+ "updated": "2026-12-18T08:26:16Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874298:2026-12-18T08:25Z",
+   "at": "2026-12-18T08:26:16Z",
+   "kind": "key",
+   "game_id": "401874298",
+   "title": "Line onto 7: Texas Tech @ Miami",
+   "text": "The line moved from Miami -8.5 to Miami -7, onto 7, away from the model's pick (Miami). Sat Dec 19, 7:30 PM ET."
+  },
+  {
+   "key": "key:401874427:2026-12-18T08:25Z",
+   "at": "2026-12-18T08:26:16Z",
+   "kind": "key",
+   "game_id": "401874427",
+   "title": "Line off 7: Louisville @ Auburn",
+   "text": "The line moved from Auburn -7 to Auburn -7.5, off 7, away from the model's pick (Louisville). Wed Dec 30, 11:30 AM ET."
+  },
   {
    "key": "key:401874395:2026-12-17T22:12Z",
    "at": "2026-12-17T22:13:46Z",
@@ -227,22 +243,6 @@
    "game_id": "401874404",
    "title": "New pick: North Texas -11.5",
    "text": "Buffalo @ North Texas, Tue Dec 15, 9:00 PM ET. Blend takes North Texas -11.5, a 3.8-point edge, logged when the line first appeared. QB change: James Tyre led North Texas's passing in the last 2 games; Tayven Jackson led it in 10 of 13 games. The ratings mostly reflect Tayven Jackson's games. Worth a bet at North Texas -11 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874405",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874405",
-   "title": "Check the news: Florida Atlantic +3",
-   "text": "UConn @ Florida Atlantic, Fri Dec 18, 11:00 AM ET. Blend takes Florida Atlantic +3, a 7.7-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at this number at -110."
-  },
-  {
-   "key": "pick:401874406",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874406",
-   "title": "Check the news: Alabama -13.5",
-   "text": "Cincinnati @ Alabama, Fri Dec 18, 2:30 PM ET. Blend takes Alabama -13.5, a 4.0-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Alabama -13 or better at -110; the site shows the best number on offer."
   }
  ]
 }
