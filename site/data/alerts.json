@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-18T08:26:16Z",
+ "updated": "2026-12-18T16:21:32Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874412:2026-12-18T16:20Z",
+   "at": "2026-12-18T16:21:32Z",
+   "kind": "key",
+   "game_id": "401874412",
+   "title": "Line onto 3: Louisiana @ Jacksonville State",
+   "text": "The line moved from Jacksonville State +2.5 to Jacksonville State +3, onto 3, toward the model's pick (Louisiana). Wed Dec 23, 2:00 PM ET."
+  },
   {
    "key": "key:401874298:2026-12-18T08:25Z",
    "at": "2026-12-18T08:26:16Z",
@@ -235,14 +243,6 @@
    "game_id": "401874403",
    "title": "Check the news: Tulsa -7",
    "text": "Kennesaw State @ Tulsa, Tue Dec 15, 5:30 PM ET. Blend takes Tulsa -7, a 2.0-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Tulsa -6 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401874404",
-   "at": "2026-12-08T05:08:25Z",
-   "kind": "pick",
-   "game_id": "401874404",
-   "title": "New pick: North Texas -11.5",
-   "text": "Buffalo @ North Texas, Tue Dec 15, 9:00 PM ET. Blend takes North Texas -11.5, a 3.8-point edge, logged when the line first appeared. QB change: James Tyre led North Texas's passing in the last 2 games; Tayven Jackson led it in 10 of 13 games. The ratings mostly reflect Tayven Jackson's games. Worth a bet at North Texas -11 or better at -110; the site shows the best number on offer."
   }
  ]
 }

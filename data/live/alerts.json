@@ -129,6 +129,7 @@
   "key:401874405:2026-12-14T07:01Z",
   "key:401874412:2026-12-17T01:26Z",
   "key:401874412:2026-12-17T22:12Z",
+  "key:401874412:2026-12-18T16:20Z",
   "key:401874418:2026-12-09T21:15Z",
   "key:401874418:2026-12-11T23:40Z",
   "key:401874420:2026-12-13T06:28Z",
@@ -396,6 +397,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874412:2026-12-18T16:20Z",
+   "at": "2026-12-18T16:21:32Z",
+   "kind": "key",
+   "game_id": "401874412",
+   "title": "Line onto 3: Louisiana @ Jacksonville State",
+   "text": "The line moved from Jacksonville State +2.5 to Jacksonville State +3, onto 3, toward the model's pick (Louisiana). Wed Dec 23, 2:00 PM ET."
+  },
   {
    "key": "key:401874298:2026-12-18T08:25Z",
    "at": "2026-12-18T08:26:16Z",
@@ -1987,14 +1996,6 @@
    "game_id": "401866467",
    "title": "Line onto 3: Akron @ Massachusetts",
    "text": "The line moved from Massachusetts -2.5 to Massachusetts -3, onto 3, toward the model's pick (Massachusetts). Wed Nov 18, 7:00 PM ET."
-  },
-  {
-   "key": "pick:401866464",
-   "at": "2026-11-15T09:34:52Z",
-   "kind": "pick",
-   "game_id": "401866464",
-   "title": "Check the news: Ohio -9.5",
-   "text": "Ball State @ Ohio, Tue Nov 17, 7:00 PM ET. Blend takes Ohio -9.5, a 6.2-point edge, logged when the line first appeared. Worth a bet at Ohio -9 or better at -110; the site shows the best number on offer."
   }
  ]
 }
