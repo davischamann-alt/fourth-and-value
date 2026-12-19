@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-19T01:23Z",
+ "updated": "2026-12-19T08:00Z",
  "since": "2026-10-22T02:29Z",
- "games": 423,
+ "games": 424,
  "summary": [
   {
    "source": "Blend",
    "key": "blend",
    "tier": "all",
    "label": "Every game",
-   "picks": 423,
+   "picks": 424,
    "pending": 35,
    "at_logged": {
-    "wins": 176,
+    "wins": 177,
     "losses": 207,
     "pushes": 5,
-    "hit_rate": 0.4595
+    "hit_rate": 0.4609
    },
    "at_close": {
-    "wins": 174,
+    "wins": 175,
     "losses": 205,
     "pushes": 9,
-    "hit_rate": 0.4591
+    "hit_rate": 0.4605
    },
-   "avg_clv": 0.3595,
-   "clv_sd": 2.5637,
-   "clv_n": 388,
-   "moved_n": 308,
-   "clv_beat_rate": 0.5812
+   "avg_clv": 0.3663,
+   "clv_sd": 2.5639,
+   "clv_n": 389,
+   "moved_n": 309,
+   "clv_beat_rate": 0.5825
   },
   {
    "source": "Blend",
    "key": "blend",
    "tier": "lean",
    "label": "Edge 1.5+",
-   "picks": 255,
+   "picks": 256,
    "pending": 22,
    "at_logged": {
-    "wins": 104,
+    "wins": 105,
     "losses": 128,
     "pushes": 1,
-    "hit_rate": 0.4483
+    "hit_rate": 0.4506
    },
    "at_close": {
-    "wins": 103,
+    "wins": 104,
     "losses": 127,
     "pushes": 3,
-    "hit_rate": 0.4478
+    "hit_rate": 0.4502
    },
-   "avg_clv": 0.4893,
-   "clv_sd": 2.7262,
-   "clv_n": 233,
-   "moved_n": 187,
-   "clv_beat_rate": 0.5989
+   "avg_clv": 0.5,
+   "clv_sd": 2.7253,
+   "clv_n": 234,
+   "moved_n": 188,
+   "clv_beat_rate": 0.6011
   },
   {
    "source": "Blend",
    "key": "blend",
    "tier": "strong",
    "label": "Edge 3+",
-   "picks": 146,
-   "pending": 12,
+   "picks": 147,
+   "pending": 13,
    "at_logged": {
     "wins": 64,
     "losses": 69,
@@ -83,33 +83,33 @@
    "key": "fpi",
    "tier": "all",
    "label": "Every game",
-   "picks": 423,
+   "picks": 424,
    "pending": 35,
    "at_logged": {
-    "wins": 178,
+    "wins": 179,
     "losses": 205,
     "pushes": 5,
-    "hit_rate": 0.4648
+    "hit_rate": 0.4661
    },
    "at_close": {
-    "wins": 181,
+    "wins": 182,
     "losses": 198,
     "pushes": 9,
-    "hit_rate": 0.4776
+    "hit_rate": 0.4789
    },
-   "avg_clv": 0.393,
-   "clv_sd": 2.5588,
-   "clv_n": 388,
-   "moved_n": 308,
-   "clv_beat_rate": 0.5974
+   "avg_clv": 0.3997,
+   "clv_sd": 2.5589,
+   "clv_n": 389,
+   "moved_n": 309,
+   "clv_beat_rate": 0.5987
   },
   {
    "source": "ESPN FPI",
    "key": "fpi",
    "tier": "lean",
    "label": "Edge 1.5+",
-   "picks": 260,
-   "pending": 22,
+   "picks": 261,
+   "pending": 23,
    "at_logged": {
     "wins": 112,
     "losses": 122,
@@ -133,8 +133,8 @@
    "key": "fpi",
    "tier": "strong",
    "label": "Edge 3+",
-   "picks": 140,
-   "pending": 12,
+   "picks": 141,
+   "pending": 13,
    "at_logged": {
     "wins": 54,
     "losses": 72,
@@ -158,33 +158,33 @@
    "key": "efficiency",
    "tier": "all",
    "label": "Every game",
-   "picks": 302,
+   "picks": 303,
    "pending": 35,
    "at_logged": {
-    "wins": 133,
+    "wins": 134,
     "losses": 131,
     "pushes": 3,
-    "hit_rate": 0.5038
+    "hit_rate": 0.5057
    },
    "at_close": {
-    "wins": 134,
+    "wins": 135,
     "losses": 128,
     "pushes": 5,
-    "hit_rate": 0.5115
+    "hit_rate": 0.5133
    },
-   "avg_clv": 0.412,
-   "clv_sd": 2.8276,
-   "clv_n": 267,
-   "moved_n": 220,
-   "clv_beat_rate": 0.5773
+   "avg_clv": 0.4216,
+   "clv_sd": 2.8267,
+   "clv_n": 268,
+   "moved_n": 221,
+   "clv_beat_rate": 0.5792
   },
   {
    "source": "Efficiency",
    "key": "efficiency",
    "tier": "lean",
    "label": "Edge 1.5+",
-   "picks": 205,
-   "pending": 26,
+   "picks": 206,
+   "pending": 27,
    "at_logged": {
     "wins": 91,
     "losses": 86,
@@ -208,8 +208,8 @@
    "key": "efficiency",
    "tier": "strong",
    "label": "Edge 3+",
-   "picks": 152,
-   "pending": 21,
+   "picks": 153,
+   "pending": 22,
    "at_logged": {
     "wins": 65,
     "losses": 66,
@@ -233,100 +233,100 @@
    "key": "success",
    "tier": "all",
    "label": "Every game",
-   "picks": 186,
+   "picks": 187,
    "pending": 35,
    "at_logged": {
-    "wins": 75,
+    "wins": 76,
     "losses": 74,
     "pushes": 2,
-    "hit_rate": 0.5034
+    "hit_rate": 0.5067
    },
    "at_close": {
-    "wins": 71,
+    "wins": 72,
     "losses": 77,
     "pushes": 3,
-    "hit_rate": 0.4797
+    "hit_rate": 0.4832
    },
-   "avg_clv": 0.4636,
-   "clv_sd": 3.0974,
-   "clv_n": 151,
-   "moved_n": 125,
-   "clv_beat_rate": 0.56
+   "avg_clv": 0.4803,
+   "clv_sd": 3.0939,
+   "clv_n": 152,
+   "moved_n": 126,
+   "clv_beat_rate": 0.5635
   },
   {
    "source": "Success rate",
    "key": "success",
    "tier": "lean",
    "label": "Edge 1.5+",
-   "picks": 150,
+   "picks": 151,
    "pending": 27,
    "at_logged": {
-    "wins": 61,
+    "wins": 62,
     "losses": 60,
     "pushes": 2,
-    "hit_rate": 0.5041
+    "hit_rate": 0.5082
    },
    "at_close": {
-    "wins": 58,
+    "wins": 59,
     "losses": 63,
     "pushes": 2,
-    "hit_rate": 0.4793
+    "hit_rate": 0.4836
    },
-   "avg_clv": 0.4512,
-   "clv_sd": 3.2665,
-   "clv_n": 123,
-   "moved_n": 103,
-   "clv_beat_rate": 0.5631
+   "avg_clv": 0.4718,
+   "clv_sd": 3.2612,
+   "clv_n": 124,
+   "moved_n": 104,
+   "clv_beat_rate": 0.5673
   },
   {
    "source": "Success rate",
    "key": "success",
    "tier": "strong",
    "label": "Edge 3+",
-   "picks": 105,
+   "picks": 106,
    "pending": 20,
    "at_logged": {
-    "wins": 41,
+    "wins": 42,
     "losses": 43,
     "pushes": 1,
-    "hit_rate": 0.4881
+    "hit_rate": 0.4941
    },
    "at_close": {
-    "wins": 39,
+    "wins": 40,
     "losses": 44,
     "pushes": 2,
-    "hit_rate": 0.4699
+    "hit_rate": 0.4762
    },
-   "avg_clv": 0.8059,
-   "clv_sd": 3.5849,
-   "clv_n": 85,
-   "moved_n": 71,
-   "clv_beat_rate": 0.6056
+   "avg_clv": 0.8314,
+   "clv_sd": 3.5716,
+   "clv_n": 86,
+   "moved_n": 72,
+   "clv_beat_rate": 0.6111
   },
   {
    "source": "Market-anchored",
    "key": "anchored",
    "tier": "all",
    "label": "Every game",
-   "picks": 423,
+   "picks": 424,
    "pending": 35,
    "at_logged": {
-    "wins": 188,
+    "wins": 189,
     "losses": 195,
     "pushes": 5,
-    "hit_rate": 0.4909
+    "hit_rate": 0.4922
    },
    "at_close": {
-    "wins": 190,
+    "wins": 191,
     "losses": 189,
     "pushes": 9,
-    "hit_rate": 0.5013
+    "hit_rate": 0.5026
    },
-   "avg_clv": 0.2899,
-   "clv_sd": 2.5725,
-   "clv_n": 388,
-   "moved_n": 308,
-   "clv_beat_rate": 0.5649
+   "avg_clv": 0.2969,
+   "clv_sd": 2.5729,
+   "clv_n": 389,
+   "moved_n": 309,
+   "clv_beat_rate": 0.5663
   },
   {
    "source": "Market-anchored",
@@ -383,58 +383,58 @@
    "key": "points",
    "tier": "all",
    "label": "Every game",
-   "picks": 423,
+   "picks": 424,
    "pending": 35,
    "at_logged": {
-    "wins": 171,
+    "wins": 172,
     "losses": 212,
     "pushes": 5,
-    "hit_rate": 0.4465
+    "hit_rate": 0.4479
    },
    "at_close": {
-    "wins": 174,
+    "wins": 175,
     "losses": 205,
     "pushes": 9,
-    "hit_rate": 0.4591
+    "hit_rate": 0.4605
    },
-   "avg_clv": 0.1276,
-   "clv_sd": 2.5857,
-   "clv_n": 388,
-   "moved_n": 308,
-   "clv_beat_rate": 0.539
+   "avg_clv": 0.135,
+   "clv_sd": 2.5865,
+   "clv_n": 389,
+   "moved_n": 309,
+   "clv_beat_rate": 0.5405
   },
   {
    "source": "Adjusted points",
    "key": "points",
    "tier": "lean",
    "label": "Edge 1.5+",
-   "picks": 290,
+   "picks": 291,
    "pending": 25,
    "at_logged": {
-    "wins": 113,
+    "wins": 114,
     "losses": 148,
     "pushes": 4,
-    "hit_rate": 0.433
+    "hit_rate": 0.4351
    },
    "at_close": {
-    "wins": 114,
+    "wins": 115,
     "losses": 145,
     "pushes": 6,
-    "hit_rate": 0.4402
+    "hit_rate": 0.4423
    },
-   "avg_clv": 0.2151,
-   "clv_sd": 2.7235,
-   "clv_n": 265,
-   "moved_n": 204,
-   "clv_beat_rate": 0.5539
+   "avg_clv": 0.2256,
+   "clv_sd": 2.7237,
+   "clv_n": 266,
+   "moved_n": 205,
+   "clv_beat_rate": 0.5561
   },
   {
    "source": "Adjusted points",
    "key": "points",
    "tier": "strong",
    "label": "Edge 3+",
-   "picks": 166,
-   "pending": 16,
+   "picks": 167,
+   "pending": 17,
    "at_logged": {
     "wins": 61,
     "losses": 87,
@@ -491,6 +491,19 @@
    "edge": 2.39,
    "tier": "lean",
    "logged_at": "2026-12-08T05:07Z",
+   "result": null,
+   "clv": null
+  },
+  {
+   "id": "401874342",
+   "kickoff": "2027-01-01T21:00Z",
+   "game": "BYU @ Georgia",
+   "side": "away",
+   "team": "BYU",
+   "line": 17.5,
+   "edge": 4.98,
+   "tier": "strong",
+   "logged_at": "2026-12-19T08:00Z",
    "result": null,
    "clv": null
   },
@@ -738,8 +751,8 @@
    "edge": 2.1,
    "tier": "lean",
    "logged_at": "2026-12-07T07:48Z",
-   "result": null,
-   "clv": null
+   "result": "W",
+   "clv": 3.0
   },
   {
    "id": "401874406",
@@ -833,19 +846,6 @@
    "clv": 27.5
   },
   {
-   "id": "401869536",
-   "kickoff": "2026-12-05T17:00Z",
-   "game": "Toledo @ Buffalo",
-   "side": "away",
-   "team": "Toledo",
-   "line": -7.0,
-   "edge": 4.98,
-   "tier": "strong",
-   "logged_at": "2026-11-28T02:45Z",
-   "result": "L",
-   "clv": 0.5
-  },
-  {
    "id": "401858318",
    "kickoff": "2026-12-05T17:00Z",
    "game": "Wake Forest @ Miami",
@@ -857,6 +857,19 @@
    "logged_at": "2026-11-23T07:21Z",
    "result": "W",
    "clv": -0.5
+  },
+  {
+   "id": "401869536",
+   "kickoff": "2026-12-05T17:00Z",
+   "game": "Toledo @ Buffalo",
+   "side": "away",
+   "team": "Toledo",
+   "line": -7.0,
+   "edge": 4.98,
+   "tier": "strong",
+   "logged_at": "2026-11-28T02:45Z",
+   "result": "L",
+   "clv": 0.5
   },
   {
    "id": "401874049",
@@ -989,56 +1002,17 @@
    "clv": -1.5
   },
   {
-   "id": "401871062",
+   "id": "401856760",
    "kickoff": "2026-11-28T20:30Z",
-   "game": "Jacksonville State @ Delaware",
+   "game": "Georgia Tech @ Georgia",
    "side": "away",
-   "team": "Jacksonville State",
-   "line": 2.5,
-   "edge": 1.65,
-   "tier": "lean",
-   "logged_at": "2026-11-22T20:45Z",
-   "result": "W",
-   "clv": -0.5
-  },
-  {
-   "id": "401866475",
-   "kickoff": "2026-11-28T20:30Z",
-   "game": "Massachusetts @ Bowling Green",
-   "side": "away",
-   "team": "Massachusetts",
-   "line": 2.5,
-   "edge": 3.96,
+   "team": "Georgia Tech",
+   "line": 35.5,
+   "edge": 5.15,
    "tier": "strong",
    "logged_at": "2026-11-22T20:45Z",
-   "result": "W",
+   "result": "L",
    "clv": -1.0
-  },
-  {
-   "id": "401864550",
-   "kickoff": "2026-11-28T20:30Z",
-   "game": "UTEP @ Northern Illinois",
-   "side": "home",
-   "team": "Northern Illinois",
-   "line": -4.5,
-   "edge": 1.97,
-   "tier": "lean",
-   "logged_at": "2026-11-22T20:45Z",
-   "result": "W",
-   "clv": 1.0
-  },
-  {
-   "id": "401862839",
-   "kickoff": "2026-11-28T20:30Z",
-   "game": "Tulane @ South Florida",
-   "side": "home",
-   "team": "South Florida",
-   "line": -6.5,
-   "edge": 2.87,
-   "tier": "lean",
-   "logged_at": "2026-11-22T20:45Z",
-   "result": "W",
-   "clv": 0.5
   },
   {
    "id": "401858316",
@@ -1054,17 +1028,56 @@
    "clv": -1.5
   },
   {
-   "id": "401856760",
+   "id": "401862839",
    "kickoff": "2026-11-28T20:30Z",
-   "game": "Georgia Tech @ Georgia",
+   "game": "Tulane @ South Florida",
+   "side": "home",
+   "team": "South Florida",
+   "line": -6.5,
+   "edge": 2.87,
+   "tier": "lean",
+   "logged_at": "2026-11-22T20:45Z",
+   "result": "W",
+   "clv": 0.5
+  },
+  {
+   "id": "401864550",
+   "kickoff": "2026-11-28T20:30Z",
+   "game": "UTEP @ Northern Illinois",
+   "side": "home",
+   "team": "Northern Illinois",
+   "line": -4.5,
+   "edge": 1.97,
+   "tier": "lean",
+   "logged_at": "2026-11-22T20:45Z",
+   "result": "W",
+   "clv": 1.0
+  },
+  {
+   "id": "401866475",
+   "kickoff": "2026-11-28T20:30Z",
+   "game": "Massachusetts @ Bowling Green",
    "side": "away",
-   "team": "Georgia Tech",
-   "line": 35.5,
-   "edge": 5.15,
+   "team": "Massachusetts",
+   "line": 2.5,
+   "edge": 3.96,
    "tier": "strong",
    "logged_at": "2026-11-22T20:45Z",
-   "result": "L",
+   "result": "W",
    "clv": -1.0
+  },
+  {
+   "id": "401871062",
+   "kickoff": "2026-11-28T20:30Z",
+   "game": "Jacksonville State @ Delaware",
+   "side": "away",
+   "team": "Jacksonville State",
+   "line": 2.5,
+   "edge": 1.65,
+   "tier": "lean",
+   "logged_at": "2026-11-22T20:45Z",
+   "result": "W",
+   "clv": -0.5
   },
   {
    "id": "401858317",
@@ -1093,19 +1106,6 @@
    "clv": 0.0
   },
   {
-   "id": "401856878",
-   "kickoff": "2026-11-28T19:00Z",
-   "game": "Kansas State @ Iowa State",
-   "side": "away",
-   "team": "Kansas State",
-   "line": 4.5,
-   "edge": 3.86,
-   "tier": "strong",
-   "logged_at": "2026-11-22T20:45Z",
-   "result": "L",
-   "clv": -1.5
-  },
-  {
    "id": "401856875",
    "kickoff": "2026-11-28T19:00Z",
    "game": "UCF @ Colorado",
@@ -1117,6 +1117,19 @@
    "logged_at": "2026-11-22T20:45Z",
    "result": "L",
    "clv": -0.0
+  },
+  {
+   "id": "401856878",
+   "kickoff": "2026-11-28T19:00Z",
+   "game": "Kansas State @ Iowa State",
+   "side": "away",
+   "team": "Kansas State",
+   "line": 4.5,
+   "edge": 3.86,
+   "tier": "strong",
+   "logged_at": "2026-11-22T20:45Z",
+   "result": "L",
+   "clv": -1.5
   },
   {
    "id": "401869959",
@@ -1184,19 +1197,6 @@
    "clv": -1.0
   },
   {
-   "id": "401858540",
-   "kickoff": "2026-11-28T17:00Z",
-   "game": "Michigan @ Ohio State",
-   "side": "home",
-   "team": "Ohio State",
-   "line": -12.5,
-   "edge": 5.38,
-   "tier": "strong",
-   "logged_at": "2026-11-19T00:28Z",
-   "result": "W",
-   "clv": -2.0
-  },
-  {
    "id": "401858314",
    "kickoff": "2026-11-28T17:00Z",
    "game": "Notre Dame @ Syracuse",
@@ -1210,6 +1210,19 @@
    "clv": 5.0
   },
   {
+   "id": "401858540",
+   "kickoff": "2026-11-28T17:00Z",
+   "game": "Michigan @ Ohio State",
+   "side": "home",
+   "team": "Ohio State",
+   "line": -12.5,
+   "edge": 5.38,
+   "tier": "strong",
+   "logged_at": "2026-11-19T00:28Z",
+   "result": "W",
+   "clv": -2.0
+  },
+  {
    "id": "401858311",
    "kickoff": "2026-11-28T17:00Z",
    "game": "Boston College @ Miami",
@@ -1221,47 +1234,34 @@
    "logged_at": "2026-11-22T20:45Z",
    "result": "W",
    "clv": -1.0
-  },
-  {
-   "id": "401866474",
-   "kickoff": "2026-11-28T17:00Z",
-   "game": "Central Michigan @ Ball State",
-   "side": "home",
-   "team": "Ball State",
-   "line": 4.5,
-   "edge": 5.17,
-   "tier": "strong",
-   "logged_at": "2026-11-22T20:45Z",
-   "result": "L",
-   "clv": 1.0
   }
  ],
  "totals": {
   "since": "2026-10-29T23:15Z",
-  "games": 367,
+  "games": 368,
   "summary": [
    {
     "source": "Market-anchored",
     "key": "anchored",
     "tier": "all",
     "label": "Every game",
-    "picks": 367,
+    "picks": 368,
     "pending": 35,
     "at_logged": {
      "wins": 172,
-     "losses": 160,
+     "losses": 161,
      "pushes": 0,
-     "hit_rate": 0.5181
+     "hit_rate": 0.5165
     },
     "at_close": {
      "wins": 169,
-     "losses": 163,
+     "losses": 164,
      "pushes": 0,
-     "hit_rate": 0.509
+     "hit_rate": 0.5075
     },
-    "avg_clv": 0.0994,
-    "clv_sd": 2.3716,
-    "clv_n": 332,
+    "avg_clv": 0.0991,
+    "clv_sd": 2.368,
+    "clv_n": 333,
     "moved_n": 265,
     "clv_beat_rate": 0.5132
    },
@@ -1320,23 +1320,23 @@
     "key": "points",
     "tier": "all",
     "label": "Every game",
-    "picks": 367,
+    "picks": 368,
     "pending": 35,
     "at_logged": {
      "wins": 178,
-     "losses": 154,
+     "losses": 155,
      "pushes": 0,
-     "hit_rate": 0.5361
+     "hit_rate": 0.5345
     },
     "at_close": {
      "wins": 177,
-     "losses": 155,
+     "losses": 156,
      "pushes": 0,
-     "hit_rate": 0.5331
+     "hit_rate": 0.5315
     },
-    "avg_clv": 0.1235,
-    "clv_sd": 2.3705,
-    "clv_n": 332,
+    "avg_clv": 0.1231,
+    "clv_sd": 2.3669,
+    "clv_n": 333,
     "moved_n": 265,
     "clv_beat_rate": 0.517
    },
@@ -1345,23 +1345,23 @@
     "key": "points",
     "tier": "lean",
     "label": "Edge 1.5+",
-    "picks": 279,
+    "picks": 280,
     "pending": 27,
     "at_logged": {
      "wins": 136,
-     "losses": 116,
+     "losses": 117,
      "pushes": 0,
-     "hit_rate": 0.5397
+     "hit_rate": 0.5375
     },
     "at_close": {
      "wins": 136,
-     "losses": 116,
+     "losses": 117,
      "pushes": 0,
-     "hit_rate": 0.5397
+     "hit_rate": 0.5375
     },
-    "avg_clv": 0.2024,
-    "clv_sd": 2.4008,
-    "clv_n": 252,
+    "avg_clv": 0.2016,
+    "clv_sd": 2.396,
+    "clv_n": 253,
     "moved_n": 197,
     "clv_beat_rate": 0.533
    },
@@ -1497,19 +1497,6 @@
     "clv": -4.0
    },
    {
-    "id": "401860918",
-    "kickoff": "2026-11-22T00:30Z",
-    "game": "Colorado State @ Fresno State",
-    "side": "over",
-    "line": 61.5,
-    "proj": 63.8,
-    "edge": 2.3,
-    "tier": "lean",
-    "logged_at": "2026-11-15T17:14Z",
-    "result": "W",
-    "clv": 5.0
-   },
-   {
     "id": "401856753",
     "kickoff": "2026-11-22T00:30Z",
     "game": "Georgia @ South Carolina",
@@ -1521,6 +1508,19 @@
     "logged_at": "2026-11-12T00:48Z",
     "result": "L",
     "clv": 1.0
+   },
+   {
+    "id": "401860918",
+    "kickoff": "2026-11-22T00:30Z",
+    "game": "Colorado State @ Fresno State",
+    "side": "over",
+    "line": 61.5,
+    "proj": 63.8,
+    "edge": 2.3,
+    "tier": "lean",
+    "logged_at": "2026-11-15T17:14Z",
+    "result": "W",
+    "clv": 5.0
    },
    {
     "id": "401856867",
@@ -1666,19 +1666,6 @@
     "clv": -1.0
    },
    {
-    "id": "401862819",
-    "kickoff": "2026-11-07T20:30Z",
-    "game": "Charlotte @ UAB",
-    "side": "over",
-    "line": 49.5,
-    "proj": 51.18,
-    "edge": 1.68,
-    "tier": "lean",
-    "logged_at": "2026-11-01T20:34Z",
-    "result": "L",
-    "clv": -2.0
-   },
-   {
     "id": "401858516",
     "kickoff": "2026-11-07T20:30Z",
     "game": "Penn State @ Washington",
@@ -1690,6 +1677,19 @@
     "logged_at": "2026-11-01T20:34Z",
     "result": "W",
     "clv": 1.0
+   },
+   {
+    "id": "401862819",
+    "kickoff": "2026-11-07T20:30Z",
+    "game": "Charlotte @ UAB",
+    "side": "over",
+    "line": 49.5,
+    "proj": 51.18,
+    "edge": 1.68,
+    "tier": "lean",
+    "logged_at": "2026-11-01T20:34Z",
+    "result": "L",
+    "clv": -2.0
    },
    {
     "id": "401869945",
@@ -1913,19 +1913,6 @@
     "clv": -1.0
    },
    {
-    "id": "401856736",
-    "kickoff": "2026-10-31T20:15Z",
-    "game": "South Carolina @ Oklahoma",
-    "side": "over",
-    "line": 44.5,
-    "proj": 47.05,
-    "edge": 2.55,
-    "tier": "lean",
-    "logged_at": "2026-10-29T23:15Z",
-    "result": "W",
-    "clv": 0.0
-   },
-   {
     "id": "401858508",
     "kickoff": "2026-10-31T20:15Z",
     "game": "Nevada @ UCLA",
@@ -1939,6 +1926,19 @@
     "clv": -2.0
    },
    {
+    "id": "401856736",
+    "kickoff": "2026-10-31T20:15Z",
+    "game": "South Carolina @ Oklahoma",
+    "side": "over",
+    "line": 44.5,
+    "proj": 47.05,
+    "edge": 2.55,
+    "tier": "lean",
+    "logged_at": "2026-10-29T23:15Z",
+    "result": "W",
+    "clv": 0.0
+   },
+   {
     "id": "401864529",
     "kickoff": "2026-10-31T20:00Z",
     "game": "New Mexico @ San Jos\u00e9 State",
@@ -1949,19 +1949,6 @@
     "tier": "lean",
     "logged_at": "2026-10-29T23:15Z",
     "result": "L",
-    "clv": 0.0
-   },
-   {
-    "id": "401858505",
-    "kickoff": "2026-10-31T19:30Z",
-    "game": "Northwestern @ Oregon",
-    "side": "over",
-    "line": 47.5,
-    "proj": 49.53,
-    "edge": 2.03,
-    "tier": "lean",
-    "logged_at": "2026-10-29T23:15Z",
-    "result": "W",
     "clv": 0.0
    },
    {
@@ -1989,6 +1976,19 @@
     "logged_at": "2026-10-29T23:15Z",
     "result": "L",
     "clv": -1.0
+   },
+   {
+    "id": "401858505",
+    "kickoff": "2026-10-31T19:30Z",
+    "game": "Northwestern @ Oregon",
+    "side": "over",
+    "line": 47.5,
+    "proj": 49.53,
+    "edge": 2.03,
+    "tier": "lean",
+    "logged_at": "2026-10-29T23:15Z",
+    "result": "W",
+    "clv": 0.0
    },
    {
     "id": "401856845",
@@ -2069,14 +2069,14 @@
     "clv": 1.0
    },
    {
-    "id": "401866452",
+    "id": "401858502",
     "kickoff": "2026-10-31T16:00Z",
-    "game": "Bowling Green @ Western Michigan",
+    "game": "Wisconsin @ Iowa",
     "side": "over",
-    "line": 44.5,
-    "proj": 47.01,
-    "edge": 2.51,
-    "tier": "lean",
+    "line": 36.5,
+    "proj": 40.42,
+    "edge": 3.92,
+    "tier": "strong",
     "logged_at": "2026-10-29T23:15Z",
     "result": "L",
     "clv": 0.0
@@ -2095,14 +2095,14 @@
     "clv": -1.0
    },
    {
-    "id": "401858502",
+    "id": "401866452",
     "kickoff": "2026-10-31T16:00Z",
-    "game": "Wisconsin @ Iowa",
+    "game": "Bowling Green @ Western Michigan",
     "side": "over",
-    "line": 36.5,
-    "proj": 40.42,
-    "edge": 3.92,
-    "tier": "strong",
+    "line": 44.5,
+    "proj": 47.01,
+    "edge": 2.51,
+    "tier": "lean",
     "logged_at": "2026-10-29T23:15Z",
     "result": "L",
     "clv": 0.0

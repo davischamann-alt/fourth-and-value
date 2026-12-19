@@ -315,6 +315,7 @@
   "pick:401874295",
   "pick:401874297",
   "pick:401874298",
+  "pick:401874342",
   "pick:401874395",
   "pick:401874403",
   "pick:401874404",
@@ -398,6 +399,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "pick:401874342",
+   "at": "2026-12-19T08:01:28Z",
+   "kind": "pick",
+   "game_id": "401874342",
+   "title": "New pick: BYU +17.5",
+   "text": "BYU @ Georgia, Fri Jan 1, 4:00 PM ET. Blend takes BYU +17.5, a 5.0-point edge, logged when the line first appeared. Worth a bet at BYU +18 or better at -110; the site shows the best number on offer."
+  },
   {
    "key": "key:401874298:2026-12-18T22:07Z",
    "at": "2026-12-18T22:09:05Z",
@@ -1989,14 +1998,6 @@
    "game_id": "401856871",
    "title": "Line through 3: Texas Tech @ Baylor",
    "text": "The line moved from Baylor +1.5 to Baylor +3.5, through 3, away from the model's pick (Baylor). Sat Nov 21, 12:00 AM ET."
-  },
-  {
-   "key": "key:401858528:2026-11-15T17:14Z",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "key",
-   "game_id": "401858528",
-   "title": "Line off 7: UCLA @ Michigan",
-   "text": "The line moved from Michigan +7 to Michigan +7.5, off 7, away from the model's pick (Michigan). Sat Nov 21, 12:00 AM ET."
   }
  ]
 }
