@@ -315,6 +315,7 @@
   "pick:401874295",
   "pick:401874297",
   "pick:401874298",
+  "pick:401874320",
   "pick:401874342",
   "pick:401874395",
   "pick:401874403",
@@ -399,6 +400,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "pick:401874320",
+   "at": "2026-12-19T23:09:28Z",
+   "kind": "pick",
+   "game_id": "401874320",
+   "title": "New pick: Notre Dame -10.5",
+   "text": "Iowa @ Notre Dame, Fri Jan 1, 12:00 PM ET. Blend takes Notre Dame -10.5, a 2.6-point edge, logged when the line first appeared. Worth a bet at Notre Dame -9.5 or better at -110; the site shows the best number on offer."
+  },
   {
    "key": "pick:401874342",
    "at": "2026-12-19T08:01:28Z",
@@ -1990,14 +1999,6 @@
    "game_id": "401856866",
    "title": "Line through 7: BYU @ Kansas",
    "text": "The line moved from Kansas +7.5 to Kansas +6.5, through 7, toward the model's pick (Kansas). Sat Nov 21, 12:00 AM ET."
-  },
-  {
-   "key": "key:401856871:2026-11-15T17:14Z",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "key",
-   "game_id": "401856871",
-   "title": "Line through 3: Texas Tech @ Baylor",
-   "text": "The line moved from Baylor +1.5 to Baylor +3.5, through 3, away from the model's pick (Baylor). Sat Nov 21, 12:00 AM ET."
   }
  ]
 }

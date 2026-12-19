@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-19T18:38:18Z",
+ "updated": "2026-12-19T23:09:28Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "pick:401874320",
+   "at": "2026-12-19T23:09:28Z",
+   "kind": "pick",
+   "game_id": "401874320",
+   "title": "New pick: Notre Dame -10.5",
+   "text": "Iowa @ Notre Dame, Fri Jan 1, 12:00 PM ET. Blend takes Notre Dame -10.5, a 2.6-point edge, logged when the line first appeared. Worth a bet at Notre Dame -9.5 or better at -110; the site shows the best number on offer."
+  },
   {
    "key": "pick:401874342",
    "at": "2026-12-19T08:01:28Z",
@@ -235,14 +243,6 @@
    "game_id": "401874298",
    "title": "Line onto 7: Texas Tech @ Miami",
    "text": "The line moved from Miami -6.5 to Miami -7, onto 7, toward the model's pick (Miami). Sat Dec 19, 7:30 PM ET."
-  },
-  {
-   "key": "key:401874427:2026-12-08T18:41Z",
-   "at": "2026-12-08T18:42:18Z",
-   "kind": "key",
-   "game_id": "401874427",
-   "title": "Line off 7: Louisville @ Auburn",
-   "text": "The line moved from Auburn -7 to Auburn -7.5, off 7, away from the model's pick (Louisville). Wed Dec 30, 11:30 AM ET."
   }
  ]
 }
