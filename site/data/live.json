@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:13Z",
+ "updated": "2026-12-20T12:31Z",
  "since": "2026-10-22T02:29Z",
  "games": 427,
  "summary": [
@@ -846,19 +846,6 @@
    "clv": 4.5
   },
   {
-   "id": "401869532",
-   "kickoff": "2026-12-06T01:00Z",
-   "game": "North Texas @ UTSA",
-   "side": "away",
-   "team": "North Texas",
-   "line": 7.5,
-   "edge": 8.48,
-   "tier": "strong",
-   "logged_at": "2026-11-29T03:05Z",
-   "result": "W",
-   "clv": 3.0
-  },
-  {
    "id": "401869534",
    "kickoff": "2026-12-06T01:00Z",
    "game": "Indiana @ UCLA",
@@ -872,17 +859,17 @@
    "clv": 27.5
   },
   {
-   "id": "401858318",
-   "kickoff": "2026-12-05T17:00Z",
-   "game": "Wake Forest @ Miami",
+   "id": "401869532",
+   "kickoff": "2026-12-06T01:00Z",
+   "game": "North Texas @ UTSA",
    "side": "away",
-   "team": "Wake Forest",
-   "line": 2.5,
-   "edge": 4.91,
+   "team": "North Texas",
+   "line": 7.5,
+   "edge": 8.48,
    "tier": "strong",
-   "logged_at": "2026-11-23T07:21Z",
+   "logged_at": "2026-11-29T03:05Z",
    "result": "W",
-   "clv": -0.5
+   "clv": 3.0
   },
   {
    "id": "401869536",
@@ -896,6 +883,19 @@
    "logged_at": "2026-11-28T02:45Z",
    "result": "L",
    "clv": 0.5
+  },
+  {
+   "id": "401858318",
+   "kickoff": "2026-12-05T17:00Z",
+   "game": "Wake Forest @ Miami",
+   "side": "away",
+   "team": "Wake Forest",
+   "line": 2.5,
+   "edge": 4.91,
+   "tier": "strong",
+   "logged_at": "2026-11-23T07:21Z",
+   "result": "W",
+   "clv": -0.5
   },
   {
    "id": "401874049",
@@ -1028,56 +1028,17 @@
    "clv": -1.5
   },
   {
-   "id": "401856760",
+   "id": "401871062",
    "kickoff": "2026-11-28T20:30Z",
-   "game": "Georgia Tech @ Georgia",
+   "game": "Jacksonville State @ Delaware",
    "side": "away",
-   "team": "Georgia Tech",
-   "line": 35.5,
-   "edge": 5.15,
-   "tier": "strong",
-   "logged_at": "2026-11-22T20:45Z",
-   "result": "L",
-   "clv": -1.0
-  },
-  {
-   "id": "401858316",
-   "kickoff": "2026-11-28T20:30Z",
-   "game": "SMU @ Stanford",
-   "side": "away",
-   "team": "SMU",
-   "line": -8.5,
-   "edge": 1.99,
-   "tier": "lean",
-   "logged_at": "2026-11-22T20:45Z",
-   "result": "L",
-   "clv": -1.5
-  },
-  {
-   "id": "401862839",
-   "kickoff": "2026-11-28T20:30Z",
-   "game": "Tulane @ South Florida",
-   "side": "home",
-   "team": "South Florida",
-   "line": -6.5,
-   "edge": 2.87,
+   "team": "Jacksonville State",
+   "line": 2.5,
+   "edge": 1.65,
    "tier": "lean",
    "logged_at": "2026-11-22T20:45Z",
    "result": "W",
-   "clv": 0.5
-  },
-  {
-   "id": "401864550",
-   "kickoff": "2026-11-28T20:30Z",
-   "game": "UTEP @ Northern Illinois",
-   "side": "home",
-   "team": "Northern Illinois",
-   "line": -4.5,
-   "edge": 1.97,
-   "tier": "lean",
-   "logged_at": "2026-11-22T20:45Z",
-   "result": "W",
-   "clv": 1.0
+   "clv": -0.5
   },
   {
    "id": "401866475",
@@ -1093,30 +1054,56 @@
    "clv": -1.0
   },
   {
-   "id": "401871062",
+   "id": "401864550",
    "kickoff": "2026-11-28T20:30Z",
-   "game": "Jacksonville State @ Delaware",
-   "side": "away",
-   "team": "Jacksonville State",
-   "line": 2.5,
-   "edge": 1.65,
+   "game": "UTEP @ Northern Illinois",
+   "side": "home",
+   "team": "Northern Illinois",
+   "line": -4.5,
+   "edge": 1.97,
    "tier": "lean",
    "logged_at": "2026-11-22T20:45Z",
    "result": "W",
-   "clv": -0.5
+   "clv": 1.0
   },
   {
-   "id": "401858317",
-   "kickoff": "2026-11-28T20:00Z",
-   "game": "Virginia @ Virginia Tech",
-   "side": "away",
-   "team": "Virginia",
-   "line": 3.0,
-   "edge": 1.92,
+   "id": "401862839",
+   "kickoff": "2026-11-28T20:30Z",
+   "game": "Tulane @ South Florida",
+   "side": "home",
+   "team": "South Florida",
+   "line": -6.5,
+   "edge": 2.87,
    "tier": "lean",
-   "logged_at": "2026-11-22T12:39Z",
+   "logged_at": "2026-11-22T20:45Z",
    "result": "W",
    "clv": 0.5
+  },
+  {
+   "id": "401858316",
+   "kickoff": "2026-11-28T20:30Z",
+   "game": "SMU @ Stanford",
+   "side": "away",
+   "team": "SMU",
+   "line": -8.5,
+   "edge": 1.99,
+   "tier": "lean",
+   "logged_at": "2026-11-22T20:45Z",
+   "result": "L",
+   "clv": -1.5
+  },
+  {
+   "id": "401856760",
+   "kickoff": "2026-11-28T20:30Z",
+   "game": "Georgia Tech @ Georgia",
+   "side": "away",
+   "team": "Georgia Tech",
+   "line": 35.5,
+   "edge": 5.15,
+   "tier": "strong",
+   "logged_at": "2026-11-22T20:45Z",
+   "result": "L",
+   "clv": -1.0
   },
   {
    "id": "401869939",
@@ -1132,30 +1119,30 @@
    "clv": 0.0
   },
   {
-   "id": "401856875",
-   "kickoff": "2026-11-28T19:00Z",
-   "game": "UCF @ Colorado",
+   "id": "401858317",
+   "kickoff": "2026-11-28T20:00Z",
+   "game": "Virginia @ Virginia Tech",
    "side": "away",
-   "team": "UCF",
-   "line": 2.5,
-   "edge": 1.52,
+   "team": "Virginia",
+   "line": 3.0,
+   "edge": 1.92,
    "tier": "lean",
-   "logged_at": "2026-11-22T20:45Z",
-   "result": "L",
-   "clv": -0.0
+   "logged_at": "2026-11-22T12:39Z",
+   "result": "W",
+   "clv": 0.5
   },
   {
-   "id": "401856878",
+   "id": "401871063",
    "kickoff": "2026-11-28T19:00Z",
-   "game": "Kansas State @ Iowa State",
+   "game": "Liberty @ Missouri State",
    "side": "away",
-   "team": "Kansas State",
-   "line": 4.5,
-   "edge": 3.86,
+   "team": "Liberty",
+   "line": -15.5,
+   "edge": 4.62,
    "tier": "strong",
    "logged_at": "2026-11-22T20:45Z",
-   "result": "L",
-   "clv": -1.5
+   "result": "W",
+   "clv": 3.0
   },
   {
    "id": "401869959",
@@ -1171,17 +1158,30 @@
    "clv": 1.0
   },
   {
-   "id": "401871063",
+   "id": "401856878",
    "kickoff": "2026-11-28T19:00Z",
-   "game": "Liberty @ Missouri State",
+   "game": "Kansas State @ Iowa State",
    "side": "away",
-   "team": "Liberty",
-   "line": -15.5,
-   "edge": 4.62,
+   "team": "Kansas State",
+   "line": 4.5,
+   "edge": 3.86,
    "tier": "strong",
    "logged_at": "2026-11-22T20:45Z",
-   "result": "W",
-   "clv": 3.0
+   "result": "L",
+   "clv": -1.5
+  },
+  {
+   "id": "401856875",
+   "kickoff": "2026-11-28T19:00Z",
+   "game": "UCF @ Colorado",
+   "side": "away",
+   "team": "UCF",
+   "line": 2.5,
+   "edge": 1.52,
+   "tier": "lean",
+   "logged_at": "2026-11-22T20:45Z",
+   "result": "L",
+   "clv": -0.0
   },
   {
    "id": "401862837",
@@ -1223,17 +1223,17 @@
    "clv": -1.0
   },
   {
-   "id": "401858314",
+   "id": "401866474",
    "kickoff": "2026-11-28T17:00Z",
-   "game": "Notre Dame @ Syracuse",
-   "side": "away",
-   "team": "Notre Dame",
-   "line": -20.5,
-   "edge": 1.59,
-   "tier": "lean",
-   "logged_at": "2026-11-19T00:28Z",
-   "result": "W",
-   "clv": 5.0
+   "game": "Central Michigan @ Ball State",
+   "side": "home",
+   "team": "Ball State",
+   "line": 4.5,
+   "edge": 5.17,
+   "tier": "strong",
+   "logged_at": "2026-11-22T20:45Z",
+   "result": "L",
+   "clv": 1.0
   }
  ],
  "totals": {
@@ -1510,19 +1510,6 @@
     "clv": -4.0
    },
    {
-    "id": "401856753",
-    "kickoff": "2026-11-22T00:30Z",
-    "game": "Georgia @ South Carolina",
-    "side": "over",
-    "line": 50.5,
-    "proj": 52.3,
-    "edge": 1.8,
-    "tier": "lean",
-    "logged_at": "2026-11-12T00:48Z",
-    "result": "L",
-    "clv": 1.0
-   },
-   {
     "id": "401860918",
     "kickoff": "2026-11-22T00:30Z",
     "game": "Colorado State @ Fresno State",
@@ -1534,6 +1521,19 @@
     "logged_at": "2026-11-15T17:14Z",
     "result": "W",
     "clv": 5.0
+   },
+   {
+    "id": "401856753",
+    "kickoff": "2026-11-22T00:30Z",
+    "game": "Georgia @ South Carolina",
+    "side": "over",
+    "line": 50.5,
+    "proj": 52.3,
+    "edge": 1.8,
+    "tier": "lean",
+    "logged_at": "2026-11-12T00:48Z",
+    "result": "L",
+    "clv": 1.0
    },
    {
     "id": "401856867",
@@ -1679,19 +1679,6 @@
     "clv": -1.0
    },
    {
-    "id": "401858516",
-    "kickoff": "2026-11-07T20:30Z",
-    "game": "Penn State @ Washington",
-    "side": "over",
-    "line": 43.5,
-    "proj": 46.37,
-    "edge": 2.87,
-    "tier": "lean",
-    "logged_at": "2026-11-01T20:34Z",
-    "result": "W",
-    "clv": 1.0
-   },
-   {
     "id": "401862819",
     "kickoff": "2026-11-07T20:30Z",
     "game": "Charlotte @ UAB",
@@ -1703,6 +1690,19 @@
     "logged_at": "2026-11-01T20:34Z",
     "result": "L",
     "clv": -2.0
+   },
+   {
+    "id": "401858516",
+    "kickoff": "2026-11-07T20:30Z",
+    "game": "Penn State @ Washington",
+    "side": "over",
+    "line": 43.5,
+    "proj": 46.37,
+    "edge": 2.87,
+    "tier": "lean",
+    "logged_at": "2026-11-01T20:34Z",
+    "result": "W",
+    "clv": 1.0
    },
    {
     "id": "401869945",
@@ -1848,19 +1848,6 @@
     "clv": -2.0
    },
    {
-    "id": "401866455",
-    "kickoff": "2026-11-05T00:00Z",
-    "game": "Ball State @ Massachusetts",
-    "side": "over",
-    "line": 48.5,
-    "proj": 50.29,
-    "edge": 1.79,
-    "tier": "lean",
-    "logged_at": "2026-10-31T23:26Z",
-    "result": "W",
-    "clv": 0.0
-   },
-   {
     "id": "401866457",
     "kickoff": "2026-11-05T00:00Z",
     "game": "Toledo @ Sacramento State",
@@ -1872,6 +1859,19 @@
     "logged_at": "2026-11-01T06:17Z",
     "result": "L",
     "clv": 1.0
+   },
+   {
+    "id": "401866455",
+    "kickoff": "2026-11-05T00:00Z",
+    "game": "Ball State @ Massachusetts",
+    "side": "over",
+    "line": 48.5,
+    "proj": 50.29,
+    "edge": 1.79,
+    "tier": "lean",
+    "logged_at": "2026-10-31T23:26Z",
+    "result": "W",
+    "clv": 0.0
    },
    {
     "id": "401866454",
@@ -1926,19 +1926,6 @@
     "clv": -1.0
    },
    {
-    "id": "401858508",
-    "kickoff": "2026-10-31T20:15Z",
-    "game": "Nevada @ UCLA",
-    "side": "over",
-    "line": 44.5,
-    "proj": 47.07,
-    "edge": 2.57,
-    "tier": "lean",
-    "logged_at": "2026-10-29T23:15Z",
-    "result": "L",
-    "clv": -2.0
-   },
-   {
     "id": "401856736",
     "kickoff": "2026-10-31T20:15Z",
     "game": "South Carolina @ Oklahoma",
@@ -1950,6 +1937,19 @@
     "logged_at": "2026-10-29T23:15Z",
     "result": "W",
     "clv": 0.0
+   },
+   {
+    "id": "401858508",
+    "kickoff": "2026-10-31T20:15Z",
+    "game": "Nevada @ UCLA",
+    "side": "over",
+    "line": 44.5,
+    "proj": 47.07,
+    "edge": 2.57,
+    "tier": "lean",
+    "logged_at": "2026-10-29T23:15Z",
+    "result": "L",
+    "clv": -2.0
    },
    {
     "id": "401864529",
@@ -1965,19 +1965,6 @@
     "clv": 0.0
    },
    {
-    "id": "401858501",
-    "kickoff": "2026-10-31T19:30Z",
-    "game": "Minnesota @ Indiana",
-    "side": "over",
-    "line": 41.5,
-    "proj": 44.27,
-    "edge": 2.77,
-    "tier": "lean",
-    "logged_at": "2026-10-29T23:15Z",
-    "result": "L",
-    "clv": -1.0
-   },
-   {
     "id": "401856843",
     "kickoff": "2026-10-31T19:30Z",
     "game": "Arizona State @ BYU",
@@ -1985,6 +1972,19 @@
     "line": 48.5,
     "proj": 50.89,
     "edge": 2.39,
+    "tier": "lean",
+    "logged_at": "2026-10-29T23:15Z",
+    "result": "L",
+    "clv": -1.0
+   },
+   {
+    "id": "401858501",
+    "kickoff": "2026-10-31T19:30Z",
+    "game": "Minnesota @ Indiana",
+    "side": "over",
+    "line": 41.5,
+    "proj": 44.27,
+    "edge": 2.77,
     "tier": "lean",
     "logged_at": "2026-10-29T23:15Z",
     "result": "L",
@@ -2082,14 +2082,14 @@
     "clv": 1.0
    },
    {
-    "id": "401858502",
+    "id": "401866452",
     "kickoff": "2026-10-31T16:00Z",
-    "game": "Wisconsin @ Iowa",
+    "game": "Bowling Green @ Western Michigan",
     "side": "over",
-    "line": 36.5,
-    "proj": 40.42,
-    "edge": 3.92,
-    "tier": "strong",
+    "line": 44.5,
+    "proj": 47.01,
+    "edge": 2.51,
+    "tier": "lean",
     "logged_at": "2026-10-29T23:15Z",
     "result": "L",
     "clv": 0.0
@@ -2108,14 +2108,14 @@
     "clv": -1.0
    },
    {
-    "id": "401866452",
+    "id": "401858502",
     "kickoff": "2026-10-31T16:00Z",
-    "game": "Bowling Green @ Western Michigan",
+    "game": "Wisconsin @ Iowa",
     "side": "over",
-    "line": 44.5,
-    "proj": 47.01,
-    "edge": 2.51,
-    "tier": "lean",
+    "line": 36.5,
+    "proj": 40.42,
+    "edge": 3.92,
+    "tier": "strong",
     "logged_at": "2026-10-29T23:15Z",
     "result": "L",
     "clv": 0.0

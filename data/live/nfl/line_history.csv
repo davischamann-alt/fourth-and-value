@@ -397,3 +397,9 @@ seen_at,id,season,seasontype,week,kickoff,home,away,home_id,away_id,line,open_li
 2026-12-20T05:15Z,401873129,2026,2,15,2026-12-20T18:00Z,Carolina Panthers,Cincinnati Bengals,29,4,3.0,2.5,55.5,47.5
 2026-12-20T05:15Z,401873140,2026,2,16,2026-12-25T01:15Z,Philadelphia Eagles,Houston Texans,21,34,8.5,-2.5,39.5,41.5
 2026-12-20T05:15Z,401873142,2026,2,16,2026-12-25T21:30Z,Denver Broncos,Buffalo Bills,7,2,3.0,1.5,48.5,46.5
+2026-12-20T12:33Z,401873131,2026,2,15,2026-12-20T18:00Z,Tennessee Titans,Indianapolis Colts,10,11,1.5,1.5,46.5,47.5
+2026-12-20T12:33Z,401873128,2026,2,15,2026-12-20T18:00Z,Pittsburgh Steelers,Baltimore Ravens,23,33,-2.5,2.5,39.5,45.5
+2026-12-20T12:33Z,401873134,2026,2,15,2026-12-20T18:00Z,Tampa Bay Buccaneers,New Orleans Saints,27,18,-6.5,-3.5,42.5,45.5
+2026-12-20T12:33Z,401873127,2026,2,15,2026-12-20T18:00Z,Washington Commanders,Atlanta Falcons,28,1,-5.5,-3.5,43.5,46.5
+2026-12-20T12:33Z,401873132,2026,2,15,2026-12-20T18:00Z,Houston Texans,Jacksonville Jaguars,34,30,-3.5,-3.0,40.5,43.5
+2026-12-20T12:33Z,401873137,2026,2,15,2026-12-20T21:25Z,Las Vegas Raiders,Denver Broncos,13,7,6.5,4.5,45.5,41.5
