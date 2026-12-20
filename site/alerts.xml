@@ -5,7 +5,14 @@
   <id>https://davischamann-alt.github.io/fourth-and-value/alerts.xml</id>
   <link rel="self" href="https://davischamann-alt.github.io/fourth-and-value/alerts.xml"/>
   <link href="https://davischamann-alt.github.io/fourth-and-value/"/>
-  <updated>2026-12-20T20:33:16Z</updated>
+  <updated>2026-12-20T23:40:43Z</updated>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-20:key:401874428:2026-12-20T23:39Z</id>
+    <title>Line onto 3: Penn State @ Kentucky</title>
+    <updated>2026-12-20T23:40:43Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874428"/>
+    <summary>The line moved from Kentucky -2.5 to Kentucky -3, onto 3, away from the model's pick (Penn State). Wed Dec 30, 3:00 PM ET.</summary>
+  </entry>
   <entry>
     <id>tag:fourth-and-value,2026-12-20:key:401874321:2026-12-20T20:33Z</id>
     <title>Line onto 3: Texas @ Wake Forest</title>
@@ -348,12 +355,5 @@
     <updated>2026-12-08T05:08:25Z</updated>
     <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874423"/>
     <summary>Army @ Virginia Tech, Mon Dec 28, 2:00 PM ET. Blend takes Army +3.5, a 2.1-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Army +4.5 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-08:pick:401874424</id>
-    <title>Check the news: East Carolina +11.5</title>
-    <updated>2026-12-08T05:08:25Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874424"/>
-    <summary>East Carolina @ South Carolina, Tue Dec 29, 2:00 PM ET. Blend takes East Carolina +11.5, a 4.6-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at East Carolina +12 or better at -110; the site shows the best number on offer.</summary>
   </entry>
 </feed>

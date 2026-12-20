@@ -143,6 +143,7 @@
   "key:401874427:2026-12-15T12:46Z",
   "key:401874427:2026-12-18T08:25Z",
   "key:401874428:2026-12-17T01:26Z",
+  "key:401874428:2026-12-20T23:39Z",
   "key:401874429:2026-12-08T18:41Z",
   "key:401874429:2026-12-16T07:00Z",
   "key:401874431:2026-12-11T05:57Z",
@@ -403,6 +404,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874428:2026-12-20T23:39Z",
+   "at": "2026-12-20T23:40:43Z",
+   "kind": "key",
+   "game_id": "401874428",
+   "title": "Line onto 3: Penn State @ Kentucky",
+   "text": "The line moved from Kentucky -2.5 to Kentucky -3, onto 3, away from the model's pick (Penn State). Wed Dec 30, 3:00 PM ET."
+  },
   {
    "key": "key:401874321:2026-12-20T20:33Z",
    "at": "2026-12-20T20:33:16Z",
@@ -1994,14 +2003,6 @@
    "game_id": "401860925",
    "title": "Check the news: Boise State -17.5",
    "text": "San Diego State @ Boise State, Sat Nov 21, 9:30 PM ET. Blend takes Boise State -17.5, a 7.0-point edge, logged when the line first appeared. Worth a bet at this number at -110."
-  },
-  {
-   "key": "pick:401856870",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401856870",
-   "title": "New pick: Oklahoma State -4",
-   "text": "Oklahoma State @ Arizona State, Sat Nov 21, 10:15 PM ET. Blend takes Oklahoma State -4, a 2.3-point edge, logged when the line first appeared. QB change: Jake Fette led Arizona State's passing in the last 3 games; Cutter Boley led it in 5 of 10 games. The ratings mostly reflect Cutter Boley's games. Worth a bet at Oklahoma State -3 or better at -110; the site shows the best number on offer."
   }
  ]
 }
