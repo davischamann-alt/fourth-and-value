@@ -5,7 +5,21 @@
   <id>https://davischamann-alt.github.io/fourth-and-value/alerts.xml</id>
   <link rel="self" href="https://davischamann-alt.github.io/fourth-and-value/alerts.xml"/>
   <link href="https://davischamann-alt.github.io/fourth-and-value/"/>
-  <updated>2026-12-19T23:09:28Z</updated>
+  <updated>2026-12-20T05:15:25Z</updated>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-20:pick:401874321</id>
+    <title>Check the news: Wake Forest +3.5</title>
+    <updated>2026-12-20T05:15:25Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874321"/>
+    <summary>Texas @ Wake Forest, Fri Jan 1, 8:00 PM ET. Blend takes Wake Forest +3.5, a 9.3-point edge, logged when the line first appeared. Worth a bet at this number at -110.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-20:total:401874299</id>
+    <title>New pick: Over 59.5</title>
+    <updated>2026-12-20T05:15:25Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874299"/>
+    <summary>Miami @ Utah, Wed Dec 30, 7:30 PM ET. Market-anchored takes the over 59.5 (projects 61.1), a 1.6-point edge, logged when the total first appeared. Worth a bet at Over 58 or better at -110; the site shows the best number on offer.</summary>
+  </entry>
   <entry>
     <id>tag:fourth-and-value,2026-12-19:pick:401874320</id>
     <title>New pick: Notre Dame -10.5</title>
@@ -341,19 +355,5 @@
     <updated>2026-12-08T05:08:25Z</updated>
     <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874425"/>
     <summary>Oklahoma State @ Clemson, Tue Dec 29, 5:30 PM ET. Blend takes Oklahoma State -2.5, a 8.9-point edge, logged when the line first appeared. QB change: Trent Pearman led Clemson's passing in the last 2 games; Tait Reynolds led it in 7 of 11 games. The ratings mostly reflect Tait Reynolds's games. Worth a bet at this number at -110.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-08:pick:401874427</id>
-    <title>Check the news: Louisville +7</title>
-    <updated>2026-12-08T05:08:25Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874427"/>
-    <summary>Louisville @ Auburn, Wed Dec 30, 11:30 AM ET. Blend takes Louisville +7, a 12.2-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at this number at -110.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-08:pick:401874428</id>
-    <title>Check the news: Penn State +3</title>
-    <updated>2026-12-08T05:08:25Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874428"/>
-    <summary>Penn State @ Kentucky, Wed Dec 30, 3:00 PM ET. Blend takes Penn State +3, a 4.3-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Penn State +3.5 or better at -110; the site shows the best number on offer.</summary>
   </entry>
 </feed>

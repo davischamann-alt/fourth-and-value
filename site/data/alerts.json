@@ -1,9 +1,25 @@
 {
- "updated": "2026-12-19T23:09:28Z",
+ "updated": "2026-12-20T05:15:25Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "pick:401874321",
+   "at": "2026-12-20T05:15:25Z",
+   "kind": "pick",
+   "game_id": "401874321",
+   "title": "Check the news: Wake Forest +3.5",
+   "text": "Texas @ Wake Forest, Fri Jan 1, 8:00 PM ET. Blend takes Wake Forest +3.5, a 9.3-point edge, logged when the line first appeared. Worth a bet at this number at -110."
+  },
+  {
+   "key": "total:401874299",
+   "at": "2026-12-20T05:15:25Z",
+   "kind": "total",
+   "game_id": "401874299",
+   "title": "New pick: Over 59.5",
+   "text": "Miami @ Utah, Wed Dec 30, 7:30 PM ET. Market-anchored takes the over 59.5 (projects 61.1), a 1.6-point edge, logged when the total first appeared. Worth a bet at Over 58 or better at -110; the site shows the best number on offer."
+  },
   {
    "key": "pick:401874320",
    "at": "2026-12-19T23:09:28Z",
@@ -227,22 +243,6 @@
    "game_id": "401874418",
    "title": "Line onto 3: James Madison @ Pittsburgh",
    "text": "The line moved from Pittsburgh +2.5 to Pittsburgh +3, onto 3, toward the model's pick (James Madison). Sat Dec 26, 2:00 PM ET."
-  },
-  {
-   "key": "key:401874427:2026-12-09T04:51Z",
-   "at": "2026-12-09T04:52:15Z",
-   "kind": "key",
-   "game_id": "401874427",
-   "title": "Line onto 7: Louisville @ Auburn",
-   "text": "The line moved from Auburn -7.5 to Auburn -7, onto 7, toward the model's pick (Louisville). Wed Dec 30, 11:30 AM ET."
-  },
-  {
-   "key": "key:401874298:2026-12-08T21:13Z",
-   "at": "2026-12-08T21:14:37Z",
-   "kind": "key",
-   "game_id": "401874298",
-   "title": "Line onto 7: Texas Tech @ Miami",
-   "text": "The line moved from Miami -6.5 to Miami -7, onto 7, toward the model's pick (Miami). Sat Dec 19, 7:30 PM ET."
   }
  ]
 }

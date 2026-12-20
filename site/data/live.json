@@ -1,132 +1,132 @@
 {
- "updated": "2026-12-19T23:08Z",
+ "updated": "2026-12-20T05:13Z",
  "since": "2026-10-22T02:29Z",
- "games": 425,
+ "games": 427,
  "summary": [
   {
    "source": "Blend",
    "key": "blend",
    "tier": "all",
    "label": "Every game",
-   "picks": 425,
+   "picks": 427,
    "pending": 35,
    "at_logged": {
     "wins": 178,
-    "losses": 207,
+    "losses": 209,
     "pushes": 5,
-    "hit_rate": 0.4623
+    "hit_rate": 0.4599
    },
    "at_close": {
     "wins": 176,
-    "losses": 205,
+    "losses": 207,
     "pushes": 9,
-    "hit_rate": 0.4619
+    "hit_rate": 0.4595
    },
-   "avg_clv": 0.3667,
-   "clv_sd": 2.5606,
-   "clv_n": 390,
-   "moved_n": 310,
-   "clv_beat_rate": 0.5839
+   "avg_clv": 0.375,
+   "clv_sd": 2.5567,
+   "clv_n": 392,
+   "moved_n": 312,
+   "clv_beat_rate": 0.5865
   },
   {
    "source": "Blend",
    "key": "blend",
    "tier": "lean",
    "label": "Edge 1.5+",
-   "picks": 257,
-   "pending": 23,
+   "picks": 258,
+   "pending": 22,
    "at_logged": {
     "wins": 105,
-    "losses": 128,
+    "losses": 130,
     "pushes": 1,
-    "hit_rate": 0.4506
+    "hit_rate": 0.4468
    },
    "at_close": {
     "wins": 104,
-    "losses": 127,
+    "losses": 129,
     "pushes": 3,
-    "hit_rate": 0.4502
+    "hit_rate": 0.4464
    },
-   "avg_clv": 0.5,
-   "clv_sd": 2.7253,
-   "clv_n": 234,
-   "moved_n": 188,
-   "clv_beat_rate": 0.6011
+   "avg_clv": 0.5127,
+   "clv_sd": 2.7171,
+   "clv_n": 236,
+   "moved_n": 190,
+   "clv_beat_rate": 0.6053
   },
   {
    "source": "Blend",
    "key": "blend",
    "tier": "strong",
    "label": "Edge 3+",
-   "picks": 147,
-   "pending": 13,
+   "picks": 148,
+   "pending": 12,
    "at_logged": {
     "wins": 64,
-    "losses": 69,
+    "losses": 71,
     "pushes": 1,
-    "hit_rate": 0.4812
+    "hit_rate": 0.4741
    },
    "at_close": {
     "wins": 60,
-    "losses": 71,
+    "losses": 73,
     "pushes": 3,
-    "hit_rate": 0.458
+    "hit_rate": 0.4511
    },
-   "avg_clv": 0.7575,
-   "clv_sd": 3.1976,
-   "clv_n": 134,
-   "moved_n": 104,
-   "clv_beat_rate": 0.6635
+   "avg_clv": 0.7757,
+   "clv_sd": 3.1774,
+   "clv_n": 136,
+   "moved_n": 106,
+   "clv_beat_rate": 0.6698
   },
   {
    "source": "ESPN FPI",
    "key": "fpi",
    "tier": "all",
    "label": "Every game",
-   "picks": 425,
+   "picks": 427,
    "pending": 35,
    "at_logged": {
     "wins": 179,
-    "losses": 206,
+    "losses": 208,
     "pushes": 5,
-    "hit_rate": 0.4649
+    "hit_rate": 0.4625
    },
    "at_close": {
     "wins": 182,
-    "losses": 199,
+    "losses": 201,
     "pushes": 9,
-    "hit_rate": 0.4777
+    "hit_rate": 0.4752
    },
-   "avg_clv": 0.3974,
-   "clv_sd": 2.556,
-   "clv_n": 390,
-   "moved_n": 310,
-   "clv_beat_rate": 0.5968
+   "avg_clv": 0.4056,
+   "clv_sd": 2.552,
+   "clv_n": 392,
+   "moved_n": 312,
+   "clv_beat_rate": 0.5994
   },
   {
    "source": "ESPN FPI",
    "key": "fpi",
    "tier": "lean",
    "label": "Edge 1.5+",
-   "picks": 261,
-   "pending": 23,
+   "picks": 262,
+   "pending": 22,
    "at_logged": {
     "wins": 112,
-    "losses": 122,
+    "losses": 124,
     "pushes": 4,
-    "hit_rate": 0.4786
+    "hit_rate": 0.4746
    },
    "at_close": {
     "wins": 113,
-    "losses": 122,
+    "losses": 124,
     "pushes": 3,
-    "hit_rate": 0.4809
+    "hit_rate": 0.4768
    },
-   "avg_clv": 0.6155,
-   "clv_sd": 2.8522,
-   "clv_n": 238,
-   "moved_n": 195,
-   "clv_beat_rate": 0.641
+   "avg_clv": 0.6271,
+   "clv_sd": 2.8431,
+   "clv_n": 240,
+   "moved_n": 197,
+   "clv_beat_rate": 0.6447
   },
   {
    "source": "ESPN FPI",
@@ -158,175 +158,175 @@
    "key": "efficiency",
    "tier": "all",
    "label": "Every game",
-   "picks": 304,
+   "picks": 306,
    "pending": 35,
    "at_logged": {
     "wins": 134,
-    "losses": 132,
+    "losses": 134,
     "pushes": 3,
-    "hit_rate": 0.5038
+    "hit_rate": 0.5
    },
    "at_close": {
     "wins": 135,
-    "losses": 129,
+    "losses": 131,
     "pushes": 5,
-    "hit_rate": 0.5114
+    "hit_rate": 0.5075
    },
-   "avg_clv": 0.4182,
-   "clv_sd": 2.822,
-   "clv_n": 269,
-   "moved_n": 222,
-   "clv_beat_rate": 0.5766
+   "avg_clv": 0.4299,
+   "clv_sd": 2.8148,
+   "clv_n": 271,
+   "moved_n": 224,
+   "clv_beat_rate": 0.5804
   },
   {
    "source": "Efficiency",
    "key": "efficiency",
    "tier": "lean",
    "label": "Edge 1.5+",
-   "picks": 207,
-   "pending": 28,
+   "picks": 208,
+   "pending": 27,
    "at_logged": {
     "wins": 91,
-    "losses": 86,
+    "losses": 88,
     "pushes": 2,
-    "hit_rate": 0.5141
+    "hit_rate": 0.5084
    },
    "at_close": {
     "wins": 90,
-    "losses": 86,
+    "losses": 88,
     "pushes": 3,
-    "hit_rate": 0.5114
+    "hit_rate": 0.5056
    },
-   "avg_clv": 0.6564,
-   "clv_sd": 3.0714,
-   "clv_n": 179,
-   "moved_n": 148,
-   "clv_beat_rate": 0.6149
+   "avg_clv": 0.6713,
+   "clv_sd": 3.0575,
+   "clv_n": 181,
+   "moved_n": 150,
+   "clv_beat_rate": 0.62
   },
   {
    "source": "Efficiency",
    "key": "efficiency",
    "tier": "strong",
    "label": "Edge 3+",
-   "picks": 154,
-   "pending": 23,
+   "picks": 155,
+   "pending": 22,
    "at_logged": {
     "wins": 65,
-    "losses": 66,
+    "losses": 68,
     "pushes": 0,
-    "hit_rate": 0.4962
+    "hit_rate": 0.4887
    },
    "at_close": {
     "wins": 65,
-    "losses": 66,
+    "losses": 68,
     "pushes": 0,
-    "hit_rate": 0.4962
+    "hit_rate": 0.4887
    },
-   "avg_clv": 0.645,
-   "clv_sd": 3.2743,
-   "clv_n": 131,
-   "moved_n": 108,
-   "clv_beat_rate": 0.6204
+   "avg_clv": 0.6654,
+   "clv_sd": 3.2536,
+   "clv_n": 133,
+   "moved_n": 110,
+   "clv_beat_rate": 0.6273
   },
   {
    "source": "Success rate",
    "key": "success",
    "tier": "all",
    "label": "Every game",
-   "picks": 188,
+   "picks": 190,
    "pending": 35,
    "at_logged": {
     "wins": 77,
-    "losses": 74,
+    "losses": 76,
     "pushes": 2,
-    "hit_rate": 0.5099
+    "hit_rate": 0.5033
    },
    "at_close": {
     "wins": 73,
-    "losses": 77,
+    "losses": 79,
     "pushes": 3,
-    "hit_rate": 0.4867
+    "hit_rate": 0.4803
    },
-   "avg_clv": 0.4804,
-   "clv_sd": 3.0837,
-   "clv_n": 153,
-   "moved_n": 127,
-   "clv_beat_rate": 0.5669
+   "avg_clv": 0.5,
+   "clv_sd": 3.0685,
+   "clv_n": 155,
+   "moved_n": 129,
+   "clv_beat_rate": 0.5736
   },
   {
    "source": "Success rate",
    "key": "success",
    "tier": "lean",
    "label": "Edge 1.5+",
-   "picks": 151,
-   "pending": 26,
+   "picks": 152,
+   "pending": 25,
    "at_logged": {
     "wins": 63,
-    "losses": 60,
+    "losses": 62,
     "pushes": 2,
-    "hit_rate": 0.5122
+    "hit_rate": 0.504
    },
    "at_close": {
     "wins": 60,
-    "losses": 63,
+    "losses": 65,
     "pushes": 2,
-    "hit_rate": 0.4878
+    "hit_rate": 0.48
    },
-   "avg_clv": 0.472,
-   "clv_sd": 3.248,
-   "clv_n": 125,
-   "moved_n": 105,
-   "clv_beat_rate": 0.5714
+   "avg_clv": 0.4961,
+   "clv_sd": 3.2278,
+   "clv_n": 127,
+   "moved_n": 107,
+   "clv_beat_rate": 0.5794
   },
   {
    "source": "Success rate",
    "key": "success",
    "tier": "strong",
    "label": "Edge 3+",
-   "picks": 106,
-   "pending": 19,
+   "picks": 107,
+   "pending": 18,
    "at_logged": {
     "wins": 43,
-    "losses": 43,
+    "losses": 45,
     "pushes": 1,
-    "hit_rate": 0.5
+    "hit_rate": 0.4886
    },
    "at_close": {
     "wins": 41,
-    "losses": 44,
+    "losses": 46,
     "pushes": 2,
-    "hit_rate": 0.4824
+    "hit_rate": 0.4713
    },
-   "avg_clv": 0.8276,
-   "clv_sd": 3.551,
-   "clv_n": 87,
-   "moved_n": 73,
-   "clv_beat_rate": 0.6164
+   "avg_clv": 0.8539,
+   "clv_sd": 3.5147,
+   "clv_n": 89,
+   "moved_n": 75,
+   "clv_beat_rate": 0.6267
   },
   {
    "source": "Market-anchored",
    "key": "anchored",
    "tier": "all",
    "label": "Every game",
-   "picks": 425,
+   "picks": 427,
    "pending": 35,
    "at_logged": {
-    "wins": 189,
-    "losses": 196,
+    "wins": 190,
+    "losses": 197,
     "pushes": 5,
-    "hit_rate": 0.4909
+    "hit_rate": 0.491
    },
    "at_close": {
-    "wins": 191,
-    "losses": 190,
+    "wins": 192,
+    "losses": 191,
     "pushes": 9,
     "hit_rate": 0.5013
    },
-   "avg_clv": 0.2949,
-   "clv_sd": 2.5699,
-   "clv_n": 390,
-   "moved_n": 310,
-   "clv_beat_rate": 0.5645
+   "avg_clv": 0.2934,
+   "clv_sd": 2.5674,
+   "clv_n": 392,
+   "moved_n": 312,
+   "clv_beat_rate": 0.5641
   },
   {
    "source": "Market-anchored",
@@ -383,75 +383,75 @@
    "key": "points",
    "tier": "all",
    "label": "Every game",
-   "picks": 425,
+   "picks": 427,
    "pending": 35,
    "at_logged": {
     "wins": 172,
-    "losses": 213,
+    "losses": 215,
     "pushes": 5,
-    "hit_rate": 0.4468
+    "hit_rate": 0.4444
    },
    "at_close": {
     "wins": 175,
-    "losses": 206,
+    "losses": 208,
     "pushes": 9,
-    "hit_rate": 0.4593
+    "hit_rate": 0.4569
    },
-   "avg_clv": 0.1333,
-   "clv_sd": 2.5833,
-   "clv_n": 390,
-   "moved_n": 310,
-   "clv_beat_rate": 0.5387
+   "avg_clv": 0.1429,
+   "clv_sd": 2.5802,
+   "clv_n": 392,
+   "moved_n": 312,
+   "clv_beat_rate": 0.5417
   },
   {
    "source": "Adjusted points",
    "key": "points",
    "tier": "lean",
    "label": "Edge 1.5+",
-   "picks": 291,
-   "pending": 25,
+   "picks": 292,
+   "pending": 24,
    "at_logged": {
     "wins": 114,
-    "losses": 148,
+    "losses": 150,
     "pushes": 4,
-    "hit_rate": 0.4351
+    "hit_rate": 0.4318
    },
    "at_close": {
     "wins": 115,
-    "losses": 145,
+    "losses": 147,
     "pushes": 6,
-    "hit_rate": 0.4423
+    "hit_rate": 0.4389
    },
-   "avg_clv": 0.2256,
-   "clv_sd": 2.7237,
-   "clv_n": 266,
-   "moved_n": 205,
-   "clv_beat_rate": 0.5561
+   "avg_clv": 0.2388,
+   "clv_sd": 2.7178,
+   "clv_n": 268,
+   "moved_n": 207,
+   "clv_beat_rate": 0.5604
   },
   {
    "source": "Adjusted points",
    "key": "points",
    "tier": "strong",
    "label": "Edge 3+",
-   "picks": 167,
-   "pending": 17,
+   "picks": 168,
+   "pending": 16,
    "at_logged": {
     "wins": 61,
-    "losses": 87,
+    "losses": 89,
     "pushes": 2,
-    "hit_rate": 0.4122
+    "hit_rate": 0.4067
    },
    "at_close": {
     "wins": 61,
-    "losses": 86,
+    "losses": 88,
     "pushes": 3,
-    "hit_rate": 0.415
+    "hit_rate": 0.4094
    },
-   "avg_clv": 0.4767,
-   "clv_sd": 3.11,
-   "clv_n": 150,
-   "moved_n": 112,
-   "clv_beat_rate": 0.5982
+   "avg_clv": 0.4967,
+   "clv_sd": 3.0943,
+   "clv_n": 152,
+   "moved_n": 114,
+   "clv_beat_rate": 0.6053
   }
  ],
  "recent": [
@@ -491,6 +491,19 @@
    "edge": 2.39,
    "tier": "lean",
    "logged_at": "2026-12-08T05:07Z",
+   "result": null,
+   "clv": null
+  },
+  {
+   "id": "401874321",
+   "kickoff": "2027-01-02T01:00Z",
+   "game": "Texas @ Wake Forest",
+   "side": "home",
+   "team": "Wake Forest",
+   "line": 3.5,
+   "edge": 9.27,
+   "tier": "strong",
+   "logged_at": "2026-12-20T05:13Z",
    "result": null,
    "clv": null
   },
@@ -738,8 +751,8 @@
    "edge": 3.86,
    "tier": "strong",
    "logged_at": "2026-12-07T07:48Z",
-   "result": null,
-   "clv": null
+   "result": "L",
+   "clv": 2.0
   },
   {
    "id": "401874297",
@@ -751,8 +764,8 @@
    "edge": 9.26,
    "tier": "strong",
    "logged_at": "2026-12-07T07:48Z",
-   "result": null,
-   "clv": null
+   "result": "L",
+   "clv": 2.0
   },
   {
    "id": "401874295",
@@ -1221,57 +1234,44 @@
    "logged_at": "2026-11-19T00:28Z",
    "result": "W",
    "clv": 5.0
-  },
-  {
-   "id": "401858540",
-   "kickoff": "2026-11-28T17:00Z",
-   "game": "Michigan @ Ohio State",
-   "side": "home",
-   "team": "Ohio State",
-   "line": -12.5,
-   "edge": 5.38,
-   "tier": "strong",
-   "logged_at": "2026-11-19T00:28Z",
-   "result": "W",
-   "clv": -2.0
   }
  ],
  "totals": {
   "since": "2026-10-29T23:15Z",
-  "games": 369,
+  "games": 371,
   "summary": [
    {
     "source": "Market-anchored",
     "key": "anchored",
     "tier": "all",
     "label": "Every game",
-    "picks": 369,
+    "picks": 371,
     "pending": 35,
     "at_logged": {
-     "wins": 172,
+     "wins": 174,
      "losses": 162,
      "pushes": 0,
-     "hit_rate": 0.515
+     "hit_rate": 0.5179
     },
     "at_close": {
-     "wins": 169,
+     "wins": 171,
      "losses": 165,
      "pushes": 0,
-     "hit_rate": 0.506
+     "hit_rate": 0.5089
     },
-    "avg_clv": 0.1018,
-    "clv_sd": 2.365,
-    "clv_n": 334,
-    "moved_n": 266,
-    "clv_beat_rate": 0.515
+    "avg_clv": 0.0952,
+    "clv_sd": 2.3607,
+    "clv_n": 336,
+    "moved_n": 267,
+    "clv_beat_rate": 0.5131
    },
    {
     "source": "Market-anchored",
     "key": "anchored",
     "tier": "lean",
     "label": "Edge 1.5+",
-    "picks": 59,
-    "pending": 3,
+    "picks": 60,
+    "pending": 4,
     "at_logged": {
      "wins": 22,
      "losses": 34,
@@ -1320,75 +1320,75 @@
     "key": "points",
     "tier": "all",
     "label": "Every game",
-    "picks": 369,
+    "picks": 371,
     "pending": 35,
     "at_logged": {
-     "wins": 178,
+     "wins": 180,
      "losses": 156,
      "pushes": 0,
-     "hit_rate": 0.5329
+     "hit_rate": 0.5357
     },
     "at_close": {
-     "wins": 177,
+     "wins": 179,
      "losses": 157,
      "pushes": 0,
-     "hit_rate": 0.5299
+     "hit_rate": 0.5327
     },
-    "avg_clv": 0.1257,
-    "clv_sd": 2.3638,
-    "clv_n": 334,
-    "moved_n": 266,
-    "clv_beat_rate": 0.5188
+    "avg_clv": 0.119,
+    "clv_sd": 2.3596,
+    "clv_n": 336,
+    "moved_n": 267,
+    "clv_beat_rate": 0.5169
    },
    {
     "source": "Adjusted points",
     "key": "points",
     "tier": "lean",
     "label": "Edge 1.5+",
-    "picks": 280,
+    "picks": 281,
     "pending": 27,
     "at_logged": {
-     "wins": 136,
+     "wins": 137,
      "losses": 117,
      "pushes": 0,
-     "hit_rate": 0.5375
+     "hit_rate": 0.5394
     },
     "at_close": {
-     "wins": 136,
+     "wins": 137,
      "losses": 117,
      "pushes": 0,
-     "hit_rate": 0.5375
+     "hit_rate": 0.5394
     },
-    "avg_clv": 0.2016,
-    "clv_sd": 2.396,
-    "clv_n": 253,
-    "moved_n": 197,
-    "clv_beat_rate": 0.533
+    "avg_clv": 0.1929,
+    "clv_sd": 2.3953,
+    "clv_n": 254,
+    "moved_n": 198,
+    "clv_beat_rate": 0.5303
    },
    {
     "source": "Adjusted points",
     "key": "points",
     "tier": "strong",
     "label": "Edge 3+",
-    "picks": 179,
+    "picks": 180,
     "pending": 18,
     "at_logged": {
-     "wins": 84,
+     "wins": 85,
      "losses": 77,
      "pushes": 0,
-     "hit_rate": 0.5217
+     "hit_rate": 0.5247
     },
     "at_close": {
-     "wins": 84,
+     "wins": 85,
      "losses": 77,
      "pushes": 0,
-     "hit_rate": 0.5217
+     "hit_rate": 0.5247
     },
-    "avg_clv": 0.3727,
-    "clv_sd": 2.492,
-    "clv_n": 161,
-    "moved_n": 129,
-    "clv_beat_rate": 0.5659
+    "avg_clv": 0.358,
+    "clv_sd": 2.4913,
+    "clv_n": 162,
+    "moved_n": 130,
+    "clv_beat_rate": 0.5615
    }
   ],
   "recent": [
@@ -1402,6 +1402,19 @@
     "edge": 1.79,
     "tier": "lean",
     "logged_at": "2026-12-08T05:07Z",
+    "result": null,
+    "clv": null
+   },
+   {
+    "id": "401874299",
+    "kickoff": "2026-12-31T00:30Z",
+    "game": "Miami @ Utah",
+    "side": "over",
+    "line": 59.5,
+    "proj": 61.07,
+    "edge": 1.57,
+    "tier": "lean",
+    "logged_at": "2026-12-20T05:13Z",
     "result": null,
     "clv": null
    },

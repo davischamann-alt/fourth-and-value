@@ -316,6 +316,7 @@
   "pick:401874297",
   "pick:401874298",
   "pick:401874320",
+  "pick:401874321",
   "pick:401874342",
   "pick:401874395",
   "pick:401874403",
@@ -395,11 +396,28 @@
   "total:401870795",
   "total:401871096",
   "total:401871098",
+  "total:401874299",
   "total:401874422",
   "total:401874427",
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "pick:401874321",
+   "at": "2026-12-20T05:15:25Z",
+   "kind": "pick",
+   "game_id": "401874321",
+   "title": "Check the news: Wake Forest +3.5",
+   "text": "Texas @ Wake Forest, Fri Jan 1, 8:00 PM ET. Blend takes Wake Forest +3.5, a 9.3-point edge, logged when the line first appeared. Worth a bet at this number at -110."
+  },
+  {
+   "key": "total:401874299",
+   "at": "2026-12-20T05:15:25Z",
+   "kind": "total",
+   "game_id": "401874299",
+   "title": "New pick: Over 59.5",
+   "text": "Miami @ Utah, Wed Dec 30, 7:30 PM ET. Market-anchored takes the over 59.5 (projects 61.1), a 1.6-point edge, logged when the total first appeared. Worth a bet at Over 58 or better at -110; the site shows the best number on offer."
+  },
   {
    "key": "pick:401874320",
    "at": "2026-12-19T23:09:28Z",
@@ -1983,22 +2001,6 @@
    "game_id": "401856867",
    "title": "New pick: Under 60.5",
    "text": "Colorado @ Cincinnati, Sat Nov 21, 12:00 PM ET. Market-anchored takes the under 60.5 (projects 59.0), a 1.5-point edge, logged when the total first appeared. Worth a bet at Under 62 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "total:401860918",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "total",
-   "game_id": "401860918",
-   "title": "New pick: Over 61.5",
-   "text": "Colorado State @ Fresno State, Sat Nov 21, 7:30 PM ET. Market-anchored takes the over 61.5 (projects 63.8), a 2.3-point edge, logged when the total first appeared. Worth a bet at Over 60.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "key:401856866:2026-11-15T17:14Z",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "key",
-   "game_id": "401856866",
-   "title": "Line through 7: BYU @ Kansas",
-   "text": "The line moved from Kansas +7.5 to Kansas +6.5, through 7, toward the model's pick (Kansas). Sat Nov 21, 12:00 AM ET."
   }
  ]
 }

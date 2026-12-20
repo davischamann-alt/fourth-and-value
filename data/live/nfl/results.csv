@@ -45,3 +45,5 @@ seen_at,id,season,seasontype,week,kickoff,home,away,home_id,away_id,home_score,a
 2026-12-14T07:02Z,401873122,2026,2,14,2026-12-14T01:20Z,Green Bay Packers,Buffalo Bills,9,2,37,40
 2026-12-15T12:47Z,401873123,2026,2,14,2026-12-15T01:15Z,Jacksonville Jaguars,Pittsburgh Steelers,30,23,27,9
 2026-12-18T08:26Z,401873124,2026,2,15,2026-12-18T01:15Z,Los Angeles Chargers,San Francisco 49ers,24,25,21,31
+2026-12-20T05:15Z,401873125,2026,2,15,2026-12-19T22:00Z,Philadelphia Eagles,Seattle Seahawks,21,26,17,25
+2026-12-20T05:15Z,401873126,2026,2,15,2026-12-20T01:20Z,Buffalo Bills,Chicago Bears,2,3,34,28
