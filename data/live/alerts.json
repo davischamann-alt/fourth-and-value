@@ -132,6 +132,7 @@
   "key:401874412:2026-12-17T01:26Z",
   "key:401874412:2026-12-17T22:12Z",
   "key:401874412:2026-12-18T16:20Z",
+  "key:401874414:2026-12-21T23:05Z",
   "key:401874418:2026-12-09T21:15Z",
   "key:401874418:2026-12-11T23:40Z",
   "key:401874420:2026-12-13T06:28Z",
@@ -404,6 +405,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874414:2026-12-21T23:05Z",
+   "at": "2026-12-21T23:05:53Z",
+   "kind": "key",
+   "game_id": "401874414",
+   "title": "Line off 3: Liberty @ New Mexico",
+   "text": "The line moved from New Mexico +3 to New Mexico +3.5, off 3, away from the model's pick (New Mexico). Wed Dec 23, 9:00 PM ET."
+  },
   {
    "key": "key:401874428:2026-12-20T23:39Z",
    "at": "2026-12-20T23:40:43Z",
@@ -1995,14 +2004,6 @@
    "game_id": "401862836",
    "title": "New pick: UAB +6.5",
    "text": "UTSA @ UAB, Sat Nov 21, 8:00 PM ET. Blend takes UAB +6.5, a 4.9-point edge, logged when the line first appeared. Worth a bet at UAB +7 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401860925",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401860925",
-   "title": "Check the news: Boise State -17.5",
-   "text": "San Diego State @ Boise State, Sat Nov 21, 9:30 PM ET. Blend takes Boise State -17.5, a 7.0-point edge, logged when the line first appeared. Worth a bet at this number at -110."
   }
  ]
 }
