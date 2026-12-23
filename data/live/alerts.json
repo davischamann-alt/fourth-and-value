@@ -133,6 +133,8 @@
   "key:401874412:2026-12-17T22:12Z",
   "key:401874412:2026-12-18T16:20Z",
   "key:401874414:2026-12-21T23:05Z",
+  "key:401874414:2026-12-23T19:05Z",
+  "key:401874416:2026-12-23T19:05Z",
   "key:401874418:2026-12-09T21:15Z",
   "key:401874418:2026-12-11T23:40Z",
   "key:401874420:2026-12-13T06:28Z",
@@ -406,6 +408,22 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874414:2026-12-23T19:05Z",
+   "at": "2026-12-23T19:06:15Z",
+   "kind": "key",
+   "game_id": "401874414",
+   "title": "Line onto 3: Liberty @ New Mexico",
+   "text": "The line moved from New Mexico +3.5 to New Mexico +3, onto 3, toward the model's pick (New Mexico). Wed Dec 23, 9:00 PM ET."
+  },
+  {
+   "key": "key:401874416:2026-12-23T19:05Z",
+   "at": "2026-12-23T19:06:15Z",
+   "kind": "key",
+   "game_id": "401874416",
+   "title": "Line onto 3: San Diego State @ UNLV",
+   "text": "The line moved from UNLV -2.5 to UNLV -3, onto 3, toward the model's pick (UNLV). Thu Dec 24, 7:00 PM ET."
+  },
   {
    "key": "key:401874429:2026-12-23T02:31Z",
    "at": "2026-12-23T02:32:38Z",
@@ -1989,22 +2007,6 @@
    "game_id": "401856865",
    "title": "New pick: Kansas State +10.5",
    "text": "Arizona @ Kansas State, Sat Nov 21, 7:00 PM ET. Blend takes Kansas State +10.5, a 4.5-point edge, logged when the line first appeared. QB change: Dillon Duff led Kansas State's passing in the last 2 games; Avery Johnson led it in 6 of 10 games. The ratings mostly reflect Avery Johnson's games. Worth a bet at Kansas State +11 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401858308",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401858308",
-   "title": "Check the news: California +2.5",
-   "text": "Stanford @ California, Sat Nov 21, 7:30 PM ET. Blend takes California +2.5, a 6.9-point edge, logged when the line first appeared. Worth a bet at this number at -110."
-  },
-  {
-   "key": "pick:401860918",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401860918",
-   "title": "Check the news: Colorado State +19.5",
-   "text": "Colorado State @ Fresno State, Sat Nov 21, 7:30 PM ET. Blend takes Colorado State +19.5, a 6.0-point edge, logged when the line first appeared. Worth a bet at Colorado State +20 or better at -110; the site shows the best number on offer."
   }
  ]
 }

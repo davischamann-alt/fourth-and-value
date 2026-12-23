@@ -1,9 +1,25 @@
 {
- "updated": "2026-12-23T11:36:21Z",
+ "updated": "2026-12-23T19:06:15Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874414:2026-12-23T19:05Z",
+   "at": "2026-12-23T19:06:15Z",
+   "kind": "key",
+   "game_id": "401874414",
+   "title": "Line onto 3: Liberty @ New Mexico",
+   "text": "The line moved from New Mexico +3.5 to New Mexico +3, onto 3, toward the model's pick (New Mexico). Wed Dec 23, 9:00 PM ET."
+  },
+  {
+   "key": "key:401874416:2026-12-23T19:05Z",
+   "at": "2026-12-23T19:06:15Z",
+   "kind": "key",
+   "game_id": "401874416",
+   "title": "Line onto 3: San Diego State @ UNLV",
+   "text": "The line moved from UNLV -2.5 to UNLV -3, onto 3, toward the model's pick (UNLV). Thu Dec 24, 7:00 PM ET."
+  },
   {
    "key": "key:401874429:2026-12-23T02:31Z",
    "at": "2026-12-23T02:32:38Z",
@@ -227,22 +243,6 @@
    "game_id": "401874418",
    "title": "Line off 3: James Madison @ Pittsburgh",
    "text": "The line moved from Pittsburgh +3 to Pittsburgh +3.5, off 3, toward the model's pick (James Madison). Sat Dec 26, 2:00 PM ET."
-  },
-  {
-   "key": "key:401874431:2026-12-11T23:40Z",
-   "at": "2026-12-11T23:41:41Z",
-   "kind": "key",
-   "game_id": "401874431",
-   "title": "Line onto 3: Baylor @ Missouri",
-   "text": "The line moved from Missouri -3.5 to Missouri -3, onto 3, toward the model's pick (Baylor). Thu Dec 31, 7:30 PM ET."
-  },
-  {
-   "key": "key:401874433:2026-12-11T23:40Z",
-   "at": "2026-12-11T23:41:41Z",
-   "kind": "key",
-   "game_id": "401874433",
-   "title": "Line onto 3: Memphis @ Louisiana Tech",
-   "text": "The line moved from Louisiana Tech -1.5 to Louisiana Tech +3, onto 3, toward the model's pick (Memphis). Sat Jan 2, 3:30 PM ET."
   }
  ]
 }
