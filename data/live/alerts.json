@@ -138,6 +138,7 @@
   "key:401874416:2026-12-24T17:19Z",
   "key:401874418:2026-12-09T21:15Z",
   "key:401874418:2026-12-11T23:40Z",
+  "key:401874419:2026-12-24T23:02Z",
   "key:401874420:2026-12-13T06:28Z",
   "key:401874420:2026-12-16T18:58Z",
   "key:401874423:2026-12-17T22:12Z",
@@ -409,6 +410,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874419:2026-12-24T23:02Z",
+   "at": "2026-12-24T23:03:45Z",
+   "kind": "key",
+   "game_id": "401874419",
+   "title": "Line onto 7: Illinois @ North Carolina",
+   "text": "The line moved from North Carolina -6.5 to North Carolina -7, onto 7, toward the model's pick (North Carolina). Sat Dec 26, 3:30 PM ET."
+  },
   {
    "key": "key:401874416:2026-12-24T17:19Z",
    "at": "2026-12-24T17:20:22Z",
@@ -2000,14 +2009,6 @@
    "game_id": "401860920",
    "title": "New pick: Texas State -14",
    "text": "Washington State @ Texas State, Sat Nov 21, 6:00 PM ET. Blend takes Texas State -14, a 1.9-point edge, logged when the line first appeared. Worth a bet at Texas State -13 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401858534",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401858534",
-   "title": "New pick: USC -16.5",
-   "text": "Maryland @ USC, Sat Nov 21, 6:15 PM ET. Blend takes USC -16.5, a 3.0-point edge, logged when the line first appeared. QB change: Cardell Williams led Maryland's passing in the last game; Malik Washington led it in 9 of 10 games. The ratings mostly reflect Malik Washington's games. The pick already takes 2 points off Maryland as a placeholder. Worth a bet at USC -15.5 or better at -110; the site shows the best number on offer."
   }
  ]
 }
