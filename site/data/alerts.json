@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-24T08:58:35Z",
+ "updated": "2026-12-24T17:20:22Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874416:2026-12-24T17:19Z",
+   "at": "2026-12-24T17:20:22Z",
+   "kind": "key",
+   "game_id": "401874416",
+   "title": "Line off 3: San Diego State @ UNLV",
+   "text": "The line moved from UNLV -3 to UNLV -3.5, off 3, toward the model's pick (UNLV). Thu Dec 24, 7:00 PM ET."
+  },
   {
    "key": "key:401874414:2026-12-23T19:05Z",
    "at": "2026-12-23T19:06:15Z",
@@ -235,14 +243,6 @@
    "game_id": "401874403",
    "title": "Line off 7: Kennesaw State @ Tulsa",
    "text": "The line moved from Tulsa -7 to Tulsa -6.5, off 7, away from the model's pick (Tulsa). Tue Dec 15, 5:30 PM ET."
-  },
-  {
-   "key": "key:401874418:2026-12-11T23:40Z",
-   "at": "2026-12-11T23:41:41Z",
-   "kind": "key",
-   "game_id": "401874418",
-   "title": "Line off 3: James Madison @ Pittsburgh",
-   "text": "The line moved from Pittsburgh +3 to Pittsburgh +3.5, off 3, toward the model's pick (James Madison). Sat Dec 26, 2:00 PM ET."
   }
  ]
 }

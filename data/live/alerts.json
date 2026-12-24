@@ -135,6 +135,7 @@
   "key:401874414:2026-12-21T23:05Z",
   "key:401874414:2026-12-23T19:05Z",
   "key:401874416:2026-12-23T19:05Z",
+  "key:401874416:2026-12-24T17:19Z",
   "key:401874418:2026-12-09T21:15Z",
   "key:401874418:2026-12-11T23:40Z",
   "key:401874420:2026-12-13T06:28Z",
@@ -408,6 +409,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874416:2026-12-24T17:19Z",
+   "at": "2026-12-24T17:20:22Z",
+   "kind": "key",
+   "game_id": "401874416",
+   "title": "Line off 3: San Diego State @ UNLV",
+   "text": "The line moved from UNLV -3 to UNLV -3.5, off 3, toward the model's pick (UNLV). Thu Dec 24, 7:00 PM ET."
+  },
   {
    "key": "key:401874414:2026-12-23T19:05Z",
    "at": "2026-12-23T19:06:15Z",
@@ -1999,14 +2008,6 @@
    "game_id": "401858534",
    "title": "New pick: USC -16.5",
    "text": "Maryland @ USC, Sat Nov 21, 6:15 PM ET. Blend takes USC -16.5, a 3.0-point edge, logged when the line first appeared. QB change: Cardell Williams led Maryland's passing in the last game; Malik Washington led it in 9 of 10 games. The ratings mostly reflect Malik Washington's games. The pick already takes 2 points off Maryland as a placeholder. Worth a bet at USC -15.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401856865",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401856865",
-   "title": "New pick: Kansas State +10.5",
-   "text": "Arizona @ Kansas State, Sat Nov 21, 7:00 PM ET. Blend takes Kansas State +10.5, a 4.5-point edge, logged when the line first appeared. QB change: Dillon Duff led Kansas State's passing in the last 2 games; Avery Johnson led it in 6 of 10 games. The ratings mostly reflect Avery Johnson's games. Worth a bet at Kansas State +11 or better at -110; the site shows the best number on offer."
   }
  ]
 }

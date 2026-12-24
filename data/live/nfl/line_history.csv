@@ -505,3 +505,6 @@ seen_at,id,season,seasontype,week,kickoff,home,away,home_id,away_id,line,open_li
 2026-12-24T08:58Z,401873148,2026,2,16,2026-12-27T18:00Z,New Orleans Saints,Arizona Cardinals,18,22,-6.5,-5.5,44.5,44.5
 2026-12-24T08:58Z,401873151,2026,2,16,2026-12-27T18:00Z,New York Jets,New England Patriots,20,17,-3.0,6.5,41.5,41.5
 2026-12-24T08:58Z,401873155,2026,2,16,2026-12-29T01:15Z,Detroit Lions,New York Giants,8,19,-6.0,-5.5,50.5,48.5
+2026-12-24T17:20Z,401873140,2026,2,16,2026-12-25T01:15Z,Philadelphia Eagles,Houston Texans,21,34,6.5,-2.5,35.5,41.5
+2026-12-24T17:20Z,401873143,2026,2,16,2026-12-26T01:15Z,Seattle Seahawks,Los Angeles Rams,26,14,-3.5,-1.5,38.5,47.5
+2026-12-24T17:20Z,401873150,2026,2,16,2026-12-27T18:00Z,Miami Dolphins,Los Angeles Chargers,15,24,4.5,7.0,42.5,44.5
