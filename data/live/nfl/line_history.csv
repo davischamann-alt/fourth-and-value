@@ -511,3 +511,8 @@ seen_at,id,season,seasontype,week,kickoff,home,away,home_id,away_id,line,open_li
 2026-12-24T23:03Z,401873141,2026,2,16,2026-12-25T18:00Z,Chicago Bears,Green Bay Packers,3,9,-3.0,-1.5,48.5,47.5
 2026-12-25T06:20Z,401873141,2026,2,16,2026-12-25T18:00Z,Chicago Bears,Green Bay Packers,3,9,-3.0,-1.5,47.5,47.5
 2026-12-25T15:49Z,401873141,2026,2,16,2026-12-25T18:00Z,Chicago Bears,Green Bay Packers,3,9,-3.5,-1.5,47.5,47.5
+2026-12-25T21:22Z,401873142,2026,2,16,2026-12-25T21:30Z,Denver Broncos,Buffalo Bills,7,2,3.0,1.5,53.5,46.5
+2026-12-25T21:22Z,401873143,2026,2,16,2026-12-26T01:15Z,Seattle Seahawks,Los Angeles Rams,26,14,-4.5,-1.5,38.5,47.5
+2026-12-25T21:22Z,401873145,2026,2,16,2026-12-26T21:30Z,Indianapolis Colts,Cincinnati Bengals,11,4,8.5,1.5,53.5,52.5
+2026-12-25T21:22Z,401873146,2026,2,16,2026-12-27T18:00Z,Atlanta Falcons,Tampa Bay Buccaneers,1,27,3.0,1.5,41.5,45.5
+2026-12-25T21:22Z,401873154,2026,2,16,2026-12-28T01:20Z,Dallas Cowboys,Jacksonville Jaguars,6,30,3.5,-2.5,55.5,51.5
