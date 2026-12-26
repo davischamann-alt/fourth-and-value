@@ -5,7 +5,28 @@
   <id>https://davischamann-alt.github.io/fourth-and-value/alerts.xml</id>
   <link rel="self" href="https://davischamann-alt.github.io/fourth-and-value/alerts.xml"/>
   <link href="https://davischamann-alt.github.io/fourth-and-value/"/>
-  <updated>2026-12-24T23:03:45Z</updated>
+  <updated>2026-12-26T11:03:34Z</updated>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-26:key:401874417:2026-12-26T11:02Z</id>
+    <title>Line onto 3: Virginia @ Northwestern</title>
+    <updated>2026-12-26T11:03:34Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874417"/>
+    <summary>The line moved from Northwestern -2.5 to Northwestern -3, onto 3, toward the model's pick (Northwestern). Sat Dec 26, 12:00 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-26:key:401874418:2026-12-26T11:02Z</id>
+    <title>Line onto 7: James Madison @ Pittsburgh</title>
+    <updated>2026-12-26T11:03:34Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874418"/>
+    <summary>The line moved from Pittsburgh +6 to Pittsburgh +7, onto 7, toward the model's pick (James Madison). Sat Dec 26, 2:00 PM ET.</summary>
+  </entry>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-26:key:401874419:2026-12-26T11:02Z</id>
+    <title>Line off 7: Illinois @ North Carolina</title>
+    <updated>2026-12-26T11:03:34Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874419"/>
+    <summary>The line moved from North Carolina -7 to North Carolina -7.5, off 7, toward the model's pick (North Carolina). Sat Dec 26, 3:30 PM ET.</summary>
+  </entry>
   <entry>
     <id>tag:fourth-and-value,2026-12-24:key:401874419:2026-12-24T23:02Z</id>
     <title>Line onto 7: Illinois @ North Carolina</title>
@@ -334,26 +355,5 @@
     <updated>2026-12-08T05:08:25Z</updated>
     <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874412"/>
     <summary>Louisiana @ Jacksonville State, Wed Dec 23, 2:00 PM ET. Blend takes Louisiana +1.5, a 2.4-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Louisiana +2.5 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-08:pick:401874413</id>
-    <title>Check the news: UTSA +7.5</title>
-    <updated>2026-12-08T05:08:25Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874413"/>
-    <summary>UTSA @ Air Force, Wed Dec 23, 5:30 PM ET. Blend takes UTSA +7.5, a 5.8-point edge, logged when the line first appeared. QB change: Evan Medders led Air Force's passing in the last 2 games; Liam Szarka led it in 4 of 7 games. The ratings mostly reflect Liam Szarka's games. Worth a bet at UTSA +8 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-08:pick:401915245</id>
-    <title>Check the news: Oregon State -1.5</title>
-    <updated>2026-12-08T05:08:25Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401915245"/>
-    <summary>Stanford @ Oregon State, Wed Dec 23, 7:30 PM ET. Blend takes Oregon State -1.5, a 9.6-point edge, logged when the line first appeared. QB change: Maalik Murphy led Oregon State's passing in the last 3 games; Braden Atkinson led it in 9 of 12 games. The ratings mostly reflect Braden Atkinson's games. Worth a bet at this number at -110.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-08:pick:401874414</id>
-    <title>New pick: New Mexico +3</title>
-    <updated>2026-12-08T05:08:25Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874414"/>
-    <summary>Liberty @ New Mexico, Wed Dec 23, 9:00 PM ET. Blend takes New Mexico +3, a 2.8-point edge, logged when the line first appeared. QB change: Luke Moga led New Mexico's passing in the last 3 games; Toa Fa'avae led it in 8 of 13 games. The ratings mostly reflect Toa Fa'avae's games. Worth a bet at New Mexico +4 or better at -110; the site shows the best number on offer.</summary>
   </entry>
 </feed>

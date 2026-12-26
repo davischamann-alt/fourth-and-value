@@ -136,9 +136,12 @@
   "key:401874414:2026-12-23T19:05Z",
   "key:401874416:2026-12-23T19:05Z",
   "key:401874416:2026-12-24T17:19Z",
+  "key:401874417:2026-12-26T11:02Z",
   "key:401874418:2026-12-09T21:15Z",
   "key:401874418:2026-12-11T23:40Z",
+  "key:401874418:2026-12-26T11:02Z",
   "key:401874419:2026-12-24T23:02Z",
+  "key:401874419:2026-12-26T11:02Z",
   "key:401874420:2026-12-13T06:28Z",
   "key:401874420:2026-12-16T18:58Z",
   "key:401874423:2026-12-17T22:12Z",
@@ -410,6 +413,30 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874417:2026-12-26T11:02Z",
+   "at": "2026-12-26T11:03:34Z",
+   "kind": "key",
+   "game_id": "401874417",
+   "title": "Line onto 3: Virginia @ Northwestern",
+   "text": "The line moved from Northwestern -2.5 to Northwestern -3, onto 3, toward the model's pick (Northwestern). Sat Dec 26, 12:00 PM ET."
+  },
+  {
+   "key": "key:401874418:2026-12-26T11:02Z",
+   "at": "2026-12-26T11:03:34Z",
+   "kind": "key",
+   "game_id": "401874418",
+   "title": "Line onto 7: James Madison @ Pittsburgh",
+   "text": "The line moved from Pittsburgh +6 to Pittsburgh +7, onto 7, toward the model's pick (James Madison). Sat Dec 26, 2:00 PM ET."
+  },
+  {
+   "key": "key:401874419:2026-12-26T11:02Z",
+   "at": "2026-12-26T11:03:34Z",
+   "kind": "key",
+   "game_id": "401874419",
+   "title": "Line off 7: Illinois @ North Carolina",
+   "text": "The line moved from North Carolina -7 to North Carolina -7.5, off 7, toward the model's pick (North Carolina). Sat Dec 26, 3:30 PM ET."
+  },
   {
    "key": "key:401874419:2026-12-24T23:02Z",
    "at": "2026-12-24T23:03:45Z",
@@ -1985,30 +2012,6 @@
    "game_id": "401861968",
    "title": "New pick: Old Dominion +14.5",
    "text": "Old Dominion @ UConn, Sat Nov 21, 3:30 PM ET. Blend takes Old Dominion +14.5, a 1.8-point edge, logged when the line first appeared. QB change: Jaxon Potter led Old Dominion's passing in the last 3 games; Quinn Henicle led it in 5 of 10 games. The ratings mostly reflect Quinn Henicle's games. Worth a bet at Old Dominion +15.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401869958",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401869958",
-   "title": "New pick: Georgia State -1.5",
-   "text": "Georgia State @ Marshall, Sat Nov 21, 4:00 PM ET. Blend takes Georgia State -1.5, a 4.1-point edge, logged when the line first appeared. Worth a bet at Georgia State -1 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401871101",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401871101",
-   "title": "New pick: Southern Miss +5.5",
-   "text": "South Alabama @ Southern Miss, Sat Nov 21, 4:00 PM ET. Blend takes Southern Miss +5.5, a 4.2-point edge, logged when the line first appeared. QB change: John White led Southern Miss's passing in the last 2 games; Landry Lyddy led it in 4 of 9 games. The ratings mostly reflect Landry Lyddy's games. Worth a bet at Southern Miss +6 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401860920",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401860920",
-   "title": "New pick: Texas State -14",
-   "text": "Washington State @ Texas State, Sat Nov 21, 6:00 PM ET. Blend takes Texas State -14, a 1.9-point edge, logged when the line first appeared. Worth a bet at Texas State -13 or better at -110; the site shows the best number on offer."
   }
  ]
 }

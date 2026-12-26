@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-26T02:24:55Z",
+ "updated": "2026-12-26T11:03:34Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874417:2026-12-26T11:02Z",
+   "at": "2026-12-26T11:03:34Z",
+   "kind": "key",
+   "game_id": "401874417",
+   "title": "Line onto 3: Virginia @ Northwestern",
+   "text": "The line moved from Northwestern -2.5 to Northwestern -3, onto 3, toward the model's pick (Northwestern). Sat Dec 26, 12:00 PM ET."
+  },
+  {
+   "key": "key:401874418:2026-12-26T11:02Z",
+   "at": "2026-12-26T11:03:34Z",
+   "kind": "key",
+   "game_id": "401874418",
+   "title": "Line onto 7: James Madison @ Pittsburgh",
+   "text": "The line moved from Pittsburgh +6 to Pittsburgh +7, onto 7, toward the model's pick (James Madison). Sat Dec 26, 2:00 PM ET."
+  },
+  {
+   "key": "key:401874419:2026-12-26T11:02Z",
+   "at": "2026-12-26T11:03:34Z",
+   "kind": "key",
+   "game_id": "401874419",
+   "title": "Line off 7: Illinois @ North Carolina",
+   "text": "The line moved from North Carolina -7 to North Carolina -7.5, off 7, toward the model's pick (North Carolina). Sat Dec 26, 3:30 PM ET."
+  },
   {
    "key": "key:401874419:2026-12-24T23:02Z",
    "at": "2026-12-24T23:03:45Z",
@@ -219,30 +243,6 @@
    "game_id": "401874427",
    "title": "Line onto 7: Louisville @ Auburn",
    "text": "The line moved from Auburn -7.5 to Auburn -7, onto 7, toward the model's pick (Louisville). Wed Dec 30, 11:30 AM ET."
-  },
-  {
-   "key": "key:401874405:2026-12-14T07:01Z",
-   "at": "2026-12-14T07:02:05Z",
-   "kind": "key",
-   "game_id": "401874405",
-   "title": "Line off 3: UConn @ Florida Atlantic",
-   "text": "The line moved from Florida Atlantic +3 to Florida Atlantic +2.5, off 3, toward the model's pick (Florida Atlantic). Fri Dec 18, 11:00 AM ET."
-  },
-  {
-   "key": "key:401874420:2026-12-13T06:28Z",
-   "at": "2026-12-13T06:29:41Z",
-   "kind": "key",
-   "game_id": "401874420",
-   "title": "Line onto 3: Marshall @ Central Michigan",
-   "text": "The line moved from Central Michigan +2.5 to Central Michigan +3, onto 3, away from the model's pick (Central Michigan). Sat Dec 26, 5:30 PM ET."
-  },
-  {
-   "key": "key:401874433:2026-12-13T06:28Z",
-   "at": "2026-12-13T06:29:41Z",
-   "kind": "key",
-   "game_id": "401874433",
-   "title": "Line off 3: Memphis @ Louisiana Tech",
-   "text": "The line moved from Louisiana Tech +3 to Louisiana Tech +4, off 3, toward the model's pick (Memphis). Sat Jan 2, 3:30 PM ET."
   }
  ]
 }
