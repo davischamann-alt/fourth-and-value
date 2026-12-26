@@ -145,6 +145,7 @@
   "key:401874419:2026-12-26T11:02Z",
   "key:401874420:2026-12-13T06:28Z",
   "key:401874420:2026-12-16T18:58Z",
+  "key:401874420:2026-12-26T21:58Z",
   "key:401874423:2026-12-17T22:12Z",
   "key:401874427:2026-12-08T18:41Z",
   "key:401874427:2026-12-09T04:51Z",
@@ -153,6 +154,7 @@
   "key:401874427:2026-12-18T08:25Z",
   "key:401874428:2026-12-17T01:26Z",
   "key:401874428:2026-12-20T23:39Z",
+  "key:401874428:2026-12-26T21:58Z",
   "key:401874429:2026-12-08T18:41Z",
   "key:401874429:2026-12-16T07:00Z",
   "key:401874429:2026-12-23T02:31Z",
@@ -414,6 +416,22 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874420:2026-12-26T21:58Z",
+   "at": "2026-12-26T21:59:19Z",
+   "kind": "key",
+   "game_id": "401874420",
+   "title": "Line onto 7: Marshall @ Central Michigan",
+   "text": "The line moved from Central Michigan +4.5 to Central Michigan +7, onto 7, away from the model's pick (Central Michigan). Sat Dec 26, 5:30 PM ET."
+  },
+  {
+   "key": "key:401874428:2026-12-26T21:58Z",
+   "at": "2026-12-26T21:59:19Z",
+   "kind": "key",
+   "game_id": "401874428",
+   "title": "Line off 3: Penn State @ Kentucky",
+   "text": "The line moved from Kentucky -3 to Kentucky -3.5, off 3, away from the model's pick (Penn State). Wed Dec 30, 3:00 PM ET."
+  },
   {
    "key": "key:401874418:2026-12-26T17:43Z",
    "at": "2026-12-26T17:44:19Z",
@@ -1997,22 +2015,6 @@
    "game_id": "401862833",
    "title": "New pick: Florida Atlantic +1.5",
    "text": "South Florida @ Florida Atlantic, Sat Nov 21, 2:30 PM ET. Blend takes Florida Atlantic +1.5, a 3.9-point edge, logged when the line first appeared. QB change: Luke Kromenhoek led South Florida's passing in the last 3 games; Michael Van Buren Jr. led it in 7 of 10 games. The ratings mostly reflect Michael Van Buren Jr.'s games. Worth a bet at Florida Atlantic +2 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401869946",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401869946",
-   "title": "New pick: Louisiana -7.5",
-   "text": "Coastal Carolina @ Louisiana, Sat Nov 21, 3:00 PM ET. Blend takes Louisiana -7.5, a 4.9-point edge, logged when the line first appeared. Worth a bet at Louisiana -7 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401871078",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401871078",
-   "title": "New pick: Kennesaw State -3.5",
-   "text": "Florida International @ Kennesaw State, Sat Nov 21, 3:00 PM ET. Blend takes Kennesaw State -3.5, a 3.9-point edge, logged when the line first appeared. QB change: Landon Varnes led Kennesaw State's passing in the last 2 games; Rickie Collins led it in 8 of 10 games. The ratings mostly reflect Rickie Collins's games. Worth a bet at Kennesaw State -3 or better at -110; the site shows the best number on offer."
   }
  ]
 }
