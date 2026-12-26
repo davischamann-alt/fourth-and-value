@@ -140,6 +140,7 @@
   "key:401874418:2026-12-09T21:15Z",
   "key:401874418:2026-12-11T23:40Z",
   "key:401874418:2026-12-26T11:02Z",
+  "key:401874418:2026-12-26T17:43Z",
   "key:401874419:2026-12-24T23:02Z",
   "key:401874419:2026-12-26T11:02Z",
   "key:401874420:2026-12-13T06:28Z",
@@ -413,6 +414,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874418:2026-12-26T17:43Z",
+   "at": "2026-12-26T17:44:19Z",
+   "kind": "key",
+   "game_id": "401874418",
+   "title": "Line off 7: James Madison @ Pittsburgh",
+   "text": "The line moved from Pittsburgh +7 to Pittsburgh +10, off 7, toward the model's pick (James Madison). Sat Dec 26, 2:00 PM ET."
+  },
   {
    "key": "key:401874417:2026-12-26T11:02Z",
    "at": "2026-12-26T11:03:34Z",
@@ -2004,14 +2013,6 @@
    "game_id": "401871078",
    "title": "New pick: Kennesaw State -3.5",
    "text": "Florida International @ Kennesaw State, Sat Nov 21, 3:00 PM ET. Blend takes Kennesaw State -3.5, a 3.9-point edge, logged when the line first appeared. QB change: Landon Varnes led Kennesaw State's passing in the last 2 games; Rickie Collins led it in 8 of 10 games. The ratings mostly reflect Rickie Collins's games. Worth a bet at Kennesaw State -3 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401861968",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401861968",
-   "title": "New pick: Old Dominion +14.5",
-   "text": "Old Dominion @ UConn, Sat Nov 21, 3:30 PM ET. Blend takes Old Dominion +14.5, a 1.8-point edge, logged when the line first appeared. QB change: Jaxon Potter led Old Dominion's passing in the last 3 games; Quinn Henicle led it in 5 of 10 games. The ratings mostly reflect Quinn Henicle's games. Worth a bet at Old Dominion +15.5 or better at -110; the site shows the best number on offer."
   }
  ]
 }

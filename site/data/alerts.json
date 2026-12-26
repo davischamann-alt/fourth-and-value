@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-26T11:03:34Z",
+ "updated": "2026-12-26T17:44:19Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874418:2026-12-26T17:43Z",
+   "at": "2026-12-26T17:44:19Z",
+   "kind": "key",
+   "game_id": "401874418",
+   "title": "Line off 7: James Madison @ Pittsburgh",
+   "text": "The line moved from Pittsburgh +7 to Pittsburgh +10, off 7, toward the model's pick (James Madison). Sat Dec 26, 2:00 PM ET."
+  },
   {
    "key": "key:401874417:2026-12-26T11:02Z",
    "at": "2026-12-26T11:03:34Z",
@@ -235,14 +243,6 @@
    "game_id": "401874433",
    "title": "Line onto 7: Memphis @ Louisiana Tech",
    "text": "The line moved from Louisiana Tech +4 to Louisiana Tech +7, onto 7, toward the model's pick (Memphis). Sat Jan 2, 3:30 PM ET."
-  },
-  {
-   "key": "key:401874427:2026-12-15T12:46Z",
-   "at": "2026-12-15T12:47:48Z",
-   "kind": "key",
-   "game_id": "401874427",
-   "title": "Line onto 7: Louisville @ Auburn",
-   "text": "The line moved from Auburn -7.5 to Auburn -7, onto 7, toward the model's pick (Louisville). Wed Dec 30, 11:30 AM ET."
   }
  ]
 }
