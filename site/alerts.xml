@@ -5,7 +5,14 @@
   <id>https://davischamann-alt.github.io/fourth-and-value/alerts.xml</id>
   <link rel="self" href="https://davischamann-alt.github.io/fourth-and-value/alerts.xml"/>
   <link href="https://davischamann-alt.github.io/fourth-and-value/"/>
-  <updated>2026-12-26T21:59:19Z</updated>
+  <updated>2026-12-27T22:26:03Z</updated>
+  <entry>
+    <id>tag:fourth-and-value,2026-12-27:key:401874423:2026-12-27T22:24Z</id>
+    <title>Line onto 3: Army @ Virginia Tech</title>
+    <updated>2026-12-27T22:26:03Z</updated>
+    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874423"/>
+    <summary>The line moved from Virginia Tech +2.5 to Virginia Tech +3, onto 3, toward the model's pick (Army). Mon Dec 28, 2:00 PM ET.</summary>
+  </entry>
   <entry>
     <id>tag:fourth-and-value,2026-12-26:key:401874420:2026-12-26T21:58Z</id>
     <title>Line onto 7: Marshall @ Central Michigan</title>
@@ -348,12 +355,5 @@
     <updated>2026-12-08T05:08:25Z</updated>
     <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874403"/>
     <summary>Kennesaw State @ Tulsa, Tue Dec 15, 5:30 PM ET. Blend takes Tulsa -7, a 2.0-point edge, logged when the line first appeared. Bowl game: opt-outs and coaching changes aren't in the model, so check who's playing. Worth a bet at Tulsa -6 or better at -110; the site shows the best number on offer.</summary>
-  </entry>
-  <entry>
-    <id>tag:fourth-and-value,2026-12-08:pick:401874404</id>
-    <title>New pick: North Texas -11.5</title>
-    <updated>2026-12-08T05:08:25Z</updated>
-    <link href="https://davischamann-alt.github.io/fourth-and-value/#game/401874404"/>
-    <summary>Buffalo @ North Texas, Tue Dec 15, 9:00 PM ET. Blend takes North Texas -11.5, a 3.8-point edge, logged when the line first appeared. QB change: James Tyre led North Texas's passing in the last 2 games; Tayven Jackson led it in 10 of 13 games. The ratings mostly reflect Tayven Jackson's games. Worth a bet at North Texas -11 or better at -110; the site shows the best number on offer.</summary>
   </entry>
 </feed>

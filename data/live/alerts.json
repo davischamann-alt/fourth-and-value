@@ -147,6 +147,7 @@
   "key:401874420:2026-12-16T18:58Z",
   "key:401874420:2026-12-26T21:58Z",
   "key:401874423:2026-12-17T22:12Z",
+  "key:401874423:2026-12-27T22:24Z",
   "key:401874427:2026-12-08T18:41Z",
   "key:401874427:2026-12-09T04:51Z",
   "key:401874427:2026-12-11T05:57Z",
@@ -416,6 +417,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874423:2026-12-27T22:24Z",
+   "at": "2026-12-27T22:26:03Z",
+   "kind": "key",
+   "game_id": "401874423",
+   "title": "Line onto 3: Army @ Virginia Tech",
+   "text": "The line moved from Virginia Tech +2.5 to Virginia Tech +3, onto 3, toward the model's pick (Army). Mon Dec 28, 2:00 PM ET."
+  },
   {
    "key": "key:401874420:2026-12-26T21:58Z",
    "at": "2026-12-26T21:59:19Z",
@@ -2007,14 +2016,6 @@
    "game_id": "401871081",
    "title": "New pick: Sam Houston +5.5",
    "text": "Middle Tennessee @ Sam Houston, Sat Nov 21, 2:00 PM ET. Blend takes Sam Houston +5.5, a 3.9-point edge, logged when the line first appeared. Worth a bet at Sam Houston +6 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401862833",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401862833",
-   "title": "New pick: Florida Atlantic +1.5",
-   "text": "South Florida @ Florida Atlantic, Sat Nov 21, 2:30 PM ET. Blend takes Florida Atlantic +1.5, a 3.9-point edge, logged when the line first appeared. QB change: Luke Kromenhoek led South Florida's passing in the last 3 games; Michael Van Buren Jr. led it in 7 of 10 games. The ratings mostly reflect Michael Van Buren Jr.'s games. Worth a bet at Florida Atlantic +2 or better at -110; the site shows the best number on offer."
   }
  ]
 }
