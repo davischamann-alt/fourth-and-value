@@ -159,6 +159,7 @@
   "key:401874429:2026-12-08T18:41Z",
   "key:401874429:2026-12-16T07:00Z",
   "key:401874429:2026-12-23T02:31Z",
+  "key:401874429:2026-12-28T01:38Z",
   "key:401874431:2026-12-11T05:57Z",
   "key:401874431:2026-12-11T23:40Z",
   "key:401874433:2026-12-11T23:40Z",
@@ -417,6 +418,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874429:2026-12-28T01:38Z",
+   "at": "2026-12-28T01:38:43Z",
+   "kind": "key",
+   "game_id": "401874429",
+   "title": "Line off 3: Florida @ Nebraska",
+   "text": "The line moved from Nebraska +3 to Nebraska +2.5, off 3, toward the model's pick (Nebraska). Thu Dec 31, 12:00 PM ET."
+  },
   {
    "key": "key:401874423:2026-12-27T22:24Z",
    "at": "2026-12-27T22:26:03Z",
@@ -2008,14 +2017,6 @@
    "game_id": "401871079",
    "title": "New pick: Jacksonville State -10.5",
    "text": "Missouri State @ Jacksonville State, Sat Nov 21, 2:00 PM ET. Blend takes Jacksonville State -10.5, a 4.0-point edge, logged when the line first appeared. Worth a bet at Jacksonville State -10 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401871081",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401871081",
-   "title": "New pick: Sam Houston +5.5",
-   "text": "Middle Tennessee @ Sam Houston, Sat Nov 21, 2:00 PM ET. Blend takes Sam Houston +5.5, a 3.9-point edge, logged when the line first appeared. Worth a bet at Sam Houston +6 or better at -110; the site shows the best number on offer."
   }
  ]
 }
