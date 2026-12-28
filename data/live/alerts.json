@@ -148,6 +148,7 @@
   "key:401874420:2026-12-26T21:58Z",
   "key:401874423:2026-12-17T22:12Z",
   "key:401874423:2026-12-27T22:24Z",
+  "key:401874423:2026-12-28T05:58Z",
   "key:401874427:2026-12-08T18:41Z",
   "key:401874427:2026-12-09T04:51Z",
   "key:401874427:2026-12-11T05:57Z",
@@ -418,6 +419,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874423:2026-12-28T05:58Z",
+   "at": "2026-12-28T05:58:08Z",
+   "kind": "key",
+   "game_id": "401874423",
+   "title": "Line off 3: Army @ Virginia Tech",
+   "text": "The line moved from Virginia Tech +3 to Virginia Tech +3.5, off 3, toward the model's pick (Army). Mon Dec 28, 2:00 PM ET."
+  },
   {
    "key": "key:401874429:2026-12-28T01:38Z",
    "at": "2026-12-28T01:38:43Z",
@@ -2009,14 +2018,6 @@
    "game_id": "401862832",
    "title": "New pick: Tulsa -19.5",
    "text": "Charlotte @ Tulsa, Sat Nov 21, 2:00 PM ET. Blend takes Tulsa -19.5, a 4.2-point edge, logged when the line first appeared. Worth a bet at Tulsa -19 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401871079",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401871079",
-   "title": "New pick: Jacksonville State -10.5",
-   "text": "Missouri State @ Jacksonville State, Sat Nov 21, 2:00 PM ET. Blend takes Jacksonville State -10.5, a 4.0-point edge, logged when the line first appeared. Worth a bet at Jacksonville State -10 or better at -110; the site shows the best number on offer."
   }
  ]
 }
