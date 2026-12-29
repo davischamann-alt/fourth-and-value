@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-28T19:12:24Z",
+ "updated": "2026-12-29T03:03:17Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "key:401874425:2026-12-29T03:01Z",
+   "at": "2026-12-29T03:03:17Z",
+   "kind": "key",
+   "game_id": "401874425",
+   "title": "Line onto 3: Oklahoma State @ Clemson",
+   "text": "The line moved from Clemson -2.5 to Clemson -3, onto 3, away from the model's pick (Oklahoma State). Tue Dec 29, 5:30 PM ET."
+  },
   {
    "key": "key:401874423:2026-12-28T05:58Z",
    "at": "2026-12-28T05:58:08Z",
@@ -235,14 +243,6 @@
    "game_id": "401874412",
    "title": "Line onto 3: Louisiana @ Jacksonville State",
    "text": "The line moved from Jacksonville State +2.5 to Jacksonville State +3, onto 3, toward the model's pick (Louisiana). Wed Dec 23, 2:00 PM ET."
-  },
-  {
-   "key": "key:401874428:2026-12-17T01:26Z",
-   "at": "2026-12-17T01:28:22Z",
-   "kind": "key",
-   "game_id": "401874428",
-   "title": "Line off 3: Penn State @ Kentucky",
-   "text": "The line moved from Kentucky -3 to Kentucky -2.5, off 3, toward the model's pick (Penn State). Wed Dec 30, 3:00 PM ET."
   }
  ]
 }
