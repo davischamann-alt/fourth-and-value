@@ -128,6 +128,7 @@
   "key:401874321:2026-12-20T20:33Z",
   "key:401874321:2026-12-29T12:43Z",
   "key:401874395:2026-12-17T22:12Z",
+  "key:401874395:2026-12-29T21:17Z",
   "key:401874403:2026-12-11T23:40Z",
   "key:401874405:2026-12-14T07:01Z",
   "key:401874412:2026-12-17T01:26Z",
@@ -151,6 +152,7 @@
   "key:401874423:2026-12-27T22:24Z",
   "key:401874423:2026-12-28T05:58Z",
   "key:401874425:2026-12-29T03:01Z",
+  "key:401874425:2026-12-29T21:17Z",
   "key:401874427:2026-12-08T18:41Z",
   "key:401874427:2026-12-09T04:51Z",
   "key:401874427:2026-12-11T05:57Z",
@@ -421,6 +423,22 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874395:2026-12-29T21:17Z",
+   "at": "2026-12-29T21:18:03Z",
+   "kind": "key",
+   "game_id": "401874395",
+   "title": "Line off 7: Iowa State @ LSU",
+   "text": "The line moved from LSU -7 to LSU -6.5, off 7, away from the model's pick (LSU). Sat Jan 2, 7:30 PM ET."
+  },
+  {
+   "key": "key:401874425:2026-12-29T21:17Z",
+   "at": "2026-12-29T21:18:03Z",
+   "kind": "key",
+   "game_id": "401874425",
+   "title": "Line off 3: Oklahoma State @ Clemson",
+   "text": "The line moved from Clemson -3 to Clemson -5.5, off 3, away from the model's pick (Oklahoma State). Tue Dec 29, 5:30 PM ET."
+  },
   {
    "key": "key:401874321:2026-12-29T12:43Z",
    "at": "2026-12-29T12:43:45Z",
@@ -2004,22 +2022,6 @@
    "game_id": "401858533",
    "title": "New pick: Purdue +6",
    "text": "Wisconsin @ Purdue, Sat Nov 21, 12:00 PM ET. Blend takes Purdue +6, a 3.2-point edge, logged when the line first appeared. QB change: Ryan Hopkins led Wisconsin's passing in the last 2 games; Colton Joseph led it in 8 of 10 games. The ratings mostly reflect Colton Joseph's games. Worth a bet at Purdue +7 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401862831",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401862831",
-   "title": "New pick: East Carolina +6",
-   "text": "East Carolina @ Army, Sat Nov 21, 12:00 PM ET. Blend takes East Carolina +6, a 3.1-point edge, logged when the line first appeared. Worth a bet at East Carolina +7 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401856868",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401856868",
-   "title": "New pick: Houston -7",
-   "text": "Houston @ West Virginia, Sat Nov 21, 1:00 PM ET. Blend takes Houston -7, a 3.6-point edge, logged when the line first appeared. Worth a bet at Houston -6 or better at -110; the site shows the best number on offer."
   }
  ]
 }
