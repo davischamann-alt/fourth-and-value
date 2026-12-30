@@ -129,6 +129,7 @@
   "key:401874321:2026-12-29T12:43Z",
   "key:401874395:2026-12-17T22:12Z",
   "key:401874395:2026-12-29T21:17Z",
+  "key:401874395:2026-12-30T23:39Z",
   "key:401874403:2026-12-11T23:40Z",
   "key:401874405:2026-12-14T07:01Z",
   "key:401874412:2026-12-17T01:26Z",
@@ -168,6 +169,7 @@
   "key:401874429:2026-12-28T01:38Z",
   "key:401874431:2026-12-11T05:57Z",
   "key:401874431:2026-12-11T23:40Z",
+  "key:401874431:2026-12-30T23:39Z",
   "key:401874433:2026-12-11T23:40Z",
   "key:401874433:2026-12-13T06:28Z",
   "key:401874433:2026-12-16T07:00Z",
@@ -424,6 +426,22 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874395:2026-12-30T23:39Z",
+   "at": "2026-12-30T23:40:03Z",
+   "kind": "key",
+   "game_id": "401874395",
+   "title": "Line onto 7: Iowa State @ LSU",
+   "text": "The line moved from LSU -6.5 to LSU -7, onto 7, toward the model's pick (LSU). Sat Jan 2, 7:30 PM ET."
+  },
+  {
+   "key": "key:401874431:2026-12-30T23:39Z",
+   "at": "2026-12-30T23:40:03Z",
+   "kind": "key",
+   "game_id": "401874431",
+   "title": "Line off 3: Baylor @ Missouri",
+   "text": "The line moved from Missouri -3 to Missouri -2.5, off 3, toward the model's pick (Baylor). Thu Dec 31, 7:30 PM ET."
+  },
   {
    "key": "key:401874428:2026-12-30T02:45Z",
    "at": "2026-12-30T02:46:38Z",
@@ -2007,22 +2025,6 @@
    "game_id": "401864545",
    "title": "New pick: Air Force -21.5",
    "text": "UTEP @ Air Force, Fri Nov 20, 8:00 PM ET. Blend takes Air Force -21.5, a 1.7-point edge, logged when the line first appeared. QB change: Evan Medders led Air Force's passing in the last game; Liam Szarka led it in 4 of 6 games. The ratings mostly reflect Liam Szarka's games. The pick already takes 2 points off Air Force as a placeholder. Worth a bet at Air Force -20.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401864542",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401864542",
-   "title": "Check the news: New Mexico -10.5",
-   "text": "New Mexico @ Wyoming, Fri Nov 20, 9:00 PM ET. Blend takes New Mexico -10.5, a 5.5-point edge, logged when the line first appeared. QB change: Landon Sims led Wyoming's passing in the last game; Tyler Hughes led it in 9 of 10 games. The ratings mostly reflect Tyler Hughes's games. The pick already takes 2 points off Wyoming as a placeholder. Worth a bet at New Mexico -10 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401858530",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401858530",
-   "title": "New pick: Northwestern -3",
-   "text": "Northwestern @ Minnesota, Sat Nov 21, 12:00 PM ET. Blend takes Northwestern -3, a 4.3-point edge, logged when the line first appeared. QB change: Nicco Marchiol led Northwestern's passing in the last 2 games; Aidan Chiles led it in 8 of 10 games. The ratings mostly reflect Aidan Chiles's games. Worth a bet at Northwestern -2.5 or better at -110; the site shows the best number on offer."
   }
  ]
 }
