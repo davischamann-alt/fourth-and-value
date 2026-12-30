@@ -161,6 +161,7 @@
   "key:401874428:2026-12-17T01:26Z",
   "key:401874428:2026-12-20T23:39Z",
   "key:401874428:2026-12-26T21:58Z",
+  "key:401874428:2026-12-30T02:45Z",
   "key:401874429:2026-12-08T18:41Z",
   "key:401874429:2026-12-16T07:00Z",
   "key:401874429:2026-12-23T02:31Z",
@@ -423,6 +424,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "key:401874428:2026-12-30T02:45Z",
+   "at": "2026-12-30T02:46:38Z",
+   "kind": "key",
+   "game_id": "401874428",
+   "title": "Line through 3: Penn State @ Kentucky",
+   "text": "The line moved from Kentucky -4 to Kentucky -1.5, through 3, toward the model's pick (Penn State). Wed Dec 30, 3:00 PM ET."
+  },
   {
    "key": "key:401874395:2026-12-29T21:17Z",
    "at": "2026-12-29T21:18:03Z",
@@ -2014,14 +2023,6 @@
    "game_id": "401858530",
    "title": "New pick: Northwestern -3",
    "text": "Northwestern @ Minnesota, Sat Nov 21, 12:00 PM ET. Blend takes Northwestern -3, a 4.3-point edge, logged when the line first appeared. QB change: Nicco Marchiol led Northwestern's passing in the last 2 games; Aidan Chiles led it in 8 of 10 games. The ratings mostly reflect Aidan Chiles's games. Worth a bet at Northwestern -2.5 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "pick:401858533",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401858533",
-   "title": "New pick: Purdue +6",
-   "text": "Wisconsin @ Purdue, Sat Nov 21, 12:00 PM ET. Blend takes Purdue +6, a 3.2-point edge, logged when the line first appeared. QB change: Ryan Hopkins led Wisconsin's passing in the last 2 games; Colton Joseph led it in 8 of 10 games. The ratings mostly reflect Colton Joseph's games. Worth a bet at Purdue +7 or better at -110; the site shows the best number on offer."
   }
  ]
 }
