@@ -619,3 +619,8 @@ seen_at,id,season,seasontype,week,kickoff,home,away,home_id,away_id,line,open_li
 2026-12-31T17:57Z,401873161,2026,2,17,2027-01-03T18:00Z,Miami Dolphins,Buffalo Bills,15,2,16.5,7.5,43.5,48.5
 2026-12-31T17:57Z,401873168,2026,2,17,2027-01-03T21:05Z,Arizona Cardinals,Las Vegas Raiders,22,13,5.5,1.5,46.5,42.5
 2026-12-31T17:57Z,401873169,2026,2,17,2027-01-03T21:25Z,Chicago Bears,Detroit Lions,3,8,-5.5,-1.5,49.5,49.5
+2026-12-31T23:42Z,401873158,2026,2,17,2027-01-03T01:00Z,Los Angeles Chargers,Kansas City Chiefs,24,12,7.5,-1.5,43.5,45.5
+2026-12-31T23:42Z,401873163,2026,2,17,2027-01-03T18:00Z,New York Jets,Minnesota Vikings,20,16,3.5,3.5,38.5,40.5
+2026-12-31T23:42Z,401873168,2026,2,17,2027-01-03T21:05Z,Arizona Cardinals,Las Vegas Raiders,22,13,4.5,1.5,46.5,42.5
+2026-12-31T23:42Z,401873170,2026,2,17,2027-01-03T21:25Z,San Francisco 49ers,Philadelphia Eagles,25,21,-15.5,-1.5,39.5,45.5
+2026-12-31T23:42Z,401873171,2026,2,17,2027-01-05T01:15Z,Green Bay Packers,Houston Texans,9,34,-3.5,-2.5,40.5,42.5
