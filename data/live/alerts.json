@@ -340,6 +340,7 @@
   "pick:401874295",
   "pick:401874297",
   "pick:401874298",
+  "pick:401874301",
   "pick:401874320",
   "pick:401874321",
   "pick:401874342",
@@ -427,6 +428,14 @@
   "total:401874433"
  ],
  "items": [
+  {
+   "key": "pick:401874301",
+   "at": "2027-01-01T23:50:00Z",
+   "kind": "pick",
+   "game_id": "401874301",
+   "title": "New pick: Notre Dame -6.5",
+   "text": "Notre Dame @ Utah, Fri Jan 15, 7:30 PM ET. Blend takes Notre Dame -6.5, a 3.5-point edge, logged when the line first appeared. Worth a bet at Notre Dame -5.5 or better at -110; the site shows the best number on offer."
+  },
   {
    "key": "key:401874431:2026-12-31T23:41Z",
    "at": "2026-12-31T23:42:45Z",
@@ -2018,14 +2027,6 @@
    "game_id": "401858528",
    "title": "Line through 7: UCLA @ Michigan",
    "text": "The line moved from Michigan +7.5 to Michigan +6.5, through 7, toward the model's pick (Michigan). Sat Nov 21, 12:00 AM ET."
-  },
-  {
-   "key": "pick:401866468",
-   "at": "2026-11-15T17:15:34Z",
-   "kind": "pick",
-   "game_id": "401866468",
-   "title": "New pick: Toledo -15.5",
-   "text": "Bowling Green @ Toledo, Fri Nov 20, 7:30 PM ET. Blend takes Toledo -15.5, a 4.9-point edge, logged when the line first appeared. QB change: Austin Novosad led Bowling Green's passing in the last game; Jay Kastantin led it in 9 of 10 games. The ratings mostly reflect Jay Kastantin's games. The pick already takes 2 points off Bowling Green as a placeholder. Worth a bet at Toledo -15 or better at -110; the site shows the best number on offer."
   }
  ]
 }

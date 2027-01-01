@@ -1,9 +1,17 @@
 {
- "updated": "2027-01-01T16:47:50Z",
+ "updated": "2027-01-01T23:50:00Z",
  "feed": "https://davischamann-alt.github.io/fourth-and-value/alerts.xml",
  "ntfy_topic": "fourth-and-value-c1943a06",
  "discord": false,
  "items": [
+  {
+   "key": "pick:401874301",
+   "at": "2027-01-01T23:50:00Z",
+   "kind": "pick",
+   "game_id": "401874301",
+   "title": "New pick: Notre Dame -6.5",
+   "text": "Notre Dame @ Utah, Fri Jan 15, 7:30 PM ET. Blend takes Notre Dame -6.5, a 3.5-point edge, logged when the line first appeared. Worth a bet at Notre Dame -5.5 or better at -110; the site shows the best number on offer."
+  },
   {
    "key": "key:401874431:2026-12-31T23:41Z",
    "at": "2026-12-31T23:42:45Z",
@@ -235,14 +243,6 @@
    "game_id": "401874342",
    "title": "New pick: BYU +17.5",
    "text": "BYU @ Georgia, Fri Jan 1, 4:00 PM ET. Blend takes BYU +17.5, a 5.0-point edge, logged when the line first appeared. Worth a bet at BYU +18 or better at -110; the site shows the best number on offer."
-  },
-  {
-   "key": "key:401874298:2026-12-18T22:07Z",
-   "at": "2026-12-18T22:09:05Z",
-   "kind": "key",
-   "game_id": "401874298",
-   "title": "Line off 7: Texas Tech @ Miami",
-   "text": "The line moved from Miami -7 to Miami -8.5, off 7, toward the model's pick (Miami). Sat Dec 19, 7:30 PM ET."
   }
  ]
 }
